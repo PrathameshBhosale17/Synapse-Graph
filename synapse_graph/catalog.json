@@ -1,0 +1,6694 @@
+{
+  "source": "O*NET 30.3, modified",
+  "roles": {
+    "15-1211.00": {
+      "name": "Computer Systems Analysts",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Angular",
+        "Google Docs",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "MEDITECH software",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Team Foundation Server",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Cloud software",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "Oracle SQL Developer",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP ERP",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "ServiceNow",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1211.01": {
+      "name": "Health Informatics Specialists",
+      "skills": [
+        "Apache Hadoop",
+        "ESRI ArcGIS software",
+        "Epic Systems",
+        "IBM SPSS Statistics",
+        "JavaScript",
+        "MEDITECH software",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Perl",
+        "Python",
+        "R",
+        "SAS",
+        "Salesforce software",
+        "Structured query language SQL",
+        "Tableau",
+        "UNIX",
+        "eClinicalWorks EHR software"
+      ]
+    },
+    "15-1212.00": {
+      "name": "Information Security Analysts",
+      "skills": [
+        "AJAX",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Chef",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Angular",
+        "Hypertext markup language HTML",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "MITRE ATT&CK software",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Splunk Enterprise",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Tenable Nessus",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "UNIX",
+        "UNIX Shell",
+        "eMASS"
+      ]
+    },
+    "15-1221.00": {
+      "name": "Computer and Information Research Scientists",
+      "skills": [
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS SageMaker",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Airflow",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Chef",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Go",
+        "Google Analytics",
+        "Grafana Labs Grafana Cloud",
+        "Hugging Face",
+        "IBM SPSS Statistics",
+        "IBM Terraform",
+        "JavaScript",
+        "Jenkins CI",
+        "Kubernetes",
+        "LangChain",
+        "Linux",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft SQL Server",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Prometheus",
+        "Puppet",
+        "PyTorch",
+        "Python",
+        "R",
+        "Redis",
+        "Ruby",
+        "SAS",
+        "Scala",
+        "Scikit-learn",
+        "Shell script",
+        "Snowflake",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Tableau",
+        "TensorFlow",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "pandas"
+      ]
+    },
+    "15-1231.00": {
+      "name": "Computer Network Support Specialists",
+      "skills": [
+        "Adobe Acrobat",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Bash",
+        "Border Gateway Protocol BGP",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MySQL",
+        "Oracle Java",
+        "Perl",
+        "Python",
+        "Red Hat Enterprise Linux",
+        "Ruby",
+        "ServiceNow",
+        "Shell script",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Teradata Database",
+        "UNIX",
+        "UNIX Shell"
+      ]
+    },
+    "15-1232.00": {
+      "name": "Computer User Support Specialists",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Amazon Redshift",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple iOS",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk AutoCAD",
+        "Autodesk Revit",
+        "Bash",
+        "Bentley MicroStation",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Dassault Systemes SolidWorks",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Facebook",
+        "Git",
+        "GitHub",
+        "Google Android",
+        "Google Angular",
+        "Google Docs",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "MEDITECH software",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "Red Hat Enterprise Linux",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "ServiceNow",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "UNIX",
+        "UNIX Shell",
+        "Yardi software",
+        "Zoom",
+        "jQuery"
+      ]
+    },
+    "15-1241.00": {
+      "name": "Computer Network Architects",
+      "skills": [
+        "AJAX",
+        "Adobe After Effects",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk AutoCAD",
+        "Autodesk Revit",
+        "Bash",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Dassault Systemes SolidWorks",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Android",
+        "Google Angular",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM Terraform",
+        "IBM WebSphere MQ",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1241.01": {
+      "name": "Telecommunications Engineering Specialists",
+      "skills": [
+        "Apache Kafka",
+        "Autodesk AutoCAD",
+        "Autodesk Navisworks",
+        "Autodesk Revit",
+        "Linux",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft Teams",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "NavisWorks Jetstream",
+        "Oracle Java",
+        "Perl",
+        "Python",
+        "Shell script",
+        "Structured query language SQL",
+        "UNIX"
+      ]
+    },
+    "15-1242.00": {
+      "name": "Database Administrators",
+      "skills": [
+        "AJAX",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Airflow",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk Revit",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Angular",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "IBM Terraform",
+        "Informatica software",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Kubernetes",
+        "Linux",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure Data Factory",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "Oracle SQL Developer",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "PySpark",
+        "Python",
+        "R",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Snowflake",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1243.00": {
+      "name": "Database Architects",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Airflow",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk Revit",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Angular",
+        "Google Docs",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "Informatica software",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "Oracle SQL Developer",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Snowflake",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1243.01": {
+      "name": "Data Warehousing Specialists",
+      "skills": [
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apple macOS",
+        "Atlassian JIRA",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Extensible markup language XML",
+        "IBM SPSS Statistics",
+        "Informatica software",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft Access",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Perl",
+        "PostgreSQL",
+        "Python",
+        "R",
+        "Red Hat Enterprise Linux",
+        "SAP software",
+        "SAS",
+        "Scala",
+        "Shell script",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell"
+      ]
+    },
+    "15-1244.00": {
+      "name": "Network and Computer Systems Administrators",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "ServiceNow",
+        "Shell script",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1251.00": {
+      "name": "Computer Programmers",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Bentley MicroStation",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Angular",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1252.00": {
+      "name": "Software Developers",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe After Effects",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Alteryx software",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Airflow",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple iOS",
+        "Apple macOS",
+        "Atlassian Bitbucket",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Bootstrap",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Extensible markup language XML",
+        "Figma",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Go",
+        "Google Analytics",
+        "Google Android",
+        "Google Angular",
+        "Google Docs",
+        "Google Looker Analytics",
+        "Google Sheets",
+        "Grafana Labs Grafana Cloud",
+        "GraphQL",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "IBM Terraform",
+        "IBM WebSphere MQ",
+        "Informatica software",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power Automate",
+        "Microsoft Power BI",
+        "Microsoft Power Platform software",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Team Foundation Server",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Cloud software",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "Oracle SQL Developer",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Prometheus",
+        "Puppet",
+        "PyTorch",
+        "Python",
+        "R",
+        "RESTful API",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Redis",
+        "Ruby",
+        "SAP ERP",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "ServiceNow",
+        "Shell script",
+        "Slack",
+        "Snowflake",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "TensorFlow",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "TypeScript",
+        "UNIX",
+        "UNIX Shell",
+        "Vue.js",
+        "WordPress",
+        "Workday software",
+        "Zoom",
+        "jQuery"
+      ]
+    },
+    "15-1253.00": {
+      "name": "Software Quality Assurance Analysts and Testers",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe After Effects",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache JMeter",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Appium",
+        "Apple Safari",
+        "Apple macOS",
+        "Atlassian Bitbucket",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk AutoCAD",
+        "Bash",
+        "Bentley MicroStation",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Go",
+        "Google Analytics",
+        "Google Android",
+        "Google Angular",
+        "Google Docs",
+        "Google Sheets",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure DevOps Services",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Playwright",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Team Foundation Server",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "Mozilla Firefox",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Postman",
+        "Puppet",
+        "Python",
+        "R",
+        "REST Assured",
+        "RESTful API",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "TestNG",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "UNIX",
+        "UNIX Shell",
+        "Zoom",
+        "jQuery"
+      ]
+    },
+    "15-1254.00": {
+      "name": "Web Developers",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe After Effects",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Bitbucket",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Bootstrap",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Facebook",
+        "Figma",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Android",
+        "Google Angular",
+        "Google Docs",
+        "GraphQL",
+        "Hibernate ORM",
+        "HubSpot software",
+        "Hypertext markup language HTML",
+        "IBM SPSS Statistics",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "R",
+        "RESTful API",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Redis",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "TypeScript",
+        "UNIX",
+        "UNIX Shell",
+        "Vue.js",
+        "WordPress",
+        "jQuery"
+      ]
+    },
+    "15-1255.00": {
+      "name": "Web and Digital Interface Designers",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe After Effects",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Adobe XD",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple iOS",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Bootstrap",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Extensible markup language XML",
+        "Figma",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Android",
+        "Google Angular",
+        "Google Docs",
+        "Hibernate ORM",
+        "HubSpot software",
+        "Hypertext markup language HTML",
+        "IBM SPSS Statistics",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "TypeScript",
+        "UNIX",
+        "UNIX Shell",
+        "Vue.js",
+        "jQuery"
+      ]
+    },
+    "15-1255.01": {
+      "name": "Video Game Designers",
+      "skills": [
+        "Adobe After Effects",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Atlassian JIRA",
+        "Autodesk Maya",
+        "C",
+        "C#",
+        "C++",
+        "Extensible markup language XML",
+        "Git",
+        "Hypertext markup language HTML",
+        "JavaScript",
+        "Linux",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "MySQL",
+        "Oracle Java",
+        "PHP",
+        "Perl",
+        "Python",
+        "Structured query language SQL",
+        "TypeScript",
+        "Unity Technologies Unity",
+        "Unreal Technology Unreal Engine"
+      ]
+    },
+    "15-1299.00": {
+      "name": "Computer Occupations, All Other",
+      "skills": []
+    },
+    "15-1299.01": {
+      "name": "Web Administrators",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Amazon Web Services AWS software",
+        "Apache Tomcat",
+        "Apple Safari",
+        "Cascading style sheets CSS",
+        "Drupal",
+        "Extensible markup language XML",
+        "Google Analytics",
+        "Hypertext markup language HTML",
+        "IBM WebSphere MQ",
+        "JavaScript",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Internet Information Services (IIS)",
+        "Microsoft Internet Information Services (IIS) Manager",
+        "Microsoft SQL Server",
+        "Microsoft SharePoint",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Mozilla Firefox",
+        "MySQL",
+        "Oracle Java",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Python",
+        "Red Hat Enterprise Linux",
+        "SAS",
+        "Shell script",
+        "Structured query language SQL",
+        "UNIX",
+        "WordPress",
+        "jQuery"
+      ]
+    },
+    "15-1299.02": {
+      "name": "Geographic Information Systems Technologists and Technicians",
+      "skills": [
+        "Adobe Acrobat",
+        "Adobe After Effects",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Amazon Web Services AWS software",
+        "Apple iOS",
+        "Atlassian JIRA",
+        "Autodesk AutoCAD",
+        "Bentley MicroStation",
+        "Bootstrap",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Docker",
+        "ESRI ArcGIS ArcPy",
+        "ESRI ArcGIS Survey 123",
+        "ESRI ArcGIS software",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Angular",
+        "Google Workspace software",
+        "Hypertext markup language HTML",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Node.js",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Python",
+        "QGIS",
+        "R",
+        "React",
+        "RockWare ArcMap",
+        "SAP software",
+        "SAS",
+        "ServiceNow",
+        "Shell script",
+        "Structured query language SQL",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "TypeScript",
+        "UNIX",
+        "jQuery"
+      ]
+    },
+    "15-1299.03": {
+      "name": "Document Management Specialists",
+      "skills": [
+        "Adobe Acrobat",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Apache Tomcat",
+        "Autodesk AutoCAD",
+        "Dassault Systemes SolidWorks",
+        "Extensible markup language XML",
+        "Google Analytics",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM WebSphere MQ",
+        "Linux",
+        "Microsoft .NET Framework",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Windows",
+        "Oracle Java",
+        "Oracle SQL Developer",
+        "Perl",
+        "Teradata Database",
+        "UNIX"
+      ]
+    },
+    "15-1299.04": {
+      "name": "Penetration Testers",
+      "skills": [
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apple iOS",
+        "Apple macOS",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Docker",
+        "GitHub",
+        "Go",
+        "Google Android",
+        "IBM Terraform",
+        "JavaScript",
+        "Kali Linux",
+        "Kubernetes",
+        "Linux",
+        "MITRE ATT&CK software",
+        "Metasploit",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Nmap",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "PHP",
+        "Perl",
+        "Portswigger BurP Suite",
+        "Python",
+        "Qualys Cloud Platform",
+        "Ruby",
+        "ServiceNow",
+        "Shell script",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Tenable Nessus",
+        "UNIX"
+      ]
+    },
+    "15-1299.05": {
+      "name": "Information Security Engineers",
+      "skills": [
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apple iOS",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Chef",
+        "Docker",
+        "Elasticsearch",
+        "Git",
+        "GitHub",
+        "Go",
+        "IBM DB2",
+        "IBM Terraform",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Teams",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "NoSQL",
+        "Oracle Java",
+        "PHP",
+        "Perl",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Ruby",
+        "ServiceNow",
+        "Shell script",
+        "Single sign-on SSO",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "UNIX",
+        "UNIX Shell"
+      ]
+    },
+    "15-1299.06": {
+      "name": "Digital Forensics Analysts",
+      "skills": [
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apple iOS",
+        "Apple macOS",
+        "Bash",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Extensible markup language XML",
+        "Go",
+        "Google Workspace software",
+        "Hypertext markup language HTML",
+        "IBM Terraform",
+        "JavaScript",
+        "Kubernetes",
+        "Linux",
+        "MITRE ATT&CK software",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "Oracle Java",
+        "PHP",
+        "Perl",
+        "Python",
+        "R",
+        "Ruby",
+        "ServiceNow",
+        "Slack",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "UNIX"
+      ]
+    },
+    "15-1299.07": {
+      "name": "Blockchain Engineers",
+      "skills": [
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Kafka",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "C",
+        "C#",
+        "C++",
+        "Docker",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Angular",
+        "Grafana Labs Grafana Cloud",
+        "IBM Terraform",
+        "JavaScript",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "Microsoft Azure software",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Java",
+        "PostgreSQL",
+        "Python",
+        "RESTful API",
+        "React",
+        "Rust programming language",
+        "Solidity",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "TypeScript"
+      ]
+    },
+    "15-1299.08": {
+      "name": "Computer Systems Engineers/Architects",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe Creative Cloud software",
+        "Adobe Photoshop",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS CloudFormation",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Airflow",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Bitbucket",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk AutoCAD",
+        "Autodesk Revit",
+        "Bash",
+        "Bentley MicroStation",
+        "Border Gateway Protocol BGP",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Dassault Systemes SolidWorks",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Go",
+        "Google Analytics",
+        "Google Angular",
+        "Grafana Labs Grafana Cloud",
+        "GraphQL",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "IBM Terraform",
+        "IBM WebSphere MQ",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "MEDITECH software",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Directory",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power Platform software",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Cloud software",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Prometheus",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Redis",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "ServiceNow",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "TypeScript",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-1299.09": {
+      "name": "Information Technology Project Managers",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Adobe Creative Cloud software",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Adobe Photoshop",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS software",
+        "Ansible software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Maven",
+        "Apache Spark",
+        "Apache Subversion SVN",
+        "Apache Tomcat",
+        "Apple macOS",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Autodesk AutoCAD",
+        "Autodesk Revit",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Chef",
+        "Cisco Webex",
+        "Django",
+        "Docker",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Facebook",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Angular",
+        "Google Docs",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "IBM WebSphere MQ",
+        "JUnit",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Team Foundation Server",
+        "Microsoft Teams",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Node.js",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle Java 2 Platform Enterprise Edition J2EE",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Puppet",
+        "Python",
+        "R",
+        "React",
+        "Red Hat Enterprise Linux",
+        "Red Hat OpenShift",
+        "Ruby",
+        "SAP ERP",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Selenium",
+        "ServiceNow",
+        "Shell script",
+        "Slack",
+        "Splunk Enterprise",
+        "Spring Boot",
+        "Spring Framework",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "Trimble SketchUp Pro",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-2011.00": {
+      "name": "Actuaries",
+      "skills": [
+        "C++",
+        "IBM SPSS Statistics",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft SQL Server",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Oracle Database",
+        "Oracle Java",
+        "Python",
+        "R",
+        "SAS",
+        "Structured query language SQL",
+        "Tableau"
+      ]
+    },
+    "15-2021.00": {
+      "name": "Mathematicians",
+      "skills": [
+        "Adobe Photoshop",
+        "Apple macOS",
+        "Atlassian JIRA",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Cascading style sheets CSS",
+        "Extensible markup language XML",
+        "Hypertext markup language HTML",
+        "IBM SPSS Statistics",
+        "JavaScript",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "MySQL",
+        "Oracle Java",
+        "PHP",
+        "Perforce software",
+        "Perl",
+        "Python",
+        "R",
+        "SAS",
+        "Salesforce software",
+        "Structured query language SQL",
+        "Tableau",
+        "The MathWorks MATLAB",
+        "UNIX"
+      ]
+    },
+    "15-2031.00": {
+      "name": "Operations Research Analysts",
+      "skills": [
+        "Amazon Redshift",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apple macOS",
+        "Bash",
+        "C",
+        "C++",
+        "ESRI ArcGIS software",
+        "Extensible markup language XML",
+        "GitHub",
+        "Google Docs",
+        "IBM SPSS Statistics",
+        "Linux",
+        "Marketo Marketing Automation",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "MySQL",
+        "Oracle PeopleSoft",
+        "Perl",
+        "Python",
+        "R",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Shell script",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "UNIX",
+        "UNIX Shell"
+      ]
+    },
+    "15-2041.00": {
+      "name": "Statisticians",
+      "skills": [
+        "Amazon Redshift",
+        "Amazon Web Services AWS software",
+        "Apache Hadoop",
+        "Apache Spark",
+        "C++",
+        "Extensible markup language XML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Python",
+        "R",
+        "SAP software",
+        "SAS",
+        "SAS JMP",
+        "StataCorp Stata",
+        "Structured query language SQL",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "UNIX"
+      ]
+    },
+    "15-2041.01": {
+      "name": "Biostatisticians",
+      "skills": [
+        "Bash",
+        "C#",
+        "C++",
+        "Extensible markup language XML",
+        "Git",
+        "IBM SPSS Statistics",
+        "JavaScript",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft Visual Studio",
+        "Microsoft Windows",
+        "MySQL",
+        "Oracle Database",
+        "Oracle Java",
+        "PHP",
+        "Perl",
+        "Python",
+        "R",
+        "SAP software",
+        "SAS",
+        "Shell script",
+        "StataCorp Stata",
+        "Structured query language SQL",
+        "The MathWorks MATLAB",
+        "UNIX"
+      ]
+    },
+    "15-2051.00": {
+      "name": "Data Scientists",
+      "skills": [
+        "Alteryx software",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS software",
+        "Apache Airflow",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Spark",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Docker",
+        "Elasticsearch",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Looker Analytics",
+        "IBM SPSS Statistics",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Jenkins CI",
+        "Kubernetes",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Microsoft SQL Server",
+        "MongoDB",
+        "NoSQL",
+        "NumPy",
+        "Oracle Java",
+        "Perl",
+        "PostgreSQL",
+        "PyTorch",
+        "Python",
+        "R",
+        "Ruby",
+        "SAS",
+        "Scala",
+        "Scikit-learn",
+        "Shell script",
+        "Snowflake",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Tableau",
+        "TensorFlow",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "UNIX",
+        "pandas"
+      ]
+    },
+    "15-2051.01": {
+      "name": "Business Intelligence Analysts",
+      "skills": [
+        "AJAX",
+        "Adobe Acrobat",
+        "Alteryx software",
+        "Amazon DynamoDB",
+        "Amazon Elastic Compute Cloud EC2",
+        "Amazon Redshift",
+        "Amazon Web Services AWS software",
+        "Apache Cassandra",
+        "Apache Hadoop",
+        "Apache Hive",
+        "Apache Kafka",
+        "Apache Spark",
+        "Apache Tomcat",
+        "Atlassian Confluence",
+        "Atlassian JIRA",
+        "Bash",
+        "C",
+        "C#",
+        "C++",
+        "Django",
+        "ESRI ArcGIS software",
+        "Eclipse IDE",
+        "Elasticsearch",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Facebook",
+        "Git",
+        "GitHub",
+        "Go",
+        "Google Analytics",
+        "Google Docs",
+        "Google Looker Analytics",
+        "Hibernate ORM",
+        "Hypertext markup language HTML",
+        "IBM DB2",
+        "IBM SPSS Statistics",
+        "Informatica software",
+        "JavaScript",
+        "JavaScript Object Notation JSON",
+        "Linux",
+        "MEDITECH software",
+        "Marketo Marketing Automation",
+        "Microsoft .NET Framework",
+        "Microsoft ASP.NET",
+        "Microsoft Access",
+        "Microsoft Active Server Pages ASP",
+        "Microsoft Azure software",
+        "Microsoft Excel",
+        "Microsoft Power Automate",
+        "Microsoft Power BI",
+        "Microsoft Power Platform software",
+        "Microsoft PowerShell",
+        "Microsoft SQL Server",
+        "Microsoft SQL Server Integration Services SSIS",
+        "Microsoft SQL Server Reporting Services SSRS",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Microsoft Visual Basic for Applications VBA",
+        "Microsoft Visual Studio",
+        "Microsoft Windows Server",
+        "MongoDB",
+        "MySQL",
+        "NoSQL",
+        "Oracle Cloud software",
+        "Oracle Database",
+        "Oracle Java",
+        "Oracle PL/SQL",
+        "Oracle PeopleSoft",
+        "Oracle Primavera Enterprise Project Portfolio Management",
+        "Oracle SQL Developer",
+        "PHP",
+        "Perl",
+        "PostgreSQL",
+        "Python",
+        "R",
+        "Red Hat Enterprise Linux",
+        "Ruby",
+        "SAP ERP",
+        "SAP software",
+        "SAS",
+        "Salesforce software",
+        "Scala",
+        "Shell script",
+        "Snowflake",
+        "Splunk Enterprise",
+        "Structured query language SQL",
+        "Swift",
+        "Tableau",
+        "Teradata Database",
+        "The MathWorks MATLAB",
+        "Transact-SQL",
+        "UNIX",
+        "UNIX Shell",
+        "jQuery"
+      ]
+    },
+    "15-2051.02": {
+      "name": "Clinical Data Managers",
+      "skills": [
+        "C#",
+        "C++",
+        "Epic Systems",
+        "Extensible markup language XML",
+        "Go",
+        "IBM SPSS Statistics",
+        "MEDITECH software",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft SharePoint",
+        "Microsoft Visual Basic",
+        "Oracle Java",
+        "SAS",
+        "Structured query language SQL",
+        "Teradata Database"
+      ]
+    },
+    "15-2099.00": {
+      "name": "Mathematical Science Occupations, All Other",
+      "skills": []
+    },
+    "15-2099.01": {
+      "name": "Bioinformatics Technicians",
+      "skills": [
+        "Apache Subversion SVN",
+        "C",
+        "C++",
+        "Git",
+        "Hypertext markup language HTML",
+        "IBM SPSS Statistics",
+        "Jenkins CI",
+        "Linux",
+        "Microsoft Access",
+        "Microsoft Excel",
+        "Microsoft SQL Server",
+        "Microsoft SharePoint",
+        "Microsoft Windows",
+        "MySQL",
+        "Oracle Database",
+        "Oracle Java",
+        "Perl",
+        "Python",
+        "R",
+        "Ruby",
+        "SAP software",
+        "SAS",
+        "Structured query language SQL",
+        "The MathWorks MATLAB"
+      ]
+    }
+  },
+  "skills": {
+    "Adobe Acrobat": "Document management software",
+    "Adobe Illustrator": "Graphics or photo imaging software",
+    "Adobe Photoshop": "Graphics or photo imaging software",
+    "AJAX": "Web platform development software",
+    "Amazon DynamoDB": "Data base management system software",
+    "Amazon Elastic Compute Cloud EC2": "Data base user interface and query software",
+    "Amazon Redshift": "Data base user interface and query software",
+    "Amazon Web Services AWS CloudFormation": "Cloud-based management software",
+    "Amazon Web Services AWS software": "Data base user interface and query software",
+    "Ansible software": "Expert system software",
+    "Apache Cassandra": "Data base management system software",
+    "Apache Hadoop": "Data base management system software",
+    "Apache Hive": "Data base management system software",
+    "Apache Kafka": "Development environment software",
+    "Apache Maven": "Development environment software",
+    "Apache Spark": "Business intelligence and data analysis software",
+    "Apache Subversion SVN": "File versioning software",
+    "Apache Tomcat": "Web platform development software",
+    "Apple macOS": "Operating system software",
+    "Atlassian Confluence": "Project management software",
+    "Atlassian JIRA": "Content workflow software",
+    "Bash": "Operating system software",
+    "C": "Development environment software",
+    "C#": "Object or component oriented development software",
+    "C++": "Object or component oriented development software",
+    "Cascading style sheets CSS": "Web platform development software",
+    "Chef": "Configuration management software",
+    "Cisco Webex": "Video conferencing software",
+    "Django": "Web platform development software",
+    "Docker": "Application server software",
+    "Eclipse IDE": "Development environment software",
+    "Elasticsearch": "Data base management system software",
+    "Epic Systems": "Medical software",
+    "ESRI ArcGIS software": "Geographic information system",
+    "Extensible markup language XML": "Enterprise application integration software",
+    "Git": "File versioning software",
+    "GitHub": "Application server software",
+    "Go": "Development environment software",
+    "Google Analytics": "Data mining software",
+    "Google Angular": "Web platform development software",
+    "Google Docs": "Word processing software",
+    "Hibernate ORM": "Object oriented data base management software",
+    "Hypertext markup language HTML": "Web platform development software",
+    "IBM DB2": "Data base user interface and query software",
+    "IBM SPSS Statistics": "Analytical or scientific software",
+    "JavaScript": "Web platform development software",
+    "JavaScript Object Notation JSON": "Web platform development software",
+    "jQuery": "Object or component oriented development software",
+    "JUnit": "Program testing software",
+    "Linux": "Operating system software",
+    "Marketo Marketing Automation": "Sales and marketing software",
+    "MEDITECH software": "Medical software",
+    "Microsoft .NET Framework": "Development environment software",
+    "Microsoft Access": "Data base user interface and query software",
+    "Microsoft Active Server Pages ASP": "Web platform development software",
+    "Microsoft ASP.NET": "Web platform development software",
+    "Microsoft Azure software": "Development environment software",
+    "Microsoft Excel": "Spreadsheet software",
+    "Microsoft Power BI": "Business intelligence and data analysis software",
+    "Microsoft PowerShell": "Development environment software",
+    "Microsoft SharePoint": "Document management software",
+    "Microsoft SQL Server": "Data base user interface and query software",
+    "Microsoft SQL Server Integration Services SSIS": "Enterprise application integration software",
+    "Microsoft SQL Server Reporting Services SSRS": "Data base reporting software",
+    "Microsoft Team Foundation Server": "Project management software",
+    "Microsoft Teams": "Project management software",
+    "Microsoft Visual Basic": "Development environment software",
+    "Microsoft Visual Basic for Applications VBA": "Development environment software",
+    "Microsoft Visual Studio": "Development environment software",
+    "Microsoft Windows": "Operating system software",
+    "Microsoft Windows Server": "Operating system software",
+    "MongoDB": "Data base management system software",
+    "MySQL": "Data base management system software",
+    "Node.js": "Web platform development software",
+    "NoSQL": "Data base management system software",
+    "Oracle Cloud software": "Cloud-based management software",
+    "Oracle Database": "Data base user interface and query software",
+    "Oracle Java": "Object or component oriented development software",
+    "Oracle Java 2 Platform Enterprise Edition J2EE": "Development environment software",
+    "Oracle PeopleSoft": "Enterprise resource planning ERP software",
+    "Oracle PL/SQL": "Data base management system software",
+    "Oracle Primavera Enterprise Project Portfolio Management": "Project management software",
+    "Oracle SQL Developer": "Development environment software",
+    "Perl": "Object or component oriented development software",
+    "PHP": "Web platform development software",
+    "PostgreSQL": "Object oriented data base management software",
+    "Puppet": "Configuration management software",
+    "Python": "Object or component oriented development software",
+    "R": "Object or component oriented development software",
+    "React": "Web platform development software",
+    "Red Hat Enterprise Linux": "Operating system software",
+    "Red Hat OpenShift": "Application server software",
+    "Ruby": "Development environment software",
+    "Salesforce software": "Customer relationship management CRM software",
+    "SAP ERP": "Enterprise resource planning ERP software",
+    "SAP software": "Enterprise resource planning ERP software",
+    "SAS": "Analytical or scientific software",
+    "Scala": "Object or component oriented development software",
+    "Selenium": "Program testing software",
+    "ServiceNow": "Data base user interface and query software",
+    "Shell script": "Operating system software",
+    "Slack": "Cloud-based data access and sharing software",
+    "Splunk Enterprise": "Cloud-based management software",
+    "Spring Boot": "Application server software",
+    "Spring Framework": "Web platform development software",
+    "Structured query language SQL": "Data base user interface and query software",
+    "Swift": "Object or component oriented development software",
+    "Tableau": "Business intelligence and data analysis software",
+    "Teradata Database": "Data base management system software",
+    "The MathWorks MATLAB": "Analytical or scientific software",
+    "Transact-SQL": "Data base user interface and query software",
+    "UNIX": "Operating system software",
+    "UNIX Shell": "Operating system software",
+    "eClinicalWorks EHR software": "Medical software",
+    "Border Gateway Protocol BGP": "Switch or router software",
+    "eMASS": "Risk management data and analysis software",
+    "Microsoft Active Directory": "Internet directory services software",
+    "MITRE ATT&CK software": "Program testing software",
+    "Tenable Nessus": "Transaction security and virus protection software",
+    "Amazon Web Services AWS SageMaker": "Cloud-based management software",
+    "Apache Airflow": "Procedure management software",
+    "GitLab": "Application server software",
+    "Grafana Labs Grafana Cloud": "Graphical user interface development software",
+    "Hugging Face": "AI Ecosystem",
+    "IBM Terraform": "Configuration management software",
+    "Jenkins CI": "Enterprise application integration software",
+    "Kubernetes": "Application server software",
+    "LangChain": "LLM Orchestration",
+    "pandas": "Data base user interface and query software",
+    "Prometheus": "Data base user interface and query software",
+    "PyTorch": "Deep Learning Framework",
+    "Redis": "Data base management system software",
+    "Scikit-learn": "Development environment software",
+    "Snowflake": "Data mining software",
+    "TensorFlow": "Deep Learning Framework",
+    "Adobe Creative Cloud software": "Graphics or photo imaging software",
+    "Adobe InDesign": "Desktop publishing software",
+    "Apple iOS": "Operating system software",
+    "Autodesk AutoCAD": "Computer aided design CAD software",
+    "Autodesk Revit": "Computer aided design CAD software",
+    "Bentley MicroStation": "Computer aided design CAD software",
+    "Dassault Systemes SolidWorks": "Computer aided design CAD software",
+    "Facebook": "Web page creation and editing software",
+    "Google Android": "Operating system software",
+    "Trimble SketchUp Pro": "Graphics or photo imaging software",
+    "Yardi software": "Data base user interface and query software",
+    "Zoom": "Video conferencing software",
+    "Adobe After Effects": "Video creation and editing software",
+    "IBM WebSphere MQ": "Cloud-based management software",
+    "Autodesk Navisworks": "Computer aided design CAD software",
+    "NavisWorks Jetstream": "Computer aided design CAD software",
+    "Informatica software": "Metadata management software",
+    "Microsoft Azure Data Factory": "Cloud-based management software",
+    "PySpark": "Data base user interface and query software",
+    "Alteryx software": "Business intelligence and data analysis software",
+    "Atlassian Bitbucket": "Application server software",
+    "Bootstrap": "Web platform development software",
+    "Figma": "Graphical user interface development software",
+    "Google Looker Analytics": "Business intelligence and data analysis software",
+    "Google Sheets": "Spreadsheet software",
+    "GraphQL": "Data base user interface and query software",
+    "Microsoft Power Automate": "Enterprise application integration software",
+    "Microsoft Power Platform software": "Enterprise application integration software",
+    "RESTful API": "Web platform development software",
+    "TypeScript": "Object or component oriented development software",
+    "Vue.js": "Web platform development software",
+    "WordPress": "Web page creation and editing software",
+    "Workday software": "Enterprise resource planning ERP software",
+    "Apache JMeter": "Object or component oriented development software",
+    "Appium": "Program testing software",
+    "Apple Safari": "Internet browser software",
+    "Microsoft Azure DevOps Services": "Development environment software",
+    "Microsoft Playwright": "Program testing software",
+    "Mozilla Firefox": "Internet browser software",
+    "Postman": "Operating system software",
+    "REST Assured": "Program testing software",
+    "TestNG": "Program testing software",
+    "HubSpot software": "Sales and marketing software",
+    "Adobe XD": "Graphics or photo imaging software",
+    "Autodesk Maya": "Graphics or photo imaging software",
+    "Unity Technologies Unity": "Development environment software",
+    "Unreal Technology Unreal Engine": "Development environment software",
+    "Drupal": "Web platform development software",
+    "Microsoft Internet Information Services (IIS)": "Transaction server software",
+    "Microsoft Internet Information Services (IIS) Manager": "Transaction server software",
+    "ESRI ArcGIS ArcPy": "Analytical or scientific software",
+    "ESRI ArcGIS Survey 123": "Analytical or scientific software",
+    "Google Workspace software": "Office suite software",
+    "QGIS": "Geographic information system",
+    "RockWare ArcMap": "Map creation software",
+    "Kali Linux": "Program testing software",
+    "Metasploit": "Transaction security and virus protection software",
+    "Nmap": "Transaction security and virus protection software",
+    "Portswigger BurP Suite": "Transaction security and virus protection software",
+    "Qualys Cloud Platform": "Cloud-based protection or security software",
+    "Single sign-on SSO": "Authentication server software",
+    "Rust programming language": "Development environment software",
+    "Solidity": "Development environment software",
+    "Perforce software": "Metadata management software",
+    "SAS JMP": "Analytical or scientific software",
+    "StataCorp Stata": "Analytical or scientific software",
+    "NumPy": "Data base user interface and query software",
+    "Keras": "Deep Learning Framework",
+    "XGBoost": "Gradient Boosting Library",
+    "CatBoost": "Gradient Boosting Library",
+    "LightGBM": "Gradient Boosting Library",
+    "Optuna": "Hyperparameter Optimization",
+    "Llama": "Large Language Model",
+    "Mistral": "Large Language Model",
+    "BERT": "Transformer Model",
+    "DistilBERT": "Transformer Model",
+    "FastAPI": "Web Framework",
+    "React Native": "Mobile Development"
+  },
+  "links": [
+    [
+      "AJAX",
+      "Apache Tomcat",
+      0.784
+    ],
+    [
+      "AJAX",
+      "Drupal",
+      0.801
+    ],
+    [
+      "AJAX",
+      "Extensible markup language XML",
+      0.726
+    ],
+    [
+      "AJAX",
+      "FastAPI",
+      0.705
+    ],
+    [
+      "AJAX",
+      "JavaScript",
+      0.848
+    ],
+    [
+      "AJAX",
+      "JavaScript Object Notation JSON",
+      0.76
+    ],
+    [
+      "AJAX",
+      "PHP",
+      0.811
+    ],
+    [
+      "AJAX",
+      "RESTful API",
+      0.753
+    ],
+    [
+      "AJAX",
+      "Vue.js",
+      0.808
+    ],
+    [
+      "AJAX",
+      "jQuery",
+      0.811
+    ],
+    [
+      "Adobe Acrobat",
+      "Adobe Illustrator",
+      0.77
+    ],
+    [
+      "Adobe Acrobat",
+      "Adobe InDesign",
+      0.787
+    ],
+    [
+      "Adobe Acrobat",
+      "Adobe Photoshop",
+      0.742
+    ],
+    [
+      "Adobe Acrobat",
+      "Google Docs",
+      0.749
+    ],
+    [
+      "Adobe Acrobat",
+      "Microsoft SharePoint",
+      0.786
+    ],
+    [
+      "Adobe After Effects",
+      "Adobe Creative Cloud software",
+      0.791
+    ],
+    [
+      "Adobe After Effects",
+      "Adobe Illustrator",
+      0.796
+    ],
+    [
+      "Adobe After Effects",
+      "Adobe Photoshop",
+      0.799
+    ],
+    [
+      "Adobe After Effects",
+      "Adobe XD",
+      0.766
+    ],
+    [
+      "Adobe After Effects",
+      "Trimble SketchUp Pro",
+      0.751
+    ],
+    [
+      "Adobe After Effects",
+      "Zoom",
+      0.692
+    ],
+    [
+      "Adobe Creative Cloud software",
+      "Adobe Illustrator",
+      0.859
+    ],
+    [
+      "Adobe Creative Cloud software",
+      "Adobe InDesign",
+      0.788
+    ],
+    [
+      "Adobe Creative Cloud software",
+      "Adobe Photoshop",
+      0.906
+    ],
+    [
+      "Adobe Creative Cloud software",
+      "Adobe XD",
+      0.848
+    ],
+    [
+      "Adobe Creative Cloud software",
+      "Trimble SketchUp Pro",
+      0.812
+    ],
+    [
+      "Adobe Illustrator",
+      "Adobe InDesign",
+      0.823
+    ],
+    [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      0.893
+    ],
+    [
+      "Adobe Illustrator",
+      "Adobe XD",
+      0.854
+    ],
+    [
+      "Adobe Illustrator",
+      "Autodesk Maya",
+      0.836
+    ],
+    [
+      "Adobe Illustrator",
+      "Trimble SketchUp Pro",
+      0.835
+    ],
+    [
+      "Adobe InDesign",
+      "Adobe Photoshop",
+      0.776
+    ],
+    [
+      "Adobe InDesign",
+      "Facebook",
+      0.73
+    ],
+    [
+      "Adobe InDesign",
+      "Trimble SketchUp Pro",
+      0.763
+    ],
+    [
+      "Adobe Photoshop",
+      "Adobe XD",
+      0.862
+    ],
+    [
+      "Adobe Photoshop",
+      "Autodesk Maya",
+      0.813
+    ],
+    [
+      "Adobe Photoshop",
+      "Trimble SketchUp Pro",
+      0.853
+    ],
+    [
+      "Adobe XD",
+      "Autodesk Maya",
+      0.801
+    ],
+    [
+      "Adobe XD",
+      "Trimble SketchUp Pro",
+      0.81
+    ],
+    [
+      "Alteryx software",
+      "Ansible software",
+      0.742
+    ],
+    [
+      "Alteryx software",
+      "Apache Spark",
+      0.799
+    ],
+    [
+      "Alteryx software",
+      "Google Looker Analytics",
+      0.809
+    ],
+    [
+      "Alteryx software",
+      "Grafana Labs Grafana Cloud",
+      0.709
+    ],
+    [
+      "Alteryx software",
+      "Microsoft Power BI",
+      0.806
+    ],
+    [
+      "Alteryx software",
+      "Prometheus",
+      0.771
+    ],
+    [
+      "Alteryx software",
+      "Tableau",
+      0.784
+    ],
+    [
+      "Alteryx software",
+      "eMASS",
+      0.729
+    ],
+    [
+      "Amazon DynamoDB",
+      "Amazon Elastic Compute Cloud EC2",
+      0.836
+    ],
+    [
+      "Amazon DynamoDB",
+      "Amazon Redshift",
+      0.836
+    ],
+    [
+      "Amazon DynamoDB",
+      "Amazon Web Services AWS CloudFormation",
+      0.813
+    ],
+    [
+      "Amazon DynamoDB",
+      "Amazon Web Services AWS SageMaker",
+      0.797
+    ],
+    [
+      "Amazon DynamoDB",
+      "Amazon Web Services AWS software",
+      0.855
+    ],
+    [
+      "Amazon DynamoDB",
+      "Apache Hive",
+      0.826
+    ],
+    [
+      "Amazon DynamoDB",
+      "HubSpot software",
+      0.714
+    ],
+    [
+      "Amazon DynamoDB",
+      "IBM WebSphere MQ",
+      0.79
+    ],
+    [
+      "Amazon DynamoDB",
+      "Microsoft Azure Data Factory",
+      0.781
+    ],
+    [
+      "Amazon DynamoDB",
+      "MySQL",
+      0.834
+    ],
+    [
+      "Amazon Elastic Compute Cloud EC2",
+      "Amazon Redshift",
+      0.802
+    ],
+    [
+      "Amazon Elastic Compute Cloud EC2",
+      "Amazon Web Services AWS CloudFormation",
+      0.804
+    ],
+    [
+      "Amazon Elastic Compute Cloud EC2",
+      "Amazon Web Services AWS SageMaker",
+      0.765
+    ],
+    [
+      "Amazon Elastic Compute Cloud EC2",
+      "Amazon Web Services AWS software",
+      0.845
+    ],
+    [
+      "Amazon Elastic Compute Cloud EC2",
+      "Elasticsearch",
+      0.826
+    ],
+    [
+      "Amazon Elastic Compute Cloud EC2",
+      "IBM DB2",
+      0.806
+    ],
+    [
+      "Amazon Redshift",
+      "Amazon Web Services AWS software",
+      0.819
+    ],
+    [
+      "Amazon Redshift",
+      "ESRI ArcGIS Survey 123",
+      0.724
+    ],
+    [
+      "Amazon Redshift",
+      "IBM DB2",
+      0.806
+    ],
+    [
+      "Amazon Redshift",
+      "PySpark",
+      0.806
+    ],
+    [
+      "Amazon Redshift",
+      "Red Hat OpenShift",
+      0.737
+    ],
+    [
+      "Amazon Redshift",
+      "Redis",
+      0.791
+    ],
+    [
+      "Amazon Web Services AWS CloudFormation",
+      "Amazon Web Services AWS SageMaker",
+      0.877
+    ],
+    [
+      "Amazon Web Services AWS CloudFormation",
+      "Amazon Web Services AWS software",
+      0.844
+    ],
+    [
+      "Amazon Web Services AWS CloudFormation",
+      "IBM WebSphere MQ",
+      0.784
+    ],
+    [
+      "Amazon Web Services AWS CloudFormation",
+      "Oracle Cloud software",
+      0.821
+    ],
+    [
+      "Amazon Web Services AWS SageMaker",
+      "Amazon Web Services AWS software",
+      0.79
+    ],
+    [
+      "Amazon Web Services AWS SageMaker",
+      "Oracle Cloud software",
+      0.778
+    ],
+    [
+      "Amazon Web Services AWS software",
+      "HubSpot software",
+      0.715
+    ],
+    [
+      "Amazon Web Services AWS software",
+      "Microsoft SQL Server",
+      0.807
+    ],
+    [
+      "Ansible software",
+      "Chef",
+      0.733
+    ],
+    [
+      "Ansible software",
+      "Informatica software",
+      0.747
+    ],
+    [
+      "Ansible software",
+      "Microsoft Playwright",
+      0.701
+    ],
+    [
+      "Ansible software",
+      "Oracle Cloud software",
+      0.756
+    ],
+    [
+      "Ansible software",
+      "Prometheus",
+      0.749
+    ],
+    [
+      "Ansible software",
+      "Redis",
+      0.737
+    ],
+    [
+      "Apache Airflow",
+      "Apache Hadoop",
+      0.736
+    ],
+    [
+      "Apache Airflow",
+      "Apache Hive",
+      0.754
+    ],
+    [
+      "Apache Airflow",
+      "Apache Kafka",
+      0.751
+    ],
+    [
+      "Apache Airflow",
+      "Apache Spark",
+      0.734
+    ],
+    [
+      "Apache Airflow",
+      "Oracle Cloud software",
+      0.733
+    ],
+    [
+      "Apache Cassandra",
+      "Apache Hadoop",
+      0.858
+    ],
+    [
+      "Apache Cassandra",
+      "Apache Hive",
+      0.885
+    ],
+    [
+      "Apache Cassandra",
+      "Apache Kafka",
+      0.788
+    ],
+    [
+      "Apache Cassandra",
+      "Hibernate ORM",
+      0.797
+    ],
+    [
+      "Apache Cassandra",
+      "Informatica software",
+      0.755
+    ],
+    [
+      "Apache Cassandra",
+      "Metasploit",
+      0.721
+    ],
+    [
+      "Apache Cassandra",
+      "MySQL",
+      0.823
+    ],
+    [
+      "Apache Cassandra",
+      "NoSQL",
+      0.806
+    ],
+    [
+      "Apache Cassandra",
+      "Perforce software",
+      0.782
+    ],
+    [
+      "Apache Cassandra",
+      "PostgreSQL",
+      0.808
+    ],
+    [
+      "Apache Hadoop",
+      "Apache Hive",
+      0.896
+    ],
+    [
+      "Apache Hadoop",
+      "Apache Kafka",
+      0.802
+    ],
+    [
+      "Apache Hadoop",
+      "Apache Spark",
+      0.872
+    ],
+    [
+      "Apache Hadoop",
+      "Apache Subversion SVN",
+      0.674
+    ],
+    [
+      "Apache Hadoop",
+      "Elasticsearch",
+      0.834
+    ],
+    [
+      "Apache Hadoop",
+      "Git",
+      0.687
+    ],
+    [
+      "Apache Hadoop",
+      "Hibernate ORM",
+      0.795
+    ],
+    [
+      "Apache Hadoop",
+      "IBM Terraform",
+      0.736
+    ],
+    [
+      "Apache Hadoop",
+      "Kubernetes",
+      0.743
+    ],
+    [
+      "Apache Hadoop",
+      "PySpark",
+      0.817
+    ],
+    [
+      "Apache Hadoop",
+      "Redis",
+      0.809
+    ],
+    [
+      "Apache Hadoop",
+      "Slack",
+      0.781
+    ],
+    [
+      "Apache Hive",
+      "Apache Kafka",
+      0.784
+    ],
+    [
+      "Apache Hive",
+      "Apache Spark",
+      0.851
+    ],
+    [
+      "Apache Hive",
+      "Atlassian Bitbucket",
+      0.738
+    ],
+    [
+      "Apache Hive",
+      "Elasticsearch",
+      0.828
+    ],
+    [
+      "Apache Hive",
+      "Hibernate ORM",
+      0.806
+    ],
+    [
+      "Apache Hive",
+      "IBM Terraform",
+      0.747
+    ],
+    [
+      "Apache Hive",
+      "MySQL",
+      0.832
+    ],
+    [
+      "Apache Hive",
+      "Redis",
+      0.798
+    ],
+    [
+      "Apache JMeter",
+      "Apache Kafka",
+      0.757
+    ],
+    [
+      "Apache JMeter",
+      "Apache Maven",
+      0.774
+    ],
+    [
+      "Apache JMeter",
+      "JUnit",
+      0.704
+    ],
+    [
+      "Apache JMeter",
+      "Oracle Java",
+      0.773
+    ],
+    [
+      "Apache JMeter",
+      "SAS JMP",
+      0.703
+    ],
+    [
+      "Apache JMeter",
+      "Scala",
+      0.761
+    ],
+    [
+      "Apache JMeter",
+      "jQuery",
+      0.759
+    ],
+    [
+      "Apache Kafka",
+      "Apache Maven",
+      0.804
+    ],
+    [
+      "Apache Kafka",
+      "Apache Spark",
+      0.781
+    ],
+    [
+      "Apache Kafka",
+      "Apache Subversion SVN",
+      0.69
+    ],
+    [
+      "Apache Kafka",
+      "Chef",
+      0.72
+    ],
+    [
+      "Apache Kafka",
+      "Kubernetes",
+      0.771
+    ],
+    [
+      "Apache Maven",
+      "Apache Subversion SVN",
+      0.682
+    ],
+    [
+      "Apache Maven",
+      "Apache Tomcat",
+      0.772
+    ],
+    [
+      "Apache Maven",
+      "Eclipse IDE",
+      0.763
+    ],
+    [
+      "Apache Maven",
+      "Rust programming language",
+      0.75
+    ],
+    [
+      "Apache Spark",
+      "Atlassian JIRA",
+      0.737
+    ],
+    [
+      "Apache Spark",
+      "Elasticsearch",
+      0.819
+    ],
+    [
+      "Apache Spark",
+      "Google Analytics",
+      0.788
+    ],
+    [
+      "Apache Spark",
+      "Google Looker Analytics",
+      0.818
+    ],
+    [
+      "Apache Spark",
+      "Microsoft Power BI",
+      0.83
+    ],
+    [
+      "Apache Spark",
+      "PySpark",
+      0.845
+    ],
+    [
+      "Apache Spark",
+      "Slack",
+      0.769
+    ],
+    [
+      "Apache Spark",
+      "Snowflake",
+      0.789
+    ],
+    [
+      "Apache Spark",
+      "Tableau",
+      0.816
+    ],
+    [
+      "Apache Spark",
+      "eMASS",
+      0.726
+    ],
+    [
+      "Apache Subversion SVN",
+      "Git",
+      0.744
+    ],
+    [
+      "Apache Subversion SVN",
+      "Rust programming language",
+      0.68
+    ],
+    [
+      "Apache Tomcat",
+      "Cisco Webex",
+      0.668
+    ],
+    [
+      "Apache Tomcat",
+      "FastAPI",
+      0.688
+    ],
+    [
+      "Apache Tomcat",
+      "JavaScript",
+      0.789
+    ],
+    [
+      "Apache Tomcat",
+      "Node.js",
+      0.774
+    ],
+    [
+      "Apache Tomcat",
+      "RESTful API",
+      0.8
+    ],
+    [
+      "Apache Tomcat",
+      "Spring Framework",
+      0.788
+    ],
+    [
+      "Appium",
+      "JUnit",
+      0.734
+    ],
+    [
+      "Appium",
+      "Kali Linux",
+      0.725
+    ],
+    [
+      "Appium",
+      "Oracle Java",
+      0.708
+    ],
+    [
+      "Appium",
+      "Selenium",
+      0.821
+    ],
+    [
+      "Appium",
+      "TestNG",
+      0.752
+    ],
+    [
+      "Apple Safari",
+      "Apple iOS",
+      0.818
+    ],
+    [
+      "Apple Safari",
+      "Apple macOS",
+      0.783
+    ],
+    [
+      "Apple Safari",
+      "Google Angular",
+      0.718
+    ],
+    [
+      "Apple Safari",
+      "Hypertext markup language HTML",
+      0.719
+    ],
+    [
+      "Apple Safari",
+      "Mozilla Firefox",
+      0.754
+    ],
+    [
+      "Apple iOS",
+      "Apple macOS",
+      0.848
+    ],
+    [
+      "Apple iOS",
+      "Google Android",
+      0.718
+    ],
+    [
+      "Apple iOS",
+      "Microsoft Windows",
+      0.712
+    ],
+    [
+      "Apple iOS",
+      "Swift",
+      0.736
+    ],
+    [
+      "Apple macOS",
+      "Bash",
+      0.709
+    ],
+    [
+      "Apple macOS",
+      "Linux",
+      0.73
+    ],
+    [
+      "Apple macOS",
+      "Microsoft Windows",
+      0.756
+    ],
+    [
+      "Apple macOS",
+      "Microsoft Windows Server",
+      0.732
+    ],
+    [
+      "Apple macOS",
+      "Postman",
+      0.658
+    ],
+    [
+      "Atlassian Bitbucket",
+      "Atlassian Confluence",
+      0.771
+    ],
+    [
+      "Atlassian Bitbucket",
+      "Atlassian JIRA",
+      0.746
+    ],
+    [
+      "Atlassian Bitbucket",
+      "Git",
+      0.7
+    ],
+    [
+      "Atlassian Bitbucket",
+      "GitHub",
+      0.748
+    ],
+    [
+      "Atlassian Bitbucket",
+      "GitLab",
+      0.731
+    ],
+    [
+      "Atlassian Bitbucket",
+      "Microsoft Internet Information Services (IIS) Manager",
+      0.739
+    ],
+    [
+      "Atlassian Confluence",
+      "Atlassian JIRA",
+      0.802
+    ],
+    [
+      "Atlassian Confluence",
+      "IBM WebSphere MQ",
+      0.773
+    ],
+    [
+      "Atlassian Confluence",
+      "LangChain",
+      0.652
+    ],
+    [
+      "Atlassian Confluence",
+      "Microsoft Team Foundation Server",
+      0.763
+    ],
+    [
+      "Atlassian Confluence",
+      "Oracle Cloud software",
+      0.76
+    ],
+    [
+      "Atlassian Confluence",
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      0.759
+    ],
+    [
+      "Atlassian JIRA",
+      "IBM WebSphere MQ",
+      0.745
+    ],
+    [
+      "Atlassian JIRA",
+      "ServiceNow",
+      0.725
+    ],
+    [
+      "Autodesk AutoCAD",
+      "Autodesk Maya",
+      0.814
+    ],
+    [
+      "Autodesk AutoCAD",
+      "Autodesk Navisworks",
+      0.89
+    ],
+    [
+      "Autodesk AutoCAD",
+      "Autodesk Revit",
+      0.905
+    ],
+    [
+      "Autodesk AutoCAD",
+      "Bentley MicroStation",
+      0.83
+    ],
+    [
+      "Autodesk AutoCAD",
+      "Dassault Systemes SolidWorks",
+      0.872
+    ],
+    [
+      "Autodesk AutoCAD",
+      "Figma",
+      0.727
+    ],
+    [
+      "Autodesk AutoCAD",
+      "NavisWorks Jetstream",
+      0.823
+    ],
+    [
+      "Autodesk Maya",
+      "RockWare ArcMap",
+      0.704
+    ],
+    [
+      "Autodesk Maya",
+      "Trimble SketchUp Pro",
+      0.82
+    ],
+    [
+      "Autodesk Navisworks",
+      "Autodesk Revit",
+      0.875
+    ],
+    [
+      "Autodesk Navisworks",
+      "Bentley MicroStation",
+      0.819
+    ],
+    [
+      "Autodesk Navisworks",
+      "Dassault Systemes SolidWorks",
+      0.875
+    ],
+    [
+      "Autodesk Navisworks",
+      "NavisWorks Jetstream",
+      0.922
+    ],
+    [
+      "Autodesk Navisworks",
+      "The MathWorks MATLAB",
+      0.755
+    ],
+    [
+      "Autodesk Revit",
+      "Bentley MicroStation",
+      0.807
+    ],
+    [
+      "Autodesk Revit",
+      "Dassault Systemes SolidWorks",
+      0.846
+    ],
+    [
+      "Autodesk Revit",
+      "NavisWorks Jetstream",
+      0.815
+    ],
+    [
+      "BERT",
+      "DistilBERT",
+      0.725
+    ],
+    [
+      "BERT",
+      "Hugging Face",
+      0.7
+    ],
+    [
+      "BERT",
+      "Keras",
+      0.728
+    ],
+    [
+      "BERT",
+      "LightGBM",
+      0.721
+    ],
+    [
+      "BERT",
+      "Llama",
+      0.694
+    ],
+    [
+      "BERT",
+      "Mistral",
+      0.714
+    ],
+    [
+      "BERT",
+      "TensorFlow",
+      0.715
+    ],
+    [
+      "Bash",
+      "Linux",
+      0.805
+    ],
+    [
+      "Bash",
+      "Shell script",
+      0.83
+    ],
+    [
+      "Bash",
+      "UNIX",
+      0.772
+    ],
+    [
+      "Bash",
+      "UNIX Shell",
+      0.809
+    ],
+    [
+      "Bentley MicroStation",
+      "Dassault Systemes SolidWorks",
+      0.81
+    ],
+    [
+      "Bentley MicroStation",
+      "DistilBERT",
+      0.699
+    ],
+    [
+      "Bentley MicroStation",
+      "NavisWorks Jetstream",
+      0.827
+    ],
+    [
+      "Bootstrap",
+      "Cascading style sheets CSS",
+      0.719
+    ],
+    [
+      "Bootstrap",
+      "Drupal",
+      0.767
+    ],
+    [
+      "Bootstrap",
+      "Google Angular",
+      0.74
+    ],
+    [
+      "Bootstrap",
+      "JavaScript",
+      0.748
+    ],
+    [
+      "Bootstrap",
+      "Node.js",
+      0.746
+    ],
+    [
+      "Bootstrap",
+      "React",
+      0.755
+    ],
+    [
+      "Border Gateway Protocol BGP",
+      "Cisco Webex",
+      0.66
+    ],
+    [
+      "Border Gateway Protocol BGP",
+      "HubSpot software",
+      0.653
+    ],
+    [
+      "Border Gateway Protocol BGP",
+      "IBM Terraform",
+      0.662
+    ],
+    [
+      "Border Gateway Protocol BGP",
+      "MITRE ATT&CK software",
+      0.661
+    ],
+    [
+      "Border Gateway Protocol BGP",
+      "Portswigger BurP Suite",
+      0.68
+    ],
+    [
+      "C",
+      "C#",
+      0.75
+    ],
+    [
+      "C",
+      "C++",
+      0.777
+    ],
+    [
+      "C",
+      "Jenkins CI",
+      0.699
+    ],
+    [
+      "C",
+      "Microsoft Visual Basic",
+      0.754
+    ],
+    [
+      "C",
+      "Microsoft Visual Studio",
+      0.763
+    ],
+    [
+      "C",
+      "Ruby",
+      0.752
+    ],
+    [
+      "C#",
+      "C++",
+      0.869
+    ],
+    [
+      "C#",
+      "Figma",
+      0.737
+    ],
+    [
+      "C#",
+      "Microsoft .NET Framework",
+      0.827
+    ],
+    [
+      "C#",
+      "Microsoft ASP.NET",
+      0.809
+    ],
+    [
+      "C#",
+      "Microsoft Visual Basic",
+      0.803
+    ],
+    [
+      "C#",
+      "Perl",
+      0.785
+    ],
+    [
+      "C#",
+      "Python",
+      0.817
+    ],
+    [
+      "C#",
+      "Swift",
+      0.823
+    ],
+    [
+      "C#",
+      "TypeScript",
+      0.841
+    ],
+    [
+      "C#",
+      "jQuery",
+      0.788
+    ],
+    [
+      "C++",
+      "Oracle Java",
+      0.824
+    ],
+    [
+      "C++",
+      "Perl",
+      0.817
+    ],
+    [
+      "C++",
+      "Python",
+      0.834
+    ],
+    [
+      "C++",
+      "R",
+      0.8
+    ],
+    [
+      "C++",
+      "Ruby",
+      0.77
+    ],
+    [
+      "C++",
+      "Rust programming language",
+      0.769
+    ],
+    [
+      "C++",
+      "Scala",
+      0.841
+    ],
+    [
+      "C++",
+      "Swift",
+      0.801
+    ],
+    [
+      "C++",
+      "TypeScript",
+      0.822
+    ],
+    [
+      "C++",
+      "Unity Technologies Unity",
+      0.778
+    ],
+    [
+      "C++",
+      "Unreal Technology Unreal Engine",
+      0.711
+    ],
+    [
+      "C++",
+      "jQuery",
+      0.785
+    ],
+    [
+      "Cascading style sheets CSS",
+      "Extensible markup language XML",
+      0.73
+    ],
+    [
+      "Cascading style sheets CSS",
+      "Facebook",
+      0.716
+    ],
+    [
+      "Cascading style sheets CSS",
+      "Hypertext markup language HTML",
+      0.763
+    ],
+    [
+      "Cascading style sheets CSS",
+      "WordPress",
+      0.72
+    ],
+    [
+      "CatBoost",
+      "Hugging Face",
+      0.702
+    ],
+    [
+      "CatBoost",
+      "Keras",
+      0.787
+    ],
+    [
+      "CatBoost",
+      "LightGBM",
+      0.869
+    ],
+    [
+      "CatBoost",
+      "Optuna",
+      0.759
+    ],
+    [
+      "CatBoost",
+      "PyTorch",
+      0.771
+    ],
+    [
+      "CatBoost",
+      "TensorFlow",
+      0.794
+    ],
+    [
+      "CatBoost",
+      "XGBoost",
+      0.856
+    ],
+    [
+      "Chef",
+      "IBM Terraform",
+      0.743
+    ],
+    [
+      "Chef",
+      "Perforce software",
+      0.717
+    ],
+    [
+      "Chef",
+      "Puppet",
+      0.793
+    ],
+    [
+      "Cisco Webex",
+      "IBM WebSphere MQ",
+      0.667
+    ],
+    [
+      "Cisco Webex",
+      "Jenkins CI",
+      0.669
+    ],
+    [
+      "Cisco Webex",
+      "Microsoft ASP.NET",
+      0.664
+    ],
+    [
+      "Cisco Webex",
+      "Zoom",
+      0.806
+    ],
+    [
+      "Dassault Systemes SolidWorks",
+      "NavisWorks Jetstream",
+      0.832
+    ],
+    [
+      "Dassault Systemes SolidWorks",
+      "Solidity",
+      0.732
+    ],
+    [
+      "Dassault Systemes SolidWorks",
+      "The MathWorks MATLAB",
+      0.788
+    ],
+    [
+      "DistilBERT",
+      "Mistral",
+      0.685
+    ],
+    [
+      "DistilBERT",
+      "NavisWorks Jetstream",
+      0.681
+    ],
+    [
+      "DistilBERT",
+      "Scala",
+      0.696
+    ],
+    [
+      "Django",
+      "Drupal",
+      0.805
+    ],
+    [
+      "Django",
+      "FastAPI",
+      0.72
+    ],
+    [
+      "Django",
+      "JavaScript",
+      0.787
+    ],
+    [
+      "Django",
+      "Microsoft ASP.NET",
+      0.762
+    ],
+    [
+      "Django",
+      "PHP",
+      0.791
+    ],
+    [
+      "Django",
+      "Python",
+      0.79
+    ],
+    [
+      "Django",
+      "WordPress",
+      0.754
+    ],
+    [
+      "Docker",
+      "GitHub",
+      0.762
+    ],
+    [
+      "Docker",
+      "GitLab",
+      0.74
+    ],
+    [
+      "Docker",
+      "Kubernetes",
+      0.77
+    ],
+    [
+      "Docker",
+      "Node.js",
+      0.752
+    ],
+    [
+      "Docker",
+      "Red Hat OpenShift",
+      0.739
+    ],
+    [
+      "Docker",
+      "Spring Boot",
+      0.703
+    ],
+    [
+      "Drupal",
+      "Extensible markup language XML",
+      0.725
+    ],
+    [
+      "Drupal",
+      "Facebook",
+      0.719
+    ],
+    [
+      "Drupal",
+      "Google Angular",
+      0.749
+    ],
+    [
+      "Drupal",
+      "Hypertext markup language HTML",
+      0.785
+    ],
+    [
+      "Drupal",
+      "JavaScript",
+      0.802
+    ],
+    [
+      "Drupal",
+      "Microsoft ASP.NET",
+      0.805
+    ],
+    [
+      "Drupal",
+      "PHP",
+      0.835
+    ],
+    [
+      "Drupal",
+      "RESTful API",
+      0.767
+    ],
+    [
+      "Drupal",
+      "React",
+      0.802
+    ],
+    [
+      "Drupal",
+      "Spring Framework",
+      0.737
+    ],
+    [
+      "Drupal",
+      "WordPress",
+      0.758
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "ESRI ArcGIS Survey 123",
+      0.901
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "ESRI ArcGIS software",
+      0.883
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "RockWare ArcMap",
+      0.728
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "SAS",
+      0.739
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "SAS JMP",
+      0.712
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "StataCorp Stata",
+      0.717
+    ],
+    [
+      "ESRI ArcGIS ArcPy",
+      "eClinicalWorks EHR software",
+      0.705
+    ],
+    [
+      "ESRI ArcGIS Survey 123",
+      "ESRI ArcGIS software",
+      0.898
+    ],
+    [
+      "ESRI ArcGIS Survey 123",
+      "QGIS",
+      0.712
+    ],
+    [
+      "ESRI ArcGIS Survey 123",
+      "RockWare ArcMap",
+      0.755
+    ],
+    [
+      "ESRI ArcGIS Survey 123",
+      "SAS",
+      0.723
+    ],
+    [
+      "ESRI ArcGIS Survey 123",
+      "eClinicalWorks EHR software",
+      0.714
+    ],
+    [
+      "ESRI ArcGIS software",
+      "Elasticsearch",
+      0.721
+    ],
+    [
+      "ESRI ArcGIS software",
+      "QGIS",
+      0.762
+    ],
+    [
+      "ESRI ArcGIS software",
+      "RockWare ArcMap",
+      0.789
+    ],
+    [
+      "Eclipse IDE",
+      "Microsoft Visual Studio",
+      0.757
+    ],
+    [
+      "Eclipse IDE",
+      "Oracle Java 2 Platform Enterprise Edition J2EE",
+      0.757
+    ],
+    [
+      "Eclipse IDE",
+      "Oracle SQL Developer",
+      0.754
+    ],
+    [
+      "Eclipse IDE",
+      "Unity Technologies Unity",
+      0.762
+    ],
+    [
+      "Elasticsearch",
+      "Informatica software",
+      0.761
+    ],
+    [
+      "Elasticsearch",
+      "MongoDB",
+      0.841
+    ],
+    [
+      "Elasticsearch",
+      "Perforce software",
+      0.78
+    ],
+    [
+      "Elasticsearch",
+      "Prometheus",
+      0.82
+    ],
+    [
+      "Elasticsearch",
+      "Slack",
+      0.761
+    ],
+    [
+      "Epic Systems",
+      "MEDITECH software",
+      0.703
+    ],
+    [
+      "Epic Systems",
+      "Oracle PeopleSoft",
+      0.629
+    ],
+    [
+      "Epic Systems",
+      "SAS",
+      0.631
+    ],
+    [
+      "Epic Systems",
+      "StataCorp Stata",
+      0.62
+    ],
+    [
+      "Epic Systems",
+      "eClinicalWorks EHR software",
+      0.712
+    ],
+    [
+      "Extensible markup language XML",
+      "Hypertext markup language HTML",
+      0.814
+    ],
+    [
+      "Extensible markup language XML",
+      "LangChain",
+      0.65
+    ],
+    [
+      "Extensible markup language XML",
+      "Microsoft ASP.NET",
+      0.725
+    ],
+    [
+      "Facebook",
+      "Hypertext markup language HTML",
+      0.764
+    ],
+    [
+      "Facebook",
+      "PHP",
+      0.718
+    ],
+    [
+      "Facebook",
+      "WordPress",
+      0.817
+    ],
+    [
+      "FastAPI",
+      "Microsoft ASP.NET",
+      0.701
+    ],
+    [
+      "FastAPI",
+      "RESTful API",
+      0.691
+    ],
+    [
+      "FastAPI",
+      "Spring Framework",
+      0.7
+    ],
+    [
+      "Figma",
+      "Grafana Labs Grafana Cloud",
+      0.724
+    ],
+    [
+      "Figma",
+      "Hugging Face",
+      0.674
+    ],
+    [
+      "Figma",
+      "RockWare ArcMap",
+      0.735
+    ],
+    [
+      "Figma",
+      "Unity Technologies Unity",
+      0.728
+    ],
+    [
+      "Figma",
+      "Zoom",
+      0.696
+    ],
+    [
+      "Git",
+      "GitHub",
+      0.8
+    ],
+    [
+      "Git",
+      "GitLab",
+      0.739
+    ],
+    [
+      "GitHub",
+      "GitLab",
+      0.827
+    ],
+    [
+      "GitHub",
+      "Red Hat OpenShift",
+      0.74
+    ],
+    [
+      "GitHub",
+      "Spring Boot",
+      0.763
+    ],
+    [
+      "GitLab",
+      "Kubernetes",
+      0.735
+    ],
+    [
+      "GitLab",
+      "Spring Boot",
+      0.709
+    ],
+    [
+      "Go",
+      "Microsoft Azure software",
+      0.73
+    ],
+    [
+      "Go",
+      "Microsoft Visual Basic",
+      0.742
+    ],
+    [
+      "Go",
+      "Microsoft Visual Studio",
+      0.741
+    ],
+    [
+      "Go",
+      "Puppet",
+      0.715
+    ],
+    [
+      "Go",
+      "Ruby",
+      0.731
+    ],
+    [
+      "Go",
+      "Unity Technologies Unity",
+      0.73
+    ],
+    [
+      "Google Analytics",
+      "Google Looker Analytics",
+      0.9
+    ],
+    [
+      "Google Analytics",
+      "Google Sheets",
+      0.748
+    ],
+    [
+      "Google Analytics",
+      "IBM SPSS Statistics",
+      0.752
+    ],
+    [
+      "Google Analytics",
+      "Snowflake",
+      0.773
+    ],
+    [
+      "Google Analytics",
+      "Tableau",
+      0.775
+    ],
+    [
+      "Google Android",
+      "Google Angular",
+      0.744
+    ],
+    [
+      "Google Android",
+      "Google Docs",
+      0.716
+    ],
+    [
+      "Google Android",
+      "Google Sheets",
+      0.711
+    ],
+    [
+      "Google Android",
+      "Linux",
+      0.709
+    ],
+    [
+      "Google Angular",
+      "Grafana Labs Grafana Cloud",
+      0.713
+    ],
+    [
+      "Google Angular",
+      "JavaScript",
+      0.766
+    ],
+    [
+      "Google Angular",
+      "Node.js",
+      0.772
+    ],
+    [
+      "Google Angular",
+      "Vue.js",
+      0.752
+    ],
+    [
+      "Google Docs",
+      "Google Sheets",
+      0.791
+    ],
+    [
+      "Google Docs",
+      "Google Workspace software",
+      0.769
+    ],
+    [
+      "Google Docs",
+      "Microsoft Excel",
+      0.734
+    ],
+    [
+      "Google Docs",
+      "Microsoft SharePoint",
+      0.737
+    ],
+    [
+      "Google Looker Analytics",
+      "Google Sheets",
+      0.751
+    ],
+    [
+      "Google Looker Analytics",
+      "Microsoft Power BI",
+      0.814
+    ],
+    [
+      "Google Looker Analytics",
+      "StataCorp Stata",
+      0.719
+    ],
+    [
+      "Google Looker Analytics",
+      "Tableau",
+      0.843
+    ],
+    [
+      "Google Sheets",
+      "Google Workspace software",
+      0.77
+    ],
+    [
+      "Google Sheets",
+      "Microsoft Excel",
+      0.891
+    ],
+    [
+      "Google Workspace software",
+      "Microsoft Excel",
+      0.734
+    ],
+    [
+      "Google Workspace software",
+      "Microsoft SharePoint",
+      0.744
+    ],
+    [
+      "Google Workspace software",
+      "Workday software",
+      0.731
+    ],
+    [
+      "Grafana Labs Grafana Cloud",
+      "Tableau",
+      0.723
+    ],
+    [
+      "Grafana Labs Grafana Cloud",
+      "Unity Technologies Unity",
+      0.711
+    ],
+    [
+      "GraphQL",
+      "IBM DB2",
+      0.835
+    ],
+    [
+      "GraphQL",
+      "NoSQL",
+      0.82
+    ],
+    [
+      "GraphQL",
+      "PostgreSQL",
+      0.839
+    ],
+    [
+      "GraphQL",
+      "PySpark",
+      0.818
+    ],
+    [
+      "GraphQL",
+      "Structured query language SQL",
+      0.871
+    ],
+    [
+      "GraphQL",
+      "Tableau",
+      0.785
+    ],
+    [
+      "GraphQL",
+      "Transact-SQL",
+      0.848
+    ],
+    [
+      "Hibernate ORM",
+      "PostgreSQL",
+      0.819
+    ],
+    [
+      "Hibernate ORM",
+      "Teradata Database",
+      0.789
+    ],
+    [
+      "HubSpot software",
+      "Marketo Marketing Automation",
+      0.79
+    ],
+    [
+      "HubSpot software",
+      "Metasploit",
+      0.719
+    ],
+    [
+      "HubSpot software",
+      "Salesforce software",
+      0.763
+    ],
+    [
+      "Hugging Face",
+      "LangChain",
+      0.68
+    ],
+    [
+      "Hugging Face",
+      "Optuna",
+      0.671
+    ],
+    [
+      "Hugging Face",
+      "Puppet",
+      0.671
+    ],
+    [
+      "Hugging Face",
+      "PyTorch",
+      0.7
+    ],
+    [
+      "Hugging Face",
+      "TensorFlow",
+      0.678
+    ],
+    [
+      "Hypertext markup language HTML",
+      "JavaScript",
+      0.797
+    ],
+    [
+      "Hypertext markup language HTML",
+      "Microsoft ASP.NET",
+      0.775
+    ],
+    [
+      "Hypertext markup language HTML",
+      "Mozilla Firefox",
+      0.706
+    ],
+    [
+      "Hypertext markup language HTML",
+      "PHP",
+      0.779
+    ],
+    [
+      "Hypertext markup language HTML",
+      "WordPress",
+      0.756
+    ],
+    [
+      "IBM DB2",
+      "IBM SPSS Statistics",
+      0.752
+    ],
+    [
+      "IBM DB2",
+      "Microsoft Access",
+      0.845
+    ],
+    [
+      "IBM DB2",
+      "Microsoft SQL Server",
+      0.849
+    ],
+    [
+      "IBM DB2",
+      "NumPy",
+      0.812
+    ],
+    [
+      "IBM DB2",
+      "Oracle Database",
+      0.846
+    ],
+    [
+      "IBM DB2",
+      "Prometheus",
+      0.812
+    ],
+    [
+      "IBM DB2",
+      "ServiceNow",
+      0.81
+    ],
+    [
+      "IBM DB2",
+      "Structured query language SQL",
+      0.84
+    ],
+    [
+      "IBM DB2",
+      "Teradata Database",
+      0.811
+    ],
+    [
+      "IBM DB2",
+      "Yardi software",
+      0.83
+    ],
+    [
+      "IBM DB2",
+      "pandas",
+      0.826
+    ],
+    [
+      "IBM SPSS Statistics",
+      "SAS",
+      0.807
+    ],
+    [
+      "IBM SPSS Statistics",
+      "SAS JMP",
+      0.75
+    ],
+    [
+      "IBM SPSS Statistics",
+      "StataCorp Stata",
+      0.778
+    ],
+    [
+      "IBM SPSS Statistics",
+      "The MathWorks MATLAB",
+      0.746
+    ],
+    [
+      "IBM SPSS Statistics",
+      "pandas",
+      0.777
+    ],
+    [
+      "IBM Terraform",
+      "IBM WebSphere MQ",
+      0.781
+    ],
+    [
+      "IBM Terraform",
+      "Puppet",
+      0.768
+    ],
+    [
+      "IBM WebSphere MQ",
+      "Microsoft Azure Data Factory",
+      0.828
+    ],
+    [
+      "IBM WebSphere MQ",
+      "Microsoft Internet Information Services (IIS) Manager",
+      0.764
+    ],
+    [
+      "IBM WebSphere MQ",
+      "Oracle Cloud software",
+      0.814
+    ],
+    [
+      "IBM WebSphere MQ",
+      "Qualys Cloud Platform",
+      0.718
+    ],
+    [
+      "IBM WebSphere MQ",
+      "Splunk Enterprise",
+      0.789
+    ],
+    [
+      "Informatica software",
+      "MEDITECH software",
+      0.702
+    ],
+    [
+      "Informatica software",
+      "Microsoft SharePoint",
+      0.752
+    ],
+    [
+      "Informatica software",
+      "Perforce software",
+      0.831
+    ],
+    [
+      "Informatica software",
+      "StataCorp Stata",
+      0.718
+    ],
+    [
+      "Informatica software",
+      "Tableau",
+      0.757
+    ],
+    [
+      "Informatica software",
+      "Teradata Database",
+      0.767
+    ],
+    [
+      "Informatica software",
+      "eClinicalWorks EHR software",
+      0.717
+    ],
+    [
+      "JUnit",
+      "Kali Linux",
+      0.723
+    ],
+    [
+      "JUnit",
+      "MITRE ATT&CK software",
+      0.7
+    ],
+    [
+      "JUnit",
+      "Selenium",
+      0.726
+    ],
+    [
+      "JUnit",
+      "TestNG",
+      0.742
+    ],
+    [
+      "JavaScript",
+      "JavaScript Object Notation JSON",
+      0.807
+    ],
+    [
+      "JavaScript",
+      "Microsoft ASP.NET",
+      0.799
+    ],
+    [
+      "JavaScript",
+      "Mozilla Firefox",
+      0.715
+    ],
+    [
+      "JavaScript",
+      "Node.js",
+      0.857
+    ],
+    [
+      "JavaScript",
+      "PHP",
+      0.827
+    ],
+    [
+      "JavaScript",
+      "RESTful API",
+      0.756
+    ],
+    [
+      "JavaScript",
+      "React",
+      0.823
+    ],
+    [
+      "JavaScript",
+      "React Native",
+      0.719
+    ],
+    [
+      "JavaScript",
+      "Selenium",
+      0.736
+    ],
+    [
+      "JavaScript",
+      "Spring Framework",
+      0.753
+    ],
+    [
+      "JavaScript",
+      "Vue.js",
+      0.826
+    ],
+    [
+      "JavaScript",
+      "jQuery",
+      0.843
+    ],
+    [
+      "JavaScript Object Notation JSON",
+      "TypeScript",
+      0.757
+    ],
+    [
+      "JavaScript Object Notation JSON",
+      "Vue.js",
+      0.728
+    ],
+    [
+      "JavaScript Object Notation JSON",
+      "jQuery",
+      0.767
+    ],
+    [
+      "Jenkins CI",
+      "Microsoft Power Automate",
+      0.718
+    ],
+    [
+      "Jenkins CI",
+      "Microsoft Power Platform software",
+      0.716
+    ],
+    [
+      "Jenkins CI",
+      "Oracle PeopleSoft",
+      0.698
+    ],
+    [
+      "Jenkins CI",
+      "Unity Technologies Unity",
+      0.706
+    ],
+    [
+      "Kali Linux",
+      "Linux",
+      0.74
+    ],
+    [
+      "Kali Linux",
+      "MITRE ATT&CK software",
+      0.765
+    ],
+    [
+      "Kali Linux",
+      "Microsoft Playwright",
+      0.702
+    ],
+    [
+      "Kali Linux",
+      "TestNG",
+      0.745
+    ],
+    [
+      "Keras",
+      "LightGBM",
+      0.761
+    ],
+    [
+      "Keras",
+      "Mistral",
+      0.707
+    ],
+    [
+      "Keras",
+      "Optuna",
+      0.737
+    ],
+    [
+      "Keras",
+      "PyTorch",
+      0.817
+    ],
+    [
+      "Keras",
+      "TensorFlow",
+      0.912
+    ],
+    [
+      "Keras",
+      "XGBoost",
+      0.733
+    ],
+    [
+      "Kubernetes",
+      "Red Hat OpenShift",
+      0.754
+    ],
+    [
+      "Kubernetes",
+      "Splunk Enterprise",
+      0.753
+    ],
+    [
+      "Kubernetes",
+      "Spring Boot",
+      0.714
+    ],
+    [
+      "LangChain",
+      "Llama",
+      0.698
+    ],
+    [
+      "LangChain",
+      "Mistral",
+      0.652
+    ],
+    [
+      "LangChain",
+      "Node.js",
+      0.647
+    ],
+    [
+      "LightGBM",
+      "Optuna",
+      0.762
+    ],
+    [
+      "LightGBM",
+      "PyTorch",
+      0.776
+    ],
+    [
+      "LightGBM",
+      "TensorFlow",
+      0.791
+    ],
+    [
+      "LightGBM",
+      "XGBoost",
+      0.876
+    ],
+    [
+      "Linux",
+      "Microsoft Windows",
+      0.757
+    ],
+    [
+      "Linux",
+      "Postman",
+      0.674
+    ],
+    [
+      "Linux",
+      "Puppet",
+      0.718
+    ],
+    [
+      "Linux",
+      "Red Hat Enterprise Linux",
+      0.788
+    ],
+    [
+      "Linux",
+      "Shell script",
+      0.774
+    ],
+    [
+      "Linux",
+      "UNIX",
+      0.843
+    ],
+    [
+      "Linux",
+      "UNIX Shell",
+      0.792
+    ],
+    [
+      "Llama",
+      "Mistral",
+      0.739
+    ],
+    [
+      "Llama",
+      "MongoDB",
+      0.691
+    ],
+    [
+      "Llama",
+      "Optuna",
+      0.702
+    ],
+    [
+      "MEDITECH software",
+      "SAS",
+      0.674
+    ],
+    [
+      "MEDITECH software",
+      "Selenium",
+      0.692
+    ],
+    [
+      "MEDITECH software",
+      "eClinicalWorks EHR software",
+      0.788
+    ],
+    [
+      "MITRE ATT&CK software",
+      "Metasploit",
+      0.701
+    ],
+    [
+      "MITRE ATT&CK software",
+      "REST Assured",
+      0.76
+    ],
+    [
+      "MITRE ATT&CK software",
+      "TestNG",
+      0.713
+    ],
+    [
+      "Marketo Marketing Automation",
+      "Microsoft Power Automate",
+      0.724
+    ],
+    [
+      "Marketo Marketing Automation",
+      "Microsoft Power BI",
+      0.689
+    ],
+    [
+      "Marketo Marketing Automation",
+      "Microsoft Power Platform software",
+      0.701
+    ],
+    [
+      "Marketo Marketing Automation",
+      "Salesforce software",
+      0.756
+    ],
+    [
+      "Metasploit",
+      "Nmap",
+      0.822
+    ],
+    [
+      "Metasploit",
+      "Portswigger BurP Suite",
+      0.831
+    ],
+    [
+      "Metasploit",
+      "REST Assured",
+      0.733
+    ],
+    [
+      "Metasploit",
+      "Single sign-on SSO",
+      0.653
+    ],
+    [
+      "Metasploit",
+      "Tenable Nessus",
+      0.829
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft ASP.NET",
+      0.823
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft Azure DevOps Services",
+      0.799
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft Azure software",
+      0.85
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft PowerShell",
+      0.779
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft Team Foundation Server",
+      0.763
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft Visual Basic",
+      0.816
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft Visual Basic for Applications VBA",
+      0.773
+    ],
+    [
+      "Microsoft .NET Framework",
+      "Microsoft Visual Studio",
+      0.852
+    ],
+    [
+      "Microsoft ASP.NET",
+      "Microsoft Active Directory",
+      0.759
+    ],
+    [
+      "Microsoft ASP.NET",
+      "Microsoft Active Server Pages ASP",
+      0.87
+    ],
+    [
+      "Microsoft ASP.NET",
+      "Mozilla Firefox",
+      0.69
+    ],
+    [
+      "Microsoft ASP.NET",
+      "PHP",
+      0.783
+    ],
+    [
+      "Microsoft Access",
+      "Microsoft Excel",
+      0.778
+    ],
+    [
+      "Microsoft Access",
+      "Microsoft SQL Server",
+      0.913
+    ],
+    [
+      "Microsoft Access",
+      "Microsoft SQL Server Reporting Services SSRS",
+      0.733
+    ],
+    [
+      "Microsoft Access",
+      "Microsoft SharePoint",
+      0.773
+    ],
+    [
+      "Microsoft Access",
+      "Oracle Database",
+      0.862
+    ],
+    [
+      "Microsoft Access",
+      "Prometheus",
+      0.805
+    ],
+    [
+      "Microsoft Access",
+      "ServiceNow",
+      0.848
+    ],
+    [
+      "Microsoft Access",
+      "Structured query language SQL",
+      0.849
+    ],
+    [
+      "Microsoft Access",
+      "Teradata Database",
+      0.814
+    ],
+    [
+      "Microsoft Access",
+      "Transact-SQL",
+      0.843
+    ],
+    [
+      "Microsoft Access",
+      "Yardi software",
+      0.828
+    ],
+    [
+      "Microsoft Active Directory",
+      "Microsoft Active Server Pages ASP",
+      0.807
+    ],
+    [
+      "Microsoft Active Directory",
+      "Microsoft Internet Information Services (IIS)",
+      0.754
+    ],
+    [
+      "Microsoft Active Directory",
+      "Microsoft Internet Information Services (IIS) Manager",
+      0.748
+    ],
+    [
+      "Microsoft Active Directory",
+      "Microsoft SharePoint",
+      0.752
+    ],
+    [
+      "Microsoft Active Directory",
+      "Single sign-on SSO",
+      0.66
+    ],
+    [
+      "Microsoft Active Server Pages ASP",
+      "Microsoft Internet Information Services (IIS)",
+      0.755
+    ],
+    [
+      "Microsoft Active Server Pages ASP",
+      "Microsoft Internet Information Services (IIS) Manager",
+      0.749
+    ],
+    [
+      "Microsoft Active Server Pages ASP",
+      "Microsoft SharePoint",
+      0.739
+    ],
+    [
+      "Microsoft Azure Data Factory",
+      "Microsoft Azure software",
+      0.805
+    ],
+    [
+      "Microsoft Azure Data Factory",
+      "Microsoft Internet Information Services (IIS) Manager",
+      0.752
+    ],
+    [
+      "Microsoft Azure Data Factory",
+      "Oracle Cloud software",
+      0.806
+    ],
+    [
+      "Microsoft Azure Data Factory",
+      "Slack",
+      0.755
+    ],
+    [
+      "Microsoft Azure Data Factory",
+      "Splunk Enterprise",
+      0.792
+    ],
+    [
+      "Microsoft Azure DevOps Services",
+      "Microsoft Azure software",
+      0.9
+    ],
+    [
+      "Microsoft Azure DevOps Services",
+      "Microsoft PowerShell",
+      0.781
+    ],
+    [
+      "Microsoft Azure DevOps Services",
+      "Microsoft Visual Studio",
+      0.771
+    ],
+    [
+      "Microsoft Azure DevOps Services",
+      "Oracle SQL Developer",
+      0.764
+    ],
+    [
+      "Microsoft Azure software",
+      "Microsoft PowerShell",
+      0.825
+    ],
+    [
+      "Microsoft Azure software",
+      "Microsoft Team Foundation Server",
+      0.735
+    ],
+    [
+      "Microsoft Azure software",
+      "Microsoft Teams",
+      0.75
+    ],
+    [
+      "Microsoft Azure software",
+      "Microsoft Visual Basic",
+      0.809
+    ],
+    [
+      "Microsoft Azure software",
+      "Microsoft Visual Basic for Applications VBA",
+      0.767
+    ],
+    [
+      "Microsoft Azure software",
+      "Microsoft Visual Studio",
+      0.841
+    ],
+    [
+      "Microsoft Azure software",
+      "Oracle SQL Developer",
+      0.78
+    ],
+    [
+      "Microsoft Excel",
+      "Microsoft SharePoint",
+      0.773
+    ],
+    [
+      "Microsoft Excel",
+      "Microsoft Visual Basic",
+      0.774
+    ],
+    [
+      "Microsoft Excel",
+      "Microsoft Windows",
+      0.769
+    ],
+    [
+      "Microsoft Internet Information Services (IIS)",
+      "Microsoft Internet Information Services (IIS) Manager",
+      0.97
+    ],
+    [
+      "Microsoft Internet Information Services (IIS)",
+      "Microsoft SQL Server",
+      0.759
+    ],
+    [
+      "Microsoft Internet Information Services (IIS)",
+      "Microsoft SQL Server Integration Services SSIS",
+      0.758
+    ],
+    [
+      "Microsoft Internet Information Services (IIS)",
+      "Microsoft Windows Server",
+      0.78
+    ],
+    [
+      "Microsoft Internet Information Services (IIS) Manager",
+      "Microsoft SQL Server Integration Services SSIS",
+      0.739
+    ],
+    [
+      "Microsoft Internet Information Services (IIS) Manager",
+      "Microsoft Windows Server",
+      0.787
+    ],
+    [
+      "Microsoft Playwright",
+      "Microsoft Power Automate",
+      0.69
+    ],
+    [
+      "Microsoft Playwright",
+      "Microsoft PowerShell",
+      0.691
+    ],
+    [
+      "Microsoft Playwright",
+      "REST Assured",
+      0.701
+    ],
+    [
+      "Microsoft Power Automate",
+      "Microsoft Power BI",
+      0.806
+    ],
+    [
+      "Microsoft Power Automate",
+      "Microsoft Power Platform software",
+      0.916
+    ],
+    [
+      "Microsoft Power Automate",
+      "Microsoft PowerShell",
+      0.75
+    ],
+    [
+      "Microsoft Power Automate",
+      "Microsoft SQL Server Integration Services SSIS",
+      0.732
+    ],
+    [
+      "Microsoft Power Automate",
+      "Workday software",
+      0.726
+    ],
+    [
+      "Microsoft Power BI",
+      "Microsoft Power Platform software",
+      0.828
+    ],
+    [
+      "Microsoft Power BI",
+      "Tableau",
+      0.807
+    ],
+    [
+      "Microsoft Power BI",
+      "eMASS",
+      0.74
+    ],
+    [
+      "Microsoft Power Platform software",
+      "Microsoft PowerShell",
+      0.761
+    ],
+    [
+      "Microsoft Power Platform software",
+      "Microsoft SQL Server Integration Services SSIS",
+      0.762
+    ],
+    [
+      "Microsoft Power Platform software",
+      "Microsoft Teams",
+      0.745
+    ],
+    [
+      "Microsoft Power Platform software",
+      "SAP software",
+      0.76
+    ],
+    [
+      "Microsoft Power Platform software",
+      "Salesforce software",
+      0.735
+    ],
+    [
+      "Microsoft PowerShell",
+      "Microsoft Visual Basic",
+      0.788
+    ],
+    [
+      "Microsoft PowerShell",
+      "Microsoft Visual Basic for Applications VBA",
+      0.755
+    ],
+    [
+      "Microsoft PowerShell",
+      "Microsoft Visual Studio",
+      0.783
+    ],
+    [
+      "Microsoft PowerShell",
+      "Microsoft Windows",
+      0.761
+    ],
+    [
+      "Microsoft PowerShell",
+      "Microsoft Windows Server",
+      0.769
+    ],
+    [
+      "Microsoft PowerShell",
+      "Shell script",
+      0.749
+    ],
+    [
+      "Microsoft SQL Server",
+      "Microsoft SQL Server Integration Services SSIS",
+      0.761
+    ],
+    [
+      "Microsoft SQL Server",
+      "Microsoft SQL Server Reporting Services SSRS",
+      0.83
+    ],
+    [
+      "Microsoft SQL Server",
+      "Oracle Database",
+      0.879
+    ],
+    [
+      "Microsoft SQL Server",
+      "ServiceNow",
+      0.818
+    ],
+    [
+      "Microsoft SQL Server",
+      "Structured query language SQL",
+      0.867
+    ],
+    [
+      "Microsoft SQL Server",
+      "Transact-SQL",
+      0.87
+    ],
+    [
+      "Microsoft SQL Server",
+      "Yardi software",
+      0.823
+    ],
+    [
+      "Microsoft SQL Server Integration Services SSIS",
+      "Microsoft SQL Server Reporting Services SSRS",
+      0.739
+    ],
+    [
+      "Microsoft SQL Server Integration Services SSIS",
+      "Single sign-on SSO",
+      0.706
+    ],
+    [
+      "Microsoft SQL Server Reporting Services SSRS",
+      "MySQL",
+      0.73
+    ],
+    [
+      "Microsoft SQL Server Reporting Services SSRS",
+      "Oracle PL/SQL",
+      0.73
+    ],
+    [
+      "Microsoft SharePoint",
+      "Microsoft Teams",
+      0.744
+    ],
+    [
+      "Microsoft SharePoint",
+      "Perforce software",
+      0.769
+    ],
+    [
+      "Microsoft Team Foundation Server",
+      "Microsoft Teams",
+      0.89
+    ],
+    [
+      "Microsoft Team Foundation Server",
+      "Microsoft Windows Server",
+      0.764
+    ],
+    [
+      "Microsoft Teams",
+      "Microsoft Visual Studio",
+      0.747
+    ],
+    [
+      "Microsoft Visual Basic",
+      "Microsoft Visual Basic for Applications VBA",
+      0.932
+    ],
+    [
+      "Microsoft Visual Basic",
+      "Microsoft Visual Studio",
+      0.921
+    ],
+    [
+      "Microsoft Visual Basic",
+      "Oracle SQL Developer",
+      0.772
+    ],
+    [
+      "Microsoft Visual Basic",
+      "Scikit-learn",
+      0.734
+    ],
+    [
+      "Microsoft Visual Basic",
+      "Unity Technologies Unity",
+      0.777
+    ],
+    [
+      "Microsoft Visual Basic for Applications VBA",
+      "Microsoft Visual Studio",
+      0.858
+    ],
+    [
+      "Microsoft Visual Studio",
+      "Unity Technologies Unity",
+      0.798
+    ],
+    [
+      "Microsoft Visual Studio",
+      "Unreal Technology Unreal Engine",
+      0.726
+    ],
+    [
+      "Microsoft Windows",
+      "Microsoft Windows Server",
+      0.861
+    ],
+    [
+      "Microsoft Windows",
+      "Postman",
+      0.671
+    ],
+    [
+      "Microsoft Windows",
+      "UNIX",
+      0.766
+    ],
+    [
+      "Microsoft Windows",
+      "UNIX Shell",
+      0.728
+    ],
+    [
+      "Microsoft Windows Server",
+      "Single sign-on SSO",
+      0.664
+    ],
+    [
+      "Mistral",
+      "Scala",
+      0.702
+    ],
+    [
+      "Mistral",
+      "TensorFlow",
+      0.698
+    ],
+    [
+      "MongoDB",
+      "MySQL",
+      0.822
+    ],
+    [
+      "MongoDB",
+      "NoSQL",
+      0.845
+    ],
+    [
+      "MongoDB",
+      "Node.js",
+      0.791
+    ],
+    [
+      "MongoDB",
+      "NumPy",
+      0.804
+    ],
+    [
+      "MongoDB",
+      "Perforce software",
+      0.775
+    ],
+    [
+      "MongoDB",
+      "PostgreSQL",
+      0.855
+    ],
+    [
+      "MongoDB",
+      "Prometheus",
+      0.806
+    ],
+    [
+      "MongoDB",
+      "pandas",
+      0.824
+    ],
+    [
+      "Mozilla Firefox",
+      "Selenium",
+      0.733
+    ],
+    [
+      "MySQL",
+      "NoSQL",
+      0.842
+    ],
+    [
+      "MySQL",
+      "Oracle Database",
+      0.838
+    ],
+    [
+      "MySQL",
+      "Oracle PL/SQL",
+      0.845
+    ],
+    [
+      "MySQL",
+      "PostgreSQL",
+      0.864
+    ],
+    [
+      "MySQL",
+      "Redis",
+      0.794
+    ],
+    [
+      "MySQL",
+      "Structured query language SQL",
+      0.838
+    ],
+    [
+      "MySQL",
+      "Teradata Database",
+      0.808
+    ],
+    [
+      "Nmap",
+      "NoSQL",
+      0.737
+    ],
+    [
+      "Nmap",
+      "Portswigger BurP Suite",
+      0.811
+    ],
+    [
+      "Nmap",
+      "REST Assured",
+      0.746
+    ],
+    [
+      "Nmap",
+      "Tenable Nessus",
+      0.816
+    ],
+    [
+      "Nmap",
+      "eMASS",
+      0.725
+    ],
+    [
+      "NoSQL",
+      "PostgreSQL",
+      0.857
+    ],
+    [
+      "NoSQL",
+      "Structured query language SQL",
+      0.82
+    ],
+    [
+      "Node.js",
+      "RESTful API",
+      0.787
+    ],
+    [
+      "Node.js",
+      "React",
+      0.82
+    ],
+    [
+      "Node.js",
+      "React Native",
+      0.737
+    ],
+    [
+      "Node.js",
+      "Vue.js",
+      0.817
+    ],
+    [
+      "NumPy",
+      "PySpark",
+      0.827
+    ],
+    [
+      "NumPy",
+      "QGIS",
+      0.708
+    ],
+    [
+      "NumPy",
+      "Structured query language SQL",
+      0.799
+    ],
+    [
+      "NumPy",
+      "The MathWorks MATLAB",
+      0.764
+    ],
+    [
+      "NumPy",
+      "pandas",
+      0.867
+    ],
+    [
+      "Optuna",
+      "TensorFlow",
+      0.724
+    ],
+    [
+      "Optuna",
+      "XGBoost",
+      0.73
+    ],
+    [
+      "Oracle Cloud software",
+      "Oracle Java 2 Platform Enterprise Edition J2EE",
+      0.735
+    ],
+    [
+      "Oracle Cloud software",
+      "Oracle PL/SQL",
+      0.8
+    ],
+    [
+      "Oracle Cloud software",
+      "Oracle PeopleSoft",
+      0.808
+    ],
+    [
+      "Oracle Cloud software",
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      0.767
+    ],
+    [
+      "Oracle Cloud software",
+      "Qualys Cloud Platform",
+      0.768
+    ],
+    [
+      "Oracle Cloud software",
+      "Red Hat Enterprise Linux",
+      0.747
+    ],
+    [
+      "Oracle Cloud software",
+      "SAP software",
+      0.766
+    ],
+    [
+      "Oracle Cloud software",
+      "Salesforce software",
+      0.727
+    ],
+    [
+      "Oracle Cloud software",
+      "Splunk Enterprise",
+      0.838
+    ],
+    [
+      "Oracle Database",
+      "Oracle Java",
+      0.825
+    ],
+    [
+      "Oracle Database",
+      "Oracle PL/SQL",
+      0.871
+    ],
+    [
+      "Oracle Database",
+      "Oracle SQL Developer",
+      0.808
+    ],
+    [
+      "Oracle Database",
+      "ServiceNow",
+      0.8
+    ],
+    [
+      "Oracle Database",
+      "Structured query language SQL",
+      0.851
+    ],
+    [
+      "Oracle Database",
+      "Teradata Database",
+      0.817
+    ],
+    [
+      "Oracle Database",
+      "Transact-SQL",
+      0.837
+    ],
+    [
+      "Oracle Database",
+      "Yardi software",
+      0.816
+    ],
+    [
+      "Oracle Java",
+      "Oracle Java 2 Platform Enterprise Edition J2EE",
+      0.827
+    ],
+    [
+      "Oracle Java",
+      "Oracle SQL Developer",
+      0.817
+    ],
+    [
+      "Oracle Java",
+      "Scala",
+      0.796
+    ],
+    [
+      "Oracle Java 2 Platform Enterprise Edition J2EE",
+      "Oracle PeopleSoft",
+      0.761
+    ],
+    [
+      "Oracle Java 2 Platform Enterprise Edition J2EE",
+      "Oracle SQL Developer",
+      0.768
+    ],
+    [
+      "Oracle PL/SQL",
+      "Oracle PeopleSoft",
+      0.78
+    ],
+    [
+      "Oracle PL/SQL",
+      "Oracle SQL Developer",
+      0.815
+    ],
+    [
+      "Oracle PL/SQL",
+      "PostgreSQL",
+      0.844
+    ],
+    [
+      "Oracle PeopleSoft",
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      0.779
+    ],
+    [
+      "Oracle PeopleSoft",
+      "Red Hat Enterprise Linux",
+      0.749
+    ],
+    [
+      "Oracle PeopleSoft",
+      "SAP ERP",
+      0.801
+    ],
+    [
+      "Oracle PeopleSoft",
+      "SAP software",
+      0.809
+    ],
+    [
+      "Oracle PeopleSoft",
+      "Workday software",
+      0.824
+    ],
+    [
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      "SAP ERP",
+      0.751
+    ],
+    [
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      "SAP software",
+      0.765
+    ],
+    [
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      "Workday software",
+      0.757
+    ],
+    [
+      "PHP",
+      "WordPress",
+      0.773
+    ],
+    [
+      "Perforce software",
+      "Portswigger BurP Suite",
+      0.729
+    ],
+    [
+      "Perforce software",
+      "Salesforce software",
+      0.749
+    ],
+    [
+      "Perl",
+      "Python",
+      0.799
+    ],
+    [
+      "Perl",
+      "Scala",
+      0.782
+    ],
+    [
+      "Perl",
+      "jQuery",
+      0.772
+    ],
+    [
+      "Portswigger BurP Suite",
+      "Qualys Cloud Platform",
+      0.716
+    ],
+    [
+      "Portswigger BurP Suite",
+      "REST Assured",
+      0.737
+    ],
+    [
+      "Portswigger BurP Suite",
+      "Tenable Nessus",
+      0.797
+    ],
+    [
+      "PostgreSQL",
+      "R",
+      0.779
+    ],
+    [
+      "PostgreSQL",
+      "Redis",
+      0.794
+    ],
+    [
+      "PostgreSQL",
+      "Structured query language SQL",
+      0.862
+    ],
+    [
+      "Postman",
+      "Shell script",
+      0.654
+    ],
+    [
+      "Postman",
+      "UNIX",
+      0.675
+    ],
+    [
+      "Prometheus",
+      "pandas",
+      0.804
+    ],
+    [
+      "Puppet",
+      "Unity Technologies Unity",
+      0.714
+    ],
+    [
+      "PySpark",
+      "pandas",
+      0.859
+    ],
+    [
+      "PyTorch",
+      "TensorFlow",
+      0.861
+    ],
+    [
+      "PyTorch",
+      "XGBoost",
+      0.765
+    ],
+    [
+      "Python",
+      "R",
+      0.835
+    ],
+    [
+      "Python",
+      "Ruby",
+      0.813
+    ],
+    [
+      "Python",
+      "Rust programming language",
+      0.761
+    ],
+    [
+      "Python",
+      "Scala",
+      0.828
+    ],
+    [
+      "Python",
+      "Scikit-learn",
+      0.754
+    ],
+    [
+      "Python",
+      "Swift",
+      0.804
+    ],
+    [
+      "Python",
+      "TypeScript",
+      0.819
+    ],
+    [
+      "QGIS",
+      "Structured query language SQL",
+      0.699
+    ],
+    [
+      "QGIS",
+      "pandas",
+      0.71
+    ],
+    [
+      "Qualys Cloud Platform",
+      "Splunk Enterprise",
+      0.722
+    ],
+    [
+      "Qualys Cloud Platform",
+      "Tenable Nessus",
+      0.732
+    ],
+    [
+      "R",
+      "Scala",
+      0.833
+    ],
+    [
+      "R",
+      "pandas",
+      0.778
+    ],
+    [
+      "REST Assured",
+      "RESTful API",
+      0.747
+    ],
+    [
+      "REST Assured",
+      "Tenable Nessus",
+      0.75
+    ],
+    [
+      "REST Assured",
+      "TestNG",
+      0.714
+    ],
+    [
+      "RESTful API",
+      "Solidity",
+      0.734
+    ],
+    [
+      "RESTful API",
+      "Spring Framework",
+      0.744
+    ],
+    [
+      "React",
+      "React Native",
+      0.812
+    ],
+    [
+      "React",
+      "TypeScript",
+      0.784
+    ],
+    [
+      "React",
+      "Vue.js",
+      0.774
+    ],
+    [
+      "React Native",
+      "TypeScript",
+      0.725
+    ],
+    [
+      "React Native",
+      "Vue.js",
+      0.737
+    ],
+    [
+      "Red Hat Enterprise Linux",
+      "Red Hat OpenShift",
+      0.791
+    ],
+    [
+      "Red Hat Enterprise Linux",
+      "Redis",
+      0.768
+    ],
+    [
+      "Ruby",
+      "Rust programming language",
+      0.781
+    ],
+    [
+      "Ruby",
+      "Scala",
+      0.776
+    ],
+    [
+      "Ruby",
+      "Scikit-learn",
+      0.743
+    ],
+    [
+      "Rust programming language",
+      "Scala",
+      0.771
+    ],
+    [
+      "Rust programming language",
+      "Scikit-learn",
+      0.743
+    ],
+    [
+      "Rust programming language",
+      "Solidity",
+      0.745
+    ],
+    [
+      "Rust programming language",
+      "TypeScript",
+      0.764
+    ],
+    [
+      "Rust programming language",
+      "Unreal Technology Unreal Engine",
+      0.705
+    ],
+    [
+      "SAP ERP",
+      "SAP software",
+      0.988
+    ],
+    [
+      "SAP ERP",
+      "Splunk Enterprise",
+      0.764
+    ],
+    [
+      "SAP ERP",
+      "Workday software",
+      0.847
+    ],
+    [
+      "SAP software",
+      "Splunk Enterprise",
+      0.766
+    ],
+    [
+      "SAP software",
+      "Workday software",
+      0.846
+    ],
+    [
+      "SAS",
+      "SAS JMP",
+      0.899
+    ],
+    [
+      "SAS",
+      "StataCorp Stata",
+      0.761
+    ],
+    [
+      "SAS",
+      "The MathWorks MATLAB",
+      0.742
+    ],
+    [
+      "SAS JMP",
+      "The MathWorks MATLAB",
+      0.718
+    ],
+    [
+      "Scala",
+      "Swift",
+      0.845
+    ],
+    [
+      "Scala",
+      "TypeScript",
+      0.819
+    ],
+    [
+      "Scikit-learn",
+      "Swift",
+      0.737
+    ],
+    [
+      "Selenium",
+      "TestNG",
+      0.749
+    ],
+    [
+      "ServiceNow",
+      "Yardi software",
+      0.815
+    ],
+    [
+      "ServiceNow",
+      "Zoom",
+      0.702
+    ],
+    [
+      "Shell script",
+      "UNIX",
+      0.802
+    ],
+    [
+      "Shell script",
+      "UNIX Shell",
+      0.876
+    ],
+    [
+      "Single sign-on SSO",
+      "Tenable Nessus",
+      0.669
+    ],
+    [
+      "Slack",
+      "Splunk Enterprise",
+      0.777
+    ],
+    [
+      "Snowflake",
+      "Tableau",
+      0.75
+    ],
+    [
+      "Snowflake",
+      "TensorFlow",
+      0.743
+    ],
+    [
+      "Snowflake",
+      "pandas",
+      0.74
+    ],
+    [
+      "Solidity",
+      "Unity Technologies Unity",
+      0.737
+    ],
+    [
+      "Solidity",
+      "Unreal Technology Unreal Engine",
+      0.731
+    ],
+    [
+      "Splunk Enterprise",
+      "Workday software",
+      0.779
+    ],
+    [
+      "Splunk Enterprise",
+      "Zoom",
+      0.689
+    ],
+    [
+      "Spring Boot",
+      "Spring Framework",
+      0.767
+    ],
+    [
+      "Structured query language SQL",
+      "Tableau",
+      0.787
+    ],
+    [
+      "Structured query language SQL",
+      "Transact-SQL",
+      0.904
+    ],
+    [
+      "Structured query language SQL",
+      "pandas",
+      0.826
+    ],
+    [
+      "Swift",
+      "TypeScript",
+      0.82
+    ],
+    [
+      "TensorFlow",
+      "XGBoost",
+      0.764
+    ],
+    [
+      "Teradata Database",
+      "Transact-SQL",
+      0.81
+    ],
+    [
+      "Teradata Database",
+      "eMASS",
+      0.733
+    ],
+    [
+      "TypeScript",
+      "jQuery",
+      0.807
+    ],
+    [
+      "UNIX",
+      "UNIX Shell",
+      0.939
+    ],
+    [
+      "Unity Technologies Unity",
+      "Unreal Technology Unreal Engine",
+      0.788
+    ],
+    [
+      "Vue.js",
+      "jQuery",
+      0.778
+    ]
+  ],
+  "model": "BAAI/bge-small-en-v1.5"
+}
