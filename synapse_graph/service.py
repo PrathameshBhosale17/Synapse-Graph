@@ -1,0 +1,61 @@
+"""The same ranking flow powers HTTP, MCP and Streamlit."""
+
+import os
+from pathlib import Path
+from uuid import UUID
+
+from .assistant import explain
+from .documents import Vocabulary, read
+from .graph import load
+from .pipeline import Extractor, fingerprint
+from .scoring import rank
+from .storage import FileStore, NeoStore
+
+
+def check_batch(batch):
+    try:
+        parsed = UUID(batch)
+    except (ValueError, TypeError, AttributeError):
+        raise ValueError("Invalid session ID.") from None
+    if parsed.version != 4:
+        raise ValueError("Use a random UUID for the session.")
+    return str(parsed)
+
+
+class Service:
+    def __init__(self, directory=None, store=None):
+        path = Path(directory or os.getenv("SYNAPSE_STATE", "private"))
+        self.data, self.network = load()
+        self.store = store or (NeoStore() if os.getenv("NEO4J_URI") else FileStore(path))
+        if isinstance(self.store, NeoStore):
+            self.network = self.store.network(self.data)
+        self.extractor = Extractor(Vocabulary(self.data["skills"]), path)
+
+    def upload(self, batch, filename, content, cloud=False):
+        batch = check_batch(batch)
+        text = read(filename, content)
+        ident = fingerprint(text, cloud)
+        for row in self.store.profiles(batch):
+            if row["id"] == ident:
+                return {**row, "reused": True}
+        skills = self.extractor.extract(text, batch, cloud)
+        if not skills:
+            raise ValueError("No catalog skills found. Check the document text.")
+        profile = dict(id=ident, name=Path(filename).stem[:100], skills=skills)
+        created = self.store.save(batch, profile)
+        return {**profile, "reused": not created}
+
+    def job(self, batch, text, cloud=False):
+        return self.extractor.extract(text, check_batch(batch), cloud)
+
+    def ranking(self, batch, required):
+        if not required or not set(required) <= set(self.network):
+            raise ValueError("Extract the job skills before ranking.")
+        return rank(self.network, required, self.store.profiles(check_batch(batch)))
+
+    def ask(self, batch, required, question, cloud=False):
+        return explain(question, self.ranking(batch, required), cloud)
+
+    def close(self):
+        self.extractor.close()
+        self.store.close()
