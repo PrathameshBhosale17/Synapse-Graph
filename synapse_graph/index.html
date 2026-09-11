@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synapse Graph · Skill matching</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fa;color:#172941;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+header{background:#122239;color:white}.wrap{width:min(1140px,92%);margin:auto}
+nav,.row,.brand{display:flex;align-items:center;gap:15px}nav{min-height:74px;gap:30px}.brand{font-size:20px;font-weight:650;letter-spacing:-.7px;gap:10px}
+nav a{color:#abbad1;text-decoration:none;padding:25px 0 22px;border-bottom:3px solid transparent}
+nav a[aria-current],nav a:hover{color:white;border-color:#55dac3}
+#status{margin-left:auto;color:#9de6d8;font-size:13px}.row{justify-content:space-between;flex-wrap:wrap}
+main{padding:38px 0}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,36px);font-weight:650;letter-spacing:-1.2px}
+h2{font-size:18px;font-weight:650;margin-bottom:12px}p,small{color:#53667e}small{font-size:13px}
+.columns{display:grid;grid-template-columns:minmax(300px,2fr) minmax(0,3fr);gap:22px;margin:26px 0;align-items:start}
+section{background:white;border:1px solid #dce4ec;border-radius:16px;padding:24px;box-shadow:0 4px 12px #18304104}
+button,input,textarea,select{font:inherit;color:inherit}button{background:#086b60;color:white;border:none;border-radius:9px;font-weight:600;cursor:pointer;padding:11px 17px}
+button:hover{filter:brightness(.92)}button:disabled{opacity:.6;cursor:wait}.secondary{color:#213954;background:#e4ebf3}
+textarea,select,input[type=text]{display:block;border:1px solid #bcccdc;border-radius:9px;padding:12px;width:100%;background:#fcfdff}
+textarea{resize:vertical;min-height:118px;margin:10px 0 14px}#rank{width:100%}#files{width:100%;padding:15px 12px;background:#f7fafc;border:1px dashed #93a8bf;border-radius:10px;margin:6px 0}
+#files::file-selector-button{background:#dfe9f5;color:#254567;padding:8px;border:0;border-radius:6px;cursor:pointer}
+#pool{max-height:175px;overflow:auto;margin:10px 0 20px}#pool p{border-bottom:1px solid #ebeff5;padding:8px 0;overflow-wrap:anywhere}
+#pool strong{display:block;color:#233654}#cloudNote{margin-top:18px;font-size:14px}
+#message{color:#994421;font-weight:500;white-space:pre-line;margin-top:12px;overflow-wrap:anywhere}
+#empty{text-align:center;padding:58px 5px}#empty svg{display:block;margin:0 auto 14px}
+.chip{border-radius:6px;font-size:13px;padding:4px 8px;background:#e5edf6;display:inline-block;margin:0 5px 7px 0;overflow-wrap:anywhere}
+details{border-top:1px solid #e5ebf0;padding:15px 0}summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+summary b{float:right;color:#076d61;font-variant-numeric:tabular-nums}meter{display:block;width:100%;height:12px;margin-top:8px;accent-color:#098675}
+.detail{padding:7px 0;font-size:14px;overflow-wrap:anywhere}.direct{background:#daf5ec;color:#08684f}.missing{background:#fff1db;color:#8c5209}
+form{display:flex;gap:10px}#answer{white-space:pre-line;margin-top:14px;overflow-wrap:anywhere}#chat{padding-top:18px}
+footer{font-size:13px;color:#54657b}#evaluation p{margin:12px 0}#required{margin-bottom:10px}
+@media(max-width:760px){.columns{grid-template-columns:100%}nav{gap:16px;flex-wrap:wrap;padding:14px 0}nav a{padding:8px 0}
+#status{margin:0;width:100%}.brand{font-size:17px}main{padding:24px 0}section{padding:17px}form{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+<span class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+<path d="M6 8 25 6 7 26 26 24 6 8" fill="none" stroke="#53dcc1" stroke-width="2.5"/>
+<g fill="#8cf0da"><circle cx="6" cy="8" r="4"/><circle cx="25" cy="6" r="4"/><circle cx="7" cy="26" r="4"/><circle cx="26" cy="24" r="4"/></g></svg>Synapse Graph</span>
+<a href="/">Ranking</a><a href="/eval">Evaluation</a><span id="status">Connecting…</span>
+</nav></header>
+<main class="wrap">
+<div class="row">
+<div><h1 id="heading">Match résumés to a role</h1><p id="intro">Compare technical skills and inspect the evidence behind each score.</p></div>
+<div class="row" id="actions"><button id="reset" class="secondary">New batch</button><button id="demo">Try an example</button></div>
+</div>
+<div id="message" role="status"></div>
+<div class="columns">
+<section id="setup">
+<h2>1 &nbsp; Upload résumés</h2>
+<small>PDF with text, DOCX, TXT or MD · 5 MiB each</small>
+<input type="file" aria-label="Upload résumés" id="files" accept=".pdf,.docx,.txt,.md" multiple>
+<div id="pool"></div>
+<h2><label for="job">2 &nbsp; Describe the role</label></h2>
+<textarea id="job" maxlength="20000" placeholder="For example, a platform engineer with Python, Docker and Kubernetes experience."></textarea>
+<button id="rank">Rank by skill match</button>
+<div id="cloudNote"><label><input type="checkbox" id="cloud" disabled> Use GPT-5 mini</label><p id="privacy">Local keyword matching and score summaries only.</p></div>
+</section>
+<section id="evaluation" hidden><h2><label for="jobs">Sample role</label></h2><select id="jobs"></select>
+<p>Each role has six requirements and 18 synthetic profiles. Expand a score to inspect individual matches.</p>
+<small>These examples check ranking behavior. They do not measure real-world hiring accuracy.</small></section>
+<section>
+<div class="row"><h2>Ranked profiles</h2><small id="count"></small></div>
+<div id="required"></div>
+<div id="empty"><svg width="100" height="72" viewBox="0 0 100 72" aria-hidden="true">
+<path d="M12 24 43 11 85 33 56 61 12 24 85 33M43 11 56 61" fill="none" stroke="#bacedc" stroke-width="2"/>
+<g fill="#10a68c"><circle cx="12" cy="24" r="6"/><circle cx="85" cy="33" r="8"/><circle cx="56" cy="61" r="6"/></g>
+<circle cx="43" cy="11" r="8" fill="#296592"/></svg>
+<h2>Ready for your first match</h2><p>Upload résumés or try a fictional batch.</p></div>
+<div id="results"></div>
+<div id="chat" hidden><h2>Ask about the scores</h2>
+<form id="ask"><input id="question" type="text" maxlength="700" aria-label="Question" placeholder="Explain #1 and #2" required><button>Ask</button></form>
+<p id="answer" aria-live="polite"></p></div>
+</section>
+</div>
+<footer>For human review. Related skills suggest familiarity, not verified experience. New batches keep previous profiles in storage.</footer>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const evaluation = location.pathname === '/eval';
+let batch = localStorage.getItem('sg-batch') || crypto.randomUUID(), skills = [], busy = false;
+localStorage.setItem('sg-batch', batch);
+function add(parent, tag, text, cls='') {
+  const node = document.createElement(tag);
+  node.textContent = text; node.className = cls; parent.append(node); return node;
+}
+async function api(path, data) {
+  let options = {};
+  if (data instanceof FormData) options = {method:'POST', body:data};
+  else if (data) options = {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({batch,...data})};
+  const res = await fetch(path, options);
+  const body = await res.json().catch(() => null);
+  if (!res.ok || !body) throw new Error(body?.error || 'Cannot complete this request. Check the server.');
+  return body;
+}
+async function run(label, action) {
+  if (busy) return;
+  busy = true; el('message').textContent = label;
+  const active = document.querySelectorAll('button:enabled,input:enabled,textarea:enabled,select:enabled');
+  active.forEach(n => n.disabled = true);
+  try { await action(); el('message').textContent = ''; }
+  catch (err) { el('message').textContent = err.message; }
+  finally { active.forEach(n => n.disabled = false); busy = false; }
+}
+function display(rows, required) {
+  skills = required;
+  for (const id of ['required','results','answer']) el(id).replaceChildren();
+  el('empty').hidden = rows.length > 0;
+  el('chat').hidden = evaluation || !rows.length;
+  el('count').textContent = rows.length ? rows.length + ' profiles' : '';
+  for (const skill of skills) add(el('required'),'span',skill,'chip');
+  rows.forEach((row,i) => {
+    const d = add(el('results'),'details','');
+    const summary = add(d,'summary','#' + (i+1) + '  ' + row.name);
+    add(summary,'b',(100*row.score).toFixed(1) + '%');
+    const bar = add(summary,'meter',''); bar.value = row.score; bar.setAttribute('aria-label','Skill coverage');
+    for (const item of row.details) {
+      const line = add(d,'div','','detail');
+      add(line,'span',item.status,'chip ' + item.status);
+      add(line,'strong',item.skill + ' · ' + Math.round(100*item.credit) + '%');
+      if (item.path.length > 1) add(line,'p',item.path.join(' → '));
+    }
+  });
+}
+async function refresh() {
+  const profiles = await api('/api/candidates?batch=' + encodeURIComponent(batch));
+  el('pool').replaceChildren();
+  for (const p of profiles) {
+    const line = add(el('pool'),'p',''); add(line,'strong',p.name); add(line,'small',p.skills.join(' · '));
+  }
+}
+function reset() {
+  batch = crypto.randomUUID(); localStorage.setItem('sg-batch',batch);
+  display([],[]); el('pool').replaceChildren();
+  for (const id of ['job','files','question']) el(id).value = '';
+  el('cloud').checked = false; el('message').textContent = '';
+}
+async function upload(files) {
+  display([],[]); const errors = [];
+  for (const file of files) {
+    const data = new FormData(); data.append('batch',batch); data.append('file',file);
+    data.append('cloud',String(el('cloud').checked));
+    try { await api('/api/candidates',data); } catch (e) { errors.push(file.name + ' — ' + e.message); }
+  }
+  el('files').value = ''; await refresh();
+  if (errors.length) throw new Error(errors.join('\n'));
+}
+async function rank() {
+  display([],[]);
+  if (!el('pool').childElementCount) throw new Error('Upload at least one résumé first.');
+  const jd = await api('/api/jd_skills',{text:el('job').value,cloud:el('cloud').checked});
+  if (!jd.skills.length) throw new Error('No catalog skills found. Include the tools needed for this role.');
+  display(await api('/api/rank_pool',{skills:jd.skills}),jd.skills);
+}
+el('reset').onclick = reset;
+el('job').oninput = () => display([],[]);
+el('files').onchange = e => run('Reading résumés…',() => upload([...e.target.files]));
+el('rank').onclick = () => run('Checking job requirements…',rank);
+el('demo').onclick = () => run('Building an example…',async () => {
+  reset();
+  el('job').value = 'Platform engineer with Python, Docker, Kubernetes and Figma.';
+  await upload(['Python Docker','Figma','Python Docker Kubernetes Figma'].map((s,i) =>
+    new File([s],['River.txt','Sky.txt','Forest.txt'][i],{type:'text/plain'})));
+  await rank();
+});
+el('ask').onsubmit = e => {
+  e.preventDefault();
+  run('Checking scores…',async () => {
+    el('answer').textContent = '';
+    const reply = await api('/api/chat',{skills,question:el('question').value,cloud:el('cloud').checked});
+    el('answer').textContent = reply.answer;
+  });
+};
+document.querySelector('a[href="' + location.pathname + '"]').setAttribute('aria-current','page');
+run('Connecting…', async () => {
+  const health = await api('/health');
+  el('status').textContent = health.skills + ' skills · ' + health.roles + ' roles · ' + (health.storage === 'NeoStore' ? 'Neo4j' : 'SQLite');
+  if (!evaluation) {
+    await refresh();
+    if (health.cloud) {
+      el('privacy').textContent = 'When checked, uploaded document text, role text and questions with score details go to OpenAI. Use only with permission. Existing uploads stay unchanged.';
+      el('cloud').disabled = false;
+    }
+    return;
+  }
+  el('setup').hidden = el('actions').hidden = true;
+  el('actions').style.display = 'none'; el('evaluation').hidden = false;
+  el('heading').textContent = 'Evaluate the graph'; el('intro').textContent = 'Explore 30 reproducible matching scenarios.';
+  const jobs = await api('/api/jds');
+  for (const job of jobs) add(el('jobs'),'option',job.title).value = job.code;
+  const show = async () => {
+    const job = jobs[el('jobs').selectedIndex];
+    display(await api('/api/examples/' + encodeURIComponent(job.code)), job.required);
+  };
+  el('jobs').onchange = () => run('Checking example…',show);
+  await show();
+});
+</script>
+</body>
+</html>
