@@ -60,7 +60,7 @@ footer{font-size:13px;color:#54657b}#evaluation p{margin:12px 0}#required{margin
 <div id="cloudNote"><label><input type="checkbox" id="cloud" disabled> Use GPT-5 mini</label><p id="privacy">Local keyword matching and score summaries only.</p></div>
 </section>
 <section id="evaluation" hidden><h2><label for="jobs">Sample role</label></h2><select id="jobs"></select>
-<p>Each role has six requirements and 18 synthetic profiles. Expand a score to inspect individual matches.</p>
+<p>Each role has six requirements and 18 fictional profiles. Paired examples share the same direct matches. Their remaining tools come from the same occupation or from other roles.</p>
 <small>These examples check ranking behavior. They do not measure real-world hiring accuracy.</small></section>
 <section>
 <div class="row"><h2>Ranked profiles</h2><small id="count"></small></div>
@@ -115,6 +115,7 @@ function display(rows, required) {
   rows.forEach((row,i) => {
     const d = add(el('results'),'details','');
     const summary = add(d,'summary','#' + (i+1) + '  ' + row.name);
+    if (row.tier) add(summary,'small',' · ' + row.tier);
     add(summary,'b',(100*row.score).toFixed(1) + '%');
     const bar = add(summary,'meter',''); bar.value = row.score; bar.setAttribute('aria-label','Skill coverage');
     for (const item of row.details) {

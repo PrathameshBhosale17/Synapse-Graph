@@ -13,9 +13,8 @@ from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse
 
 from .assistant import CloudError, enabled
-from .benchmark import examples
+from .benchmark import examples, ranked_example
 from .documents import MAX_BYTES
-from .scoring import rank
 from .service import Service, check_batch
 
 
@@ -91,7 +90,7 @@ def create(service):
     async def example(request: Request):
         for j in jobs:
             if j["code"] == request.path_params["code"]:
-                return JSONResponse(rank(service.network, j["required"], j["profiles"]))
+                return JSONResponse(ranked_example(service.network, j))
         return JSONResponse({"error": "Unknown job"}, 404)
 
     @mcp.custom_route("/api/candidates", methods=["GET"])
@@ -127,7 +126,7 @@ def create(service):
                 if isinstance(payload, dict):
                     for job in jobs:
                         if job["code"] == payload.get("code"):
-                            return JSONResponse(rank(service.network, job["required"], job["profiles"]))
+                            return JSONResponse(ranked_example(service.network, job))
                 raise ValueError("Select a catalog example.")
             q = Query.model_validate_json(await request.body())
             if action == "roles":
