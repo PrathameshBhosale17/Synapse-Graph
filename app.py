@@ -7,7 +7,6 @@ import streamlit as st
 from dotenv import load_dotenv
 
 from synapse_graph.assistant import CloudError, enabled
-from synapse_graph.scoring import score
 from synapse_graph.service import Service
 
 load_dotenv(".env")
@@ -37,13 +36,8 @@ def add_examples(service):
 
 
 def show_roles(service, profile):
-    roles = []
-    for role in service.data["roles"].values():
-        if role["skills"]:
-            result = score(service.network, role["skills"], profile["skills"])
-            roles.append((result["score"], role["name"]))
-    for value, name in sorted(roles, reverse=True)[:5]:
-        st.text(f"{name} · {value:.1%} coverage")
+    for match in service.roles(state.batch, profile["id"]):
+        st.text(f"{match['title']} · {match['score']:.1%} coverage")
     st.caption("These broad O*NET skill lists cover many tools. Scores describe overlap only.")
 
 

@@ -8,7 +8,7 @@ from .assistant import explain
 from .documents import Vocabulary, read
 from .graph import load
 from .pipeline import Extractor, fingerprint
-from .scoring import rank
+from .scoring import rank, score
 from .storage import FileStore, NeoStore
 
 
@@ -47,6 +47,18 @@ class Service:
 
     def job(self, batch, text, cloud=False):
         return self.extractor.extract(text, check_batch(batch), cloud)
+
+    def roles(self, batch, candidate):
+        profiles = self.store.profiles(check_batch(batch))
+        person = next((p for p in profiles if p["id"] == candidate), None)
+        if person is None:
+            raise ValueError("Candidate not found in this batch.")
+        matches = []
+        for code, role in self.data["roles"].items():
+            if role["skills"]:
+                result = score(self.network, role["skills"], person["skills"])
+                matches.append(dict(code=code, title=role["name"], score=result["score"]))
+        return sorted(matches, key=lambda item: (-item["score"], item["title"]))[:5]
 
     def ranking(self, batch, required):
         if not required or not set(required) <= set(self.network):

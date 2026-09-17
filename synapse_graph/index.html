@@ -22,6 +22,7 @@ textarea{resize:vertical;min-height:118px;margin:10px 0 14px}#rank{width:100%}#f
 #files::file-selector-button{background:#dfe9f5;color:#254567;padding:8px;border:0;border-radius:6px;cursor:pointer}
 #pool{max-height:175px;overflow:auto;margin:10px 0 20px}#pool p{border-bottom:1px solid #ebeff5;padding:8px 0;overflow-wrap:anywhere}
 #pool strong{display:block;color:#233654}#cloudNote{margin-top:18px;font-size:14px}
+.roles{display:block;font-size:13px;margin:6px 0;padding:3px 8px;color:#076d61;background:#e1f5ef}
 #message{color:#994421;font-weight:500;white-space:pre-line;margin-top:12px;overflow-wrap:anywhere}
 #empty{text-align:center;padding:58px 5px}#empty svg{display:block;margin:0 auto 14px}
 .chip{border-radius:6px;font-size:13px;padding:4px 8px;background:#e5edf6;display:inline-block;margin:0 5px 7px 0;overflow-wrap:anywhere}
@@ -129,6 +130,13 @@ async function refresh() {
   el('pool').replaceChildren();
   for (const p of profiles) {
     const line = add(el('pool'),'p',''); add(line,'strong',p.name); add(line,'small',p.skills.join(' · '));
+    const button = add(line,'button','Find related roles','roles');
+    const list = add(line,'span','');
+    button.onclick = () => run('Comparing roles…',async () => {
+      const matches = await api('/api/roles',{candidate:p.id});
+      list.replaceChildren();
+      for (const role of matches) add(list,'span',role.title + ' · ' + (role.score*100).toFixed(1) + '%','chip');
+    });
   }
 }
 function reset() {

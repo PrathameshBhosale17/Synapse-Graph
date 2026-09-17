@@ -21,6 +21,7 @@ from .service import Service, check_batch
 
 class Query(BaseModel):
     batch: str
+    candidate: str = ""
     text: str = Field(default="", max_length=20000)
     skills: list[str] = Field(default_factory=list, max_length=250)
     question: str = Field(default="", max_length=700)
@@ -60,6 +61,18 @@ def create(service):
         """List related and missing requirements, with shortest paths."""
         return [item for item in explain_score(batch, skills, candidate)["details"]
                 if item["status"] != "direct"]
+
+    @mcp.tool()
+    def get_bridgeable_gaps(batch: str, skills: list[str], candidate: str) -> dict:
+        """Separate potentially transferable skills from unsupported requirements."""
+        gaps = skill_gaps(batch, skills, candidate)
+        return {group: [g for g in gaps if g["status"] == status]
+                for group, status in [("bridgeable", "related"), ("missing", "missing")]}
+
+    @mcp.tool()
+    def find_roles(batch: str, candidate: str) -> list[dict]:
+        """Find the five occupation lists with the highest skill coverage."""
+        return service.roles(batch, candidate)
 
     @mcp.custom_route("/", methods=["GET"])
     @mcp.custom_route("/eval", methods=["GET"])
@@ -109,7 +122,16 @@ def create(service):
                     args = (fields.get("batch"), upload.filename or "", data,
                             fields.get("cloud") == "true")
                 return JSONResponse(await run_in_threadpool(service.upload, *args))
+            if action == "rank":
+                payload = await request.json()
+                if isinstance(payload, dict):
+                    for job in jobs:
+                        if job["code"] == payload.get("code"):
+                            return JSONResponse(rank(service.network, job["required"], job["profiles"]))
+                raise ValueError("Select a catalog example.")
             q = Query.model_validate_json(await request.body())
+            if action == "roles":
+                return JSONResponse(await run_in_threadpool(service.roles, q.batch, q.candidate))
             if action == "jd_skills":
                 found = await run_in_threadpool(service.job, q.batch, q.text, q.cloud)
                 return JSONResponse({"skills": found})

@@ -35,11 +35,17 @@ def test_http(server):
         request = dict(batch=batch, skills=jd.json()["skills"])
         result = c.post("/api/rank_pool", json=request).json()
         assert len(result) == 2 and result[0]["score"] == .725
+        item = {"candidate":result[0]["id"], "batch":batch}
+        roles = c.post("/api/roles", json=item).json()
+        assert len(roles) == 5 and roles[0]["score"] >= roles[1]["score"]
+        item["batch"] = str(uuid4())
+        assert c.post("/api/roles", json=item).status_code == 400
         answer = c.post("/api/chat", json=dict(**request,question="Explain #1"))
         assert "Kubernetes" in answer.json()["answer"]
         jobs = c.get("/api/jds").json()
         assert len(jobs) == 30
         assert len(c.get("/api/examples/" + jobs[0]["code"]).json()) == 18
+        assert c.post("/api/rank", json={"code":jobs[0]["code"]}).json()[0]["score"] == 1
 
 
 def test_mcp(server):
