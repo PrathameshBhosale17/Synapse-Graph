@@ -36,7 +36,7 @@ def respond(instructions, data, schema=None):
                    input=json.dumps(data, ensure_ascii=False), reasoning={"effort": "low"},
                    max_output_tokens=3500)
     if schema:
-        request["text"] = {"format": {"type": "json_schema", "name": "skills",
+        request["text"] = {"format": {"type": "json_schema", "name": schema["title"],
                                       "schema": schema, "strict": True}}
     try:
         res = httpx.post("https://api.openai.com/v1/responses",
