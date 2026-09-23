@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    image: synapse-graph:local
+    ports:
+      - "127.0.0.1:${SYNAPSE_PORT:-8011}:8010"
+    mem_limit: 512m
+    memswap_limit: 512m
+    environment:
+      SYNAPSE_BACKEND: sqlite
+      SYNAPSE_CLOUD: "0"
+    volumes:
+      - profiles:/state
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+volumes:
+  profiles:

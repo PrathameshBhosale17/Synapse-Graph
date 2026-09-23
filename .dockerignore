@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!deploy/requirements.txt
+!src/synapse/**/*.py
+!src/synapse/*.py
+!synapse_graph/*.py
+!synapse_graph/catalog.json
+!synapse_graph/index.html

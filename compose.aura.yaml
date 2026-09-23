@@ -1,0 +1,10 @@
+services:
+  app:
+    env_file:
+      - .env.aura
+    environment:
+      SYNAPSE_BACKEND: aura
+    volumes:
+      - aura_progress:/state
+volumes:
+  aura_progress:
