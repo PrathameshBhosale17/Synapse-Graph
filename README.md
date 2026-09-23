@@ -4,6 +4,12 @@ Match technical requirements to résumés and inspect the evidence behind each s
 
 This is an independent implementation inspired by [subhrajit36/Synapse](https://github.com/subhrajit36/Synapse). The workflow, graph parameters and research questions follow that reference. The code, interface, examples and tests were developed here. See [DATA.md](DATA.md) for O*NET attribution and changes.
 
+## Explore this repository
+
+Start with the [architecture guide](ARCHITECTURE.md), [scoring example](src/synapse/KNOWLEDGE_GRAPH_AND_SCORING.md) or [fictional résumés](data/samples). The [task modules](src/synapse) follow the reference project's directory layout and use the existing [application package](synapse_graph). Download the [catalog report](reports/graph_report.html) and open it in a browser to explore skills and roles offline.
+
+The [datasets](data/eval) and [evaluation results](src/synapse/eval/RESULTS.md) were generated for this implementation. The small example relationship cache is hand-labeled. No live hosted results are included.
+
 ## Try the demo
 
 Use Python 3.11. In PowerShell, run these commands from the repository root.
