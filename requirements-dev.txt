@@ -1,0 +1,2 @@
+# Includes the application and the test suite.
+-e .[test]

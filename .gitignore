@@ -2,6 +2,8 @@
 .env.*
 .venv/
 *.egg-info/
+build/
+dist/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -14,6 +16,7 @@ private/
 *.zip
 *.pdf
 *.docx
+!data/samples/ravi_backend.docx
 .streamlit/secrets.toml
 .vscode/
 .DS_Store

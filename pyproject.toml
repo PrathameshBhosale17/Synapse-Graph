@@ -19,10 +19,12 @@ dependencies = [
 test = ["pytest>=8,<10"]
 
 [tool.setuptools]
-packages = ["synapse_graph"]
+packages = [
+    "synapse_graph", "synapse", "synapse.agent", "synapse.eval", "synapse.graph",
+    "synapse.ingest", "synapse.matching", "synapse.mcp",
+]
+package-dir = {synapse = "src/synapse"}
 
 [tool.setuptools.package-data]
 synapse_graph = ["*.json", "*.html"]
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
+"synapse.mcp" = ["static/*.html"]
