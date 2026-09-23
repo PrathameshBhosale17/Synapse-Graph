@@ -1,0 +1,9 @@
+{
+  "version": "v2",
+  "synthetic": true,
+  "source": "Modified O*NET 30.3, see DATA.md",
+  "jobs": 30,
+  "profiles": 540,
+  "design": "matched pairs",
+  "sha256": "b1a2b622114a7a7bec05f26743f4ac154e7429e80b5ca6eeeb321188484e4a1d"
+}

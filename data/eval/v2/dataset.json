@@ -1,0 +1,7442 @@
+[
+  {
+    "code": "15-1211.00",
+    "title": "Computer Systems Analysts",
+    "required": [
+      "The MathWorks MATLAB",
+      "Linux",
+      "Apache Cassandra",
+      "Microsoft SQL Server",
+      "Amazon Redshift",
+      "Microsoft Active Server Pages ASP"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Linux",
+          "Apache Cassandra",
+          "Microsoft SQL Server",
+          "Amazon Redshift",
+          "Microsoft Active Server Pages ASP"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 04",
+        "skills": [
+          "Apache Cassandra",
+          "Microsoft SQL Server",
+          "Microsoft Active Server Pages ASP",
+          "Linux",
+          "Amazon Redshift",
+          "Oracle PL/SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 18",
+        "skills": [
+          "Apache Cassandra",
+          "Microsoft SQL Server",
+          "Microsoft Active Server Pages ASP",
+          "Linux",
+          "Amazon Redshift",
+          "Informatica software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 14",
+        "skills": [
+          "Apache Cassandra",
+          "The MathWorks MATLAB",
+          "Microsoft Active Server Pages ASP",
+          "Linux",
+          "Google Angular",
+          "Amazon Web Services AWS software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 12",
+        "skills": [
+          "Apache Cassandra",
+          "The MathWorks MATLAB",
+          "Microsoft Active Server Pages ASP",
+          "Linux",
+          "RockWare ArcMap",
+          "ESRI ArcGIS Survey 123"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Active Server Pages ASP",
+          "Apache Cassandra",
+          "Microsoft SQL Server",
+          "Amazon Redshift",
+          "Cisco Webex",
+          "Slack"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 10",
+        "skills": [
+          "Microsoft Active Server Pages ASP",
+          "Apache Cassandra",
+          "Microsoft SQL Server",
+          "Amazon Redshift",
+          "TensorFlow",
+          "Perforce software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 08",
+        "skills": [
+          "Linux",
+          "Amazon Redshift",
+          "Apache Cassandra",
+          "Epic Systems",
+          "Tableau",
+          "Marketo Marketing Automation"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 13",
+        "skills": [
+          "Linux",
+          "Amazon Redshift",
+          "Apache Cassandra",
+          "Adobe Creative Cloud software",
+          "Apple iOS",
+          "TypeScript"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 09",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Microsoft SQL Server",
+          "Microsoft Active Server Pages ASP",
+          "Hypertext markup language HTML",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Microsoft Power BI"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 05",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Microsoft SQL Server",
+          "Microsoft Active Server Pages ASP",
+          "Adobe After Effects",
+          "Bentley MicroStation",
+          "Drupal"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 07",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Apache Cassandra",
+          "Teradata Database",
+          "MySQL",
+          "Google Angular",
+          "JavaScript Object Notation JSON"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 11",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Apache Cassandra",
+          "Google Workspace software",
+          "Mozilla Firefox",
+          "IBM Terraform",
+          "GitLab"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 06",
+        "skills": [
+          "Microsoft Active Server Pages ASP",
+          "Microsoft SQL Server",
+          "SAP software",
+          "ESRI ArcGIS software",
+          "Microsoft Visual Basic",
+          "Transact-SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 16",
+        "skills": [
+          "Microsoft Active Server Pages ASP",
+          "Microsoft SQL Server",
+          "Drupal",
+          "Google Android",
+          "Alteryx software",
+          "Border Gateway Protocol BGP"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 03",
+        "skills": [
+          "Amazon Redshift",
+          "Selenium",
+          "Oracle Database",
+          "Ruby",
+          "Hypertext markup language HTML",
+          "IBM SPSS Statistics"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 17",
+        "skills": [
+          "Amazon Redshift",
+          "Google Looker Analytics",
+          "Microsoft Playwright",
+          "StataCorp Stata",
+          "LangChain",
+          "RockWare ArcMap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 02",
+        "skills": [
+          "StataCorp Stata",
+          "Microsoft Azure Data Factory",
+          "Perforce software",
+          "Google Looker Analytics",
+          "Vue.js",
+          "LightGBM"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1211.01",
+    "title": "Health Informatics Specialists",
+    "required": [
+      "SAS",
+      "Microsoft Power BI",
+      "Microsoft Access",
+      "Python",
+      "Epic Systems",
+      "UNIX"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "SAS",
+          "Microsoft Power BI",
+          "Microsoft Access",
+          "Python",
+          "Epic Systems",
+          "UNIX"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 11",
+        "skills": [
+          "Epic Systems",
+          "Microsoft Access",
+          "UNIX",
+          "SAS",
+          "Microsoft Power BI",
+          "Salesforce software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 05",
+        "skills": [
+          "Epic Systems",
+          "Microsoft Access",
+          "UNIX",
+          "SAS",
+          "Microsoft Power BI",
+          "Drupal"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 13",
+        "skills": [
+          "Microsoft Access",
+          "Epic Systems",
+          "Microsoft Power BI",
+          "Python",
+          "Microsoft SharePoint",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 18",
+        "skills": [
+          "Microsoft Access",
+          "Epic Systems",
+          "Microsoft Power BI",
+          "Python",
+          "Amazon Redshift",
+          "C++"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 10",
+        "skills": [
+          "UNIX",
+          "SAS",
+          "Python",
+          "Microsoft Power BI",
+          "Structured query language SQL",
+          "Perl"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 06",
+        "skills": [
+          "UNIX",
+          "SAS",
+          "Python",
+          "Microsoft Power BI",
+          "Linux",
+          "NumPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 12",
+        "skills": [
+          "Microsoft Access",
+          "Epic Systems",
+          "UNIX",
+          "eClinicalWorks EHR software",
+          "Structured query language SQL",
+          "Tableau"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 03",
+        "skills": [
+          "Microsoft Access",
+          "Epic Systems",
+          "UNIX",
+          "Microsoft Windows Server",
+          "Microsoft Azure software",
+          "Metasploit"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 02",
+        "skills": [
+          "UNIX",
+          "Python",
+          "Microsoft Power BI",
+          "ESRI ArcGIS software",
+          "MEDITECH software",
+          "Structured query language SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 17",
+        "skills": [
+          "UNIX",
+          "Python",
+          "Microsoft Power BI",
+          "React",
+          "DistilBERT",
+          "Bentley MicroStation"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Access",
+          "Epic Systems",
+          "Apache Hadoop",
+          "Microsoft Excel",
+          "Perl",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Access",
+          "Epic Systems",
+          "Swift",
+          "FastAPI",
+          "Oracle Cloud software",
+          "NoSQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 16",
+        "skills": [
+          "UNIX",
+          "Python",
+          "R",
+          "Perl",
+          "Structured query language SQL",
+          "Apache Hadoop"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 09",
+        "skills": [
+          "UNIX",
+          "Python",
+          "PyTorch",
+          "PySpark",
+          "Puppet",
+          "Nmap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 04",
+        "skills": [
+          "Microsoft Power BI",
+          "Microsoft SharePoint",
+          "eClinicalWorks EHR software",
+          "JavaScript",
+          "R",
+          "Salesforce software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 14",
+        "skills": [
+          "Microsoft Power BI",
+          "Microsoft Teams",
+          "C++",
+          "Postman",
+          "TensorFlow",
+          "Apache Subversion SVN"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 08",
+        "skills": [
+          "pandas",
+          "Marketo Marketing Automation",
+          "Apache Kafka",
+          "TestNG",
+          "Red Hat Enterprise Linux",
+          "Solidity"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1212.00",
+    "title": "Information Security Analysts",
+    "required": [
+      "Teradata Database",
+      "Salesforce software",
+      "Go",
+      "Bash",
+      "Splunk Enterprise",
+      "Oracle PL/SQL"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Teradata Database",
+          "Salesforce software",
+          "Go",
+          "Bash",
+          "Splunk Enterprise",
+          "Oracle PL/SQL"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 07",
+        "skills": [
+          "Teradata Database",
+          "Salesforce software",
+          "Bash",
+          "Oracle PL/SQL",
+          "Splunk Enterprise",
+          "Microsoft SQL Server Integration Services SSIS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 05",
+        "skills": [
+          "Teradata Database",
+          "Salesforce software",
+          "Bash",
+          "Oracle PL/SQL",
+          "Splunk Enterprise",
+          "Cisco Webex"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 11",
+        "skills": [
+          "Splunk Enterprise",
+          "Bash",
+          "Salesforce software",
+          "Oracle PL/SQL",
+          "Microsoft SQL Server",
+          "Microsoft SQL Server Integration Services SSIS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 16",
+        "skills": [
+          "Splunk Enterprise",
+          "Bash",
+          "Salesforce software",
+          "Oracle PL/SQL",
+          "Figma",
+          "RockWare ArcMap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 03",
+        "skills": [
+          "Teradata Database",
+          "Go",
+          "Oracle PL/SQL",
+          "Bash",
+          "Ansible software",
+          "Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 06",
+        "skills": [
+          "Teradata Database",
+          "Go",
+          "Oracle PL/SQL",
+          "Bash",
+          "Optuna",
+          "Solidity"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 02",
+        "skills": [
+          "Salesforce software",
+          "Teradata Database",
+          "Splunk Enterprise",
+          "Google Angular",
+          "Spring Framework",
+          "Apache Maven"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 04",
+        "skills": [
+          "Salesforce software",
+          "Teradata Database",
+          "Splunk Enterprise",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "StataCorp Stata",
+          "NavisWorks Jetstream"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 08",
+        "skills": [
+          "Oracle PL/SQL",
+          "Go",
+          "Bash",
+          "Epic Systems",
+          "Atlassian Confluence",
+          "Microsoft PowerShell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 13",
+        "skills": [
+          "Oracle PL/SQL",
+          "Go",
+          "Bash",
+          "Unity Technologies Unity",
+          "DistilBERT",
+          "Scikit-learn"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 15",
+        "skills": [
+          "Bash",
+          "Salesforce software",
+          "Google Angular",
+          "Git",
+          "MITRE ATT&CK software",
+          "Tableau"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 17",
+        "skills": [
+          "Bash",
+          "Salesforce software",
+          "Cascading style sheets CSS",
+          "TypeScript",
+          "Adobe Acrobat",
+          "Autodesk Navisworks"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 18",
+        "skills": [
+          "Bash",
+          "Salesforce software",
+          "SAP software",
+          "Structured query language SQL",
+          "Microsoft SQL Server Reporting Services SSRS",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 10",
+        "skills": [
+          "Bash",
+          "Salesforce software",
+          "DistilBERT",
+          "Informatica software",
+          "Keras",
+          "Workday software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 12",
+        "skills": [
+          "Bash",
+          "MySQL",
+          "Python",
+          "JavaScript Object Notation JSON",
+          "Microsoft .NET Framework",
+          "C"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 09",
+        "skills": [
+          "Bash",
+          "PyTorch",
+          "Postman",
+          "LightGBM",
+          "RockWare ArcMap",
+          "Adobe Creative Cloud software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 14",
+        "skills": [
+          "Mozilla Firefox",
+          "LangChain",
+          "Bentley MicroStation",
+          "Cascading style sheets CSS",
+          "Google Analytics",
+          "Figma"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1221.00",
+    "title": "Computer and Information Research Scientists",
+    "required": [
+      "Structured query language SQL",
+      "Amazon Web Services AWS CloudFormation",
+      "Microsoft Excel",
+      "Linux",
+      "Teradata Database",
+      "Microsoft Visual Studio"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Structured query language SQL",
+          "Amazon Web Services AWS CloudFormation",
+          "Microsoft Excel",
+          "Linux",
+          "Teradata Database",
+          "Microsoft Visual Studio"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 11",
+        "skills": [
+          "Microsoft Excel",
+          "Teradata Database",
+          "Structured query language SQL",
+          "Linux",
+          "Amazon Web Services AWS CloudFormation",
+          "Microsoft Power BI"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft Excel",
+          "Teradata Database",
+          "Structured query language SQL",
+          "Linux",
+          "Amazon Web Services AWS CloudFormation",
+          "Microsoft SharePoint"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 09",
+        "skills": [
+          "Linux",
+          "Microsoft Excel",
+          "Structured query language SQL",
+          "Teradata Database",
+          "Microsoft Power BI",
+          "Amazon DynamoDB"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 13",
+        "skills": [
+          "Linux",
+          "Microsoft Excel",
+          "Structured query language SQL",
+          "Teradata Database",
+          "Adobe After Effects",
+          "GraphQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 18",
+        "skills": [
+          "Linux",
+          "Teradata Database",
+          "Structured query language SQL",
+          "Microsoft Excel",
+          "ESRI ArcGIS software",
+          "Chef"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 12",
+        "skills": [
+          "Linux",
+          "Teradata Database",
+          "Structured query language SQL",
+          "Microsoft Excel",
+          "Atlassian Confluence",
+          "Trimble SketchUp Pro"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Visual Studio",
+          "Linux",
+          "Teradata Database",
+          "Redis",
+          "PostgreSQL",
+          "Apache Kafka"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 10",
+        "skills": [
+          "Microsoft Visual Studio",
+          "Linux",
+          "Teradata Database",
+          "Microsoft PowerShell",
+          "Atlassian Bitbucket",
+          "Microsoft Power Platform software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 06",
+        "skills": [
+          "Amazon Web Services AWS CloudFormation",
+          "Structured query language SQL",
+          "Microsoft Visual Studio",
+          "C#",
+          "Chef",
+          "UNIX Shell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 14",
+        "skills": [
+          "Amazon Web Services AWS CloudFormation",
+          "Structured query language SQL",
+          "Microsoft Visual Studio",
+          "Microsoft Azure Data Factory",
+          "Microsoft Team Foundation Server",
+          "Red Hat OpenShift"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 17",
+        "skills": [
+          "Microsoft Excel",
+          "Linux",
+          "Node.js",
+          "UNIX Shell",
+          "Amazon Elastic Compute Cloud EC2",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 03",
+        "skills": [
+          "Microsoft Excel",
+          "Linux",
+          "Selenium",
+          "Swift",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Dassault Systemes SolidWorks"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 04",
+        "skills": [
+          "Microsoft Excel",
+          "Amazon Web Services AWS CloudFormation",
+          "Elasticsearch",
+          "R",
+          "IBM Terraform",
+          "Apache Kafka"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 05",
+        "skills": [
+          "Microsoft Excel",
+          "Amazon Web Services AWS CloudFormation",
+          "Mistral",
+          "Qualys Cloud Platform",
+          "Epic Systems",
+          "GraphQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 08",
+        "skills": [
+          "Microsoft Excel",
+          "Extensible markup language XML",
+          "Amazon Web Services AWS SageMaker",
+          "Ruby",
+          "MySQL",
+          "SAS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Excel",
+          "GraphQL",
+          "Microsoft Internet Information Services (IIS)",
+          "AJAX",
+          "Autodesk Navisworks",
+          "SAP software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 16",
+        "skills": [
+          "React",
+          "Slack",
+          "Microsoft Access",
+          "Autodesk Maya",
+          "ESRI ArcGIS ArcPy",
+          "Postman"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1231.00",
+    "title": "Computer Network Support Specialists",
+    "required": [
+      "MySQL",
+      "Oracle Java",
+      "Structured query language SQL",
+      "Shell script",
+      "Microsoft Azure software",
+      "Apache Tomcat"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "MySQL",
+          "Oracle Java",
+          "Structured query language SQL",
+          "Shell script",
+          "Microsoft Azure software",
+          "Apache Tomcat"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 11",
+        "skills": [
+          "Shell script",
+          "Apache Tomcat",
+          "Oracle Java",
+          "Microsoft Azure software",
+          "MySQL",
+          "Microsoft PowerShell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 13",
+        "skills": [
+          "Shell script",
+          "Apache Tomcat",
+          "Oracle Java",
+          "Microsoft Azure software",
+          "MySQL",
+          "Node.js"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 15",
+        "skills": [
+          "MySQL",
+          "Microsoft Azure software",
+          "Apache Tomcat",
+          "Shell script",
+          "Perl",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 10",
+        "skills": [
+          "MySQL",
+          "Microsoft Azure software",
+          "Apache Tomcat",
+          "Shell script",
+          "Adobe Photoshop",
+          "HubSpot software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Azure software",
+          "Structured query language SQL",
+          "Apache Tomcat",
+          "Shell script",
+          "Ruby",
+          "Splunk Enterprise"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 18",
+        "skills": [
+          "Microsoft Azure software",
+          "Structured query language SQL",
+          "Apache Tomcat",
+          "Shell script",
+          "MongoDB",
+          "Spring Boot"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 12",
+        "skills": [
+          "Microsoft Azure software",
+          "Apache Tomcat",
+          "Oracle Java",
+          "Microsoft Visual Basic",
+          "Microsoft Windows Server",
+          "Microsoft Access"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 09",
+        "skills": [
+          "Microsoft Azure software",
+          "Apache Tomcat",
+          "Oracle Java",
+          "Bentley MicroStation",
+          "Amazon Web Services AWS CloudFormation",
+          "Scikit-learn"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 17",
+        "skills": [
+          "Microsoft Azure software",
+          "Apache Tomcat",
+          "Shell script",
+          "Border Gateway Protocol BGP",
+          "Microsoft Access",
+          "Microsoft Windows Server"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 05",
+        "skills": [
+          "Microsoft Azure software",
+          "Apache Tomcat",
+          "Shell script",
+          "Vue.js",
+          "Atlassian Confluence",
+          "Node.js"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 08",
+        "skills": [
+          "MySQL",
+          "Apache Tomcat",
+          "Microsoft PowerShell",
+          "Microsoft Active Directory",
+          "Ruby",
+          "Microsoft SharePoint"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 03",
+        "skills": [
+          "MySQL",
+          "Apache Tomcat",
+          "Amazon Web Services AWS SageMaker",
+          "Atlassian Confluence",
+          "Git",
+          "XGBoost"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 06",
+        "skills": [
+          "Shell script",
+          "Structured query language SQL",
+          "UNIX",
+          "Splunk Enterprise",
+          "Microsoft Windows Server",
+          "Microsoft Active Directory"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 14",
+        "skills": [
+          "Shell script",
+          "Structured query language SQL",
+          "Nmap",
+          "Facebook",
+          "Perforce software",
+          "Swift"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 02",
+        "skills": [
+          "Apache Tomcat",
+          "Adobe Acrobat",
+          "Border Gateway Protocol BGP",
+          "Microsoft SQL Server",
+          "Perl",
+          "Microsoft Access"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 16",
+        "skills": [
+          "Apache Tomcat",
+          "ESRI ArcGIS Survey 123",
+          "Hugging Face",
+          "Atlassian Confluence",
+          "Atlassian Bitbucket",
+          "SAS"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 04",
+        "skills": [
+          "IBM DB2",
+          "Microsoft Azure Data Factory",
+          "ESRI ArcGIS ArcPy",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "React Native",
+          "Amazon Elastic Compute Cloud EC2"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1232.00",
+    "title": "Computer User Support Specialists",
+    "required": [
+      "Microsoft Active Directory",
+      "Microsoft Access",
+      "Epic Systems",
+      "Adobe Creative Cloud software",
+      "Ansible software",
+      "Spring Framework"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Microsoft Active Directory",
+          "Microsoft Access",
+          "Epic Systems",
+          "Adobe Creative Cloud software",
+          "Ansible software",
+          "Spring Framework"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 04",
+        "skills": [
+          "Adobe Creative Cloud software",
+          "Spring Framework",
+          "Microsoft Active Directory",
+          "Ansible software",
+          "Microsoft Access",
+          "Transact-SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 15",
+        "skills": [
+          "Adobe Creative Cloud software",
+          "Spring Framework",
+          "Microsoft Active Directory",
+          "Ansible software",
+          "Microsoft Access",
+          "Adobe After Effects"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 10",
+        "skills": [
+          "Spring Framework",
+          "Microsoft Access",
+          "Epic Systems",
+          "Microsoft Active Directory",
+          "Extensible markup language XML",
+          "Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 02",
+        "skills": [
+          "Spring Framework",
+          "Microsoft Access",
+          "Epic Systems",
+          "Microsoft Active Directory",
+          "Scikit-learn",
+          "NumPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 05",
+        "skills": [
+          "Ansible software",
+          "Epic Systems",
+          "Microsoft Access",
+          "Microsoft Active Directory",
+          "Extensible markup language XML",
+          "MySQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 09",
+        "skills": [
+          "Ansible software",
+          "Epic Systems",
+          "Microsoft Access",
+          "Microsoft Active Directory",
+          "Microsoft Azure Data Factory",
+          "RESTful API"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 07",
+        "skills": [
+          "Ansible software",
+          "Microsoft Access",
+          "Epic Systems",
+          "PostgreSQL",
+          "Trimble SketchUp Pro",
+          "Django"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 08",
+        "skills": [
+          "Ansible software",
+          "Microsoft Access",
+          "Epic Systems",
+          "React",
+          "Adobe After Effects",
+          "Kubernetes"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 13",
+        "skills": [
+          "Microsoft Active Directory",
+          "Adobe Creative Cloud software",
+          "Ansible software",
+          "ServiceNow",
+          "JavaScript Object Notation JSON",
+          "Microsoft .NET Framework"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 17",
+        "skills": [
+          "Microsoft Active Directory",
+          "Adobe Creative Cloud software",
+          "Ansible software",
+          "Amazon Elastic Compute Cloud EC2",
+          "Google Analytics",
+          "SAP ERP"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 12",
+        "skills": [
+          "Epic Systems",
+          "Adobe Creative Cloud software",
+          "Adobe Illustrator",
+          "Oracle Java",
+          "Microsoft Teams",
+          "Microsoft SharePoint"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 06",
+        "skills": [
+          "Epic Systems",
+          "Adobe Creative Cloud software",
+          "Apache Spark",
+          "Mistral",
+          "Microsoft Power Automate",
+          "Qualys Cloud Platform"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 03",
+        "skills": [
+          "Adobe Creative Cloud software",
+          "Spring Framework",
+          "PHP",
+          "ESRI ArcGIS software",
+          "GitHub",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 16",
+        "skills": [
+          "Adobe Creative Cloud software",
+          "Spring Framework",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "Tenable Nessus",
+          "Google Analytics",
+          "Informatica software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 18",
+        "skills": [
+          "Ansible software",
+          "Spring Boot",
+          "ServiceNow",
+          "Microsoft Teams",
+          "Git",
+          "Oracle PeopleSoft"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 11",
+        "skills": [
+          "Ansible software",
+          "XGBoost",
+          "Single sign-on SSO",
+          "Microsoft Azure DevOps Services",
+          "Adobe After Effects",
+          "SAP ERP"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 14",
+        "skills": [
+          "Apache Airflow",
+          "Autodesk Maya",
+          "Jenkins CI",
+          "Prometheus",
+          "Workday software",
+          "Nmap"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1241.00",
+    "title": "Computer Network Architects",
+    "required": [
+      "Border Gateway Protocol BGP",
+      "Microsoft Azure software",
+      "UNIX Shell",
+      "Splunk Enterprise",
+      "Elasticsearch",
+      "Microsoft PowerShell"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Border Gateway Protocol BGP",
+          "Microsoft Azure software",
+          "UNIX Shell",
+          "Splunk Enterprise",
+          "Elasticsearch",
+          "Microsoft PowerShell"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 09",
+        "skills": [
+          "Microsoft PowerShell",
+          "UNIX Shell",
+          "Elasticsearch",
+          "Splunk Enterprise",
+          "Microsoft Azure software",
+          "Selenium"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 03",
+        "skills": [
+          "Microsoft PowerShell",
+          "UNIX Shell",
+          "Elasticsearch",
+          "Splunk Enterprise",
+          "Microsoft Azure software",
+          "NumPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 08",
+        "skills": [
+          "Microsoft Azure software",
+          "Border Gateway Protocol BGP",
+          "UNIX Shell",
+          "Microsoft PowerShell",
+          "Google Android",
+          "Node.js"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 04",
+        "skills": [
+          "Microsoft Azure software",
+          "Border Gateway Protocol BGP",
+          "UNIX Shell",
+          "Microsoft PowerShell",
+          "QGIS",
+          "React Native"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 02",
+        "skills": [
+          "UNIX Shell",
+          "Microsoft PowerShell",
+          "Microsoft Azure software",
+          "Border Gateway Protocol BGP",
+          "Atlassian JIRA",
+          "Oracle Database"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 16",
+        "skills": [
+          "UNIX Shell",
+          "Microsoft PowerShell",
+          "Microsoft Azure software",
+          "Border Gateway Protocol BGP",
+          "Qualys Cloud Platform",
+          "StataCorp Stata"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 06",
+        "skills": [
+          "Microsoft Azure software",
+          "Border Gateway Protocol BGP",
+          "Splunk Enterprise",
+          "Hibernate ORM",
+          "Hypertext markup language HTML",
+          "Cisco Webex"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Azure software",
+          "Border Gateway Protocol BGP",
+          "Splunk Enterprise",
+          "PySpark",
+          "Salesforce software",
+          "Appium"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 14",
+        "skills": [
+          "UNIX Shell",
+          "Elasticsearch",
+          "Microsoft Azure software",
+          "Python",
+          "IBM Terraform",
+          "Apache Cassandra"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 18",
+        "skills": [
+          "UNIX Shell",
+          "Elasticsearch",
+          "Microsoft Azure software",
+          "Hugging Face",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "RockWare ArcMap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 07",
+        "skills": [
+          "Border Gateway Protocol BGP",
+          "Microsoft Azure software",
+          "AJAX",
+          "Apache Kafka",
+          "Tableau",
+          "Apache Hive"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 10",
+        "skills": [
+          "Border Gateway Protocol BGP",
+          "Microsoft Azure software",
+          "Adobe InDesign",
+          "R",
+          "ESRI ArcGIS ArcPy",
+          "Adobe Photoshop"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 11",
+        "skills": [
+          "Elasticsearch",
+          "Microsoft PowerShell",
+          "GitHub",
+          "Red Hat Enterprise Linux",
+          "Scala",
+          "Apple macOS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 17",
+        "skills": [
+          "Elasticsearch",
+          "Microsoft PowerShell",
+          "BERT",
+          "Oracle PeopleSoft",
+          "ServiceNow",
+          "Microsoft SQL Server Integration Services SSIS"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 05",
+        "skills": [
+          "Border Gateway Protocol BGP",
+          "GitHub",
+          "JavaScript Object Notation JSON",
+          "Trimble SketchUp Pro",
+          "Selenium",
+          "MongoDB"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 12",
+        "skills": [
+          "Border Gateway Protocol BGP",
+          "IBM SPSS Statistics",
+          "Google Workspace software",
+          "PySpark",
+          "GitLab",
+          "FastAPI"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 13",
+        "skills": [
+          "FastAPI",
+          "Microsoft Power Automate",
+          "Bentley MicroStation",
+          "Rust programming language",
+          "Vue.js",
+          "Google Docs"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1241.01",
+    "title": "Telecommunications Engineering Specialists",
+    "required": [
+      "Autodesk Navisworks",
+      "Microsoft Teams",
+      "Perl",
+      "Microsoft PowerShell",
+      "Microsoft Excel",
+      "Microsoft SQL Server"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Autodesk Navisworks",
+          "Microsoft Teams",
+          "Perl",
+          "Microsoft PowerShell",
+          "Microsoft Excel",
+          "Microsoft SQL Server"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 17",
+        "skills": [
+          "Microsoft PowerShell",
+          "Autodesk Navisworks",
+          "Microsoft Teams",
+          "Microsoft Excel",
+          "Perl",
+          "Apache Kafka"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 03",
+        "skills": [
+          "Microsoft PowerShell",
+          "Autodesk Navisworks",
+          "Microsoft Teams",
+          "Microsoft Excel",
+          "Perl",
+          "DistilBERT"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Excel",
+          "Autodesk Navisworks",
+          "Microsoft SQL Server",
+          "Microsoft Teams",
+          "UNIX",
+          "Oracle Java"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 11",
+        "skills": [
+          "Microsoft Excel",
+          "Autodesk Navisworks",
+          "Microsoft SQL Server",
+          "Microsoft Teams",
+          "Microsoft Visual Basic for Applications VBA",
+          "Microsoft Active Server Pages ASP"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 14",
+        "skills": [
+          "Microsoft Teams",
+          "Microsoft SQL Server",
+          "Microsoft Excel",
+          "Autodesk Navisworks",
+          "Apache Kafka",
+          "Oracle Java"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 05",
+        "skills": [
+          "Microsoft Teams",
+          "Microsoft SQL Server",
+          "Microsoft Excel",
+          "Autodesk Navisworks",
+          "Ruby",
+          "Oracle Cloud software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 06",
+        "skills": [
+          "Perl",
+          "Microsoft PowerShell",
+          "Autodesk Navisworks",
+          "Autodesk Revit",
+          "Microsoft Windows Server",
+          "Structured query language SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 02",
+        "skills": [
+          "Perl",
+          "Microsoft PowerShell",
+          "Autodesk Navisworks",
+          "Hugging Face",
+          "Oracle PL/SQL",
+          "StataCorp Stata"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 18",
+        "skills": [
+          "Microsoft Excel",
+          "Microsoft PowerShell",
+          "Perl",
+          "Linux",
+          "NavisWorks Jetstream",
+          "Autodesk AutoCAD"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Excel",
+          "Microsoft PowerShell",
+          "Perl",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Atlassian Confluence",
+          "IBM Terraform"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 09",
+        "skills": [
+          "Microsoft Excel",
+          "Autodesk Navisworks",
+          "Python",
+          "NavisWorks Jetstream",
+          "Microsoft Windows",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 08",
+        "skills": [
+          "Microsoft Excel",
+          "Autodesk Navisworks",
+          "Microsoft Azure software",
+          "Amazon Web Services AWS CloudFormation",
+          "Perforce software",
+          "Microsoft Azure Data Factory"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 12",
+        "skills": [
+          "Microsoft SQL Server",
+          "Microsoft PowerShell",
+          "Oracle Java",
+          "Autodesk Revit",
+          "Microsoft Windows",
+          "Microsoft Windows Server"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 10",
+        "skills": [
+          "Microsoft SQL Server",
+          "Microsoft PowerShell",
+          "Puppet",
+          "Microsoft Access",
+          "JavaScript",
+          "Microsoft .NET Framework"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 13",
+        "skills": [
+          "Microsoft SQL Server",
+          "Shell script",
+          "Apache Kafka",
+          "Autodesk Revit",
+          "Linux",
+          "NavisWorks Jetstream"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 04",
+        "skills": [
+          "Microsoft SQL Server",
+          "R",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "Ruby",
+          "Hibernate ORM",
+          "JavaScript Object Notation JSON"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 16",
+        "skills": [
+          "TensorFlow",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Vue.js",
+          "Puppet",
+          "NumPy",
+          "Splunk Enterprise"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1242.00",
+    "title": "Database Administrators",
+    "required": [
+      "UNIX Shell",
+      "Apache Airflow",
+      "MongoDB",
+      "Google Angular",
+      "Hypertext markup language HTML",
+      "Oracle SQL Developer"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "UNIX Shell",
+          "Apache Airflow",
+          "MongoDB",
+          "Google Angular",
+          "Hypertext markup language HTML",
+          "Oracle SQL Developer"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 12",
+        "skills": [
+          "Apache Airflow",
+          "MongoDB",
+          "Google Angular",
+          "Oracle SQL Developer",
+          "UNIX Shell",
+          "Apache Tomcat"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 02",
+        "skills": [
+          "Apache Airflow",
+          "MongoDB",
+          "Google Angular",
+          "Oracle SQL Developer",
+          "UNIX Shell",
+          "React Native"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 04",
+        "skills": [
+          "Oracle SQL Developer",
+          "Hypertext markup language HTML",
+          "UNIX Shell",
+          "Google Angular",
+          "Bash",
+          "Apache Maven"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 13",
+        "skills": [
+          "Oracle SQL Developer",
+          "Hypertext markup language HTML",
+          "UNIX Shell",
+          "Google Angular",
+          "Google Looker Analytics",
+          "REST Assured"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 17",
+        "skills": [
+          "Oracle SQL Developer",
+          "Hypertext markup language HTML",
+          "Google Angular",
+          "Apache Airflow",
+          "Scala",
+          "Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 08",
+        "skills": [
+          "Oracle SQL Developer",
+          "Hypertext markup language HTML",
+          "Google Angular",
+          "Apache Airflow",
+          "Unity Technologies Unity",
+          "GitLab"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 03",
+        "skills": [
+          "UNIX Shell",
+          "Apache Airflow",
+          "MongoDB",
+          "IBM DB2",
+          "Red Hat OpenShift",
+          "Google Analytics"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 09",
+        "skills": [
+          "UNIX Shell",
+          "Apache Airflow",
+          "MongoDB",
+          "TypeScript",
+          "Scikit-learn",
+          "Nmap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 16",
+        "skills": [
+          "Oracle SQL Developer",
+          "UNIX Shell",
+          "Apache Airflow",
+          "Apache Tomcat",
+          "Microsoft Active Server Pages ASP",
+          "Scala"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 11",
+        "skills": [
+          "Oracle SQL Developer",
+          "UNIX Shell",
+          "Apache Airflow",
+          "NavisWorks Jetstream",
+          "Adobe InDesign",
+          "Alteryx software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 10",
+        "skills": [
+          "Hypertext markup language HTML",
+          "Google Angular",
+          "Swift",
+          "Apache Kafka",
+          "Docker",
+          "R"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 07",
+        "skills": [
+          "Hypertext markup language HTML",
+          "Google Angular",
+          "Hugging Face",
+          "Google Sheets",
+          "RESTful API",
+          "Prometheus"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 06",
+        "skills": [
+          "MongoDB",
+          "Google Angular",
+          "R",
+          "Amazon Elastic Compute Cloud EC2",
+          "Cascading style sheets CSS",
+          "jQuery"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 14",
+        "skills": [
+          "MongoDB",
+          "Google Angular",
+          "Optuna",
+          "Tenable Nessus",
+          "ServiceNow",
+          "Microsoft Teams"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 15",
+        "skills": [
+          "Google Angular",
+          "Microsoft Excel",
+          "Python",
+          "Transact-SQL",
+          "SAS",
+          "Ansible software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 18",
+        "skills": [
+          "Google Angular",
+          "Bootstrap",
+          "Adobe Photoshop",
+          "NumPy",
+          "Adobe Creative Cloud software",
+          "Dassault Systemes SolidWorks"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 05",
+        "skills": [
+          "LightGBM",
+          "Autodesk Navisworks",
+          "Apple Safari",
+          "eMASS",
+          "Adobe Acrobat",
+          "Workday software"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1243.00",
+    "title": "Database Architects",
+    "required": [
+      "Teradata Database",
+      "Go",
+      "Microsoft ASP.NET",
+      "Microsoft Visual Studio",
+      "Apache Airflow",
+      "Apache Kafka"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Teradata Database",
+          "Go",
+          "Microsoft ASP.NET",
+          "Microsoft Visual Studio",
+          "Apache Airflow",
+          "Apache Kafka"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 10",
+        "skills": [
+          "Teradata Database",
+          "Apache Airflow",
+          "Microsoft Visual Studio",
+          "Microsoft ASP.NET",
+          "Go",
+          "Oracle Primavera Enterprise Project Portfolio Management"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 18",
+        "skills": [
+          "Teradata Database",
+          "Apache Airflow",
+          "Microsoft Visual Studio",
+          "Microsoft ASP.NET",
+          "Go",
+          "GraphQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 02",
+        "skills": [
+          "Apache Kafka",
+          "Teradata Database",
+          "Microsoft Visual Studio",
+          "Apache Airflow",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Scala"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 11",
+        "skills": [
+          "Apache Kafka",
+          "Teradata Database",
+          "Microsoft Visual Studio",
+          "Apache Airflow",
+          "Grafana Labs Grafana Cloud",
+          "RockWare ArcMap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 17",
+        "skills": [
+          "Microsoft ASP.NET",
+          "Go",
+          "Teradata Database",
+          "Apache Kafka",
+          "Splunk Enterprise",
+          "Oracle Primavera Enterprise Project Portfolio Management"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 13",
+        "skills": [
+          "Microsoft ASP.NET",
+          "Go",
+          "Teradata Database",
+          "Apache Kafka",
+          "LightGBM",
+          "Bootstrap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 04",
+        "skills": [
+          "Microsoft Visual Studio",
+          "Apache Kafka",
+          "Go",
+          "Salesforce software",
+          "Apache Hadoop",
+          "Hypertext markup language HTML"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Visual Studio",
+          "Apache Kafka",
+          "Go",
+          "StataCorp Stata",
+          "ESRI ArcGIS Survey 123",
+          "Vue.js"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 06",
+        "skills": [
+          "Microsoft ASP.NET",
+          "Go",
+          "Apache Airflow",
+          "Cisco Webex",
+          "Informatica software",
+          "Amazon Elastic Compute Cloud EC2"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 14",
+        "skills": [
+          "Microsoft ASP.NET",
+          "Go",
+          "Apache Airflow",
+          "Atlassian Bitbucket",
+          "Portswigger BurP Suite",
+          "Apple Safari"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 15",
+        "skills": [
+          "Apache Airflow",
+          "Teradata Database",
+          "IBM DB2",
+          "Autodesk Revit",
+          "Tableau",
+          "Informatica software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 12",
+        "skills": [
+          "Apache Airflow",
+          "Teradata Database",
+          "RESTful API",
+          "Apache JMeter",
+          "Border Gateway Protocol BGP",
+          "XGBoost"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 09",
+        "skills": [
+          "Teradata Database",
+          "Go",
+          "MongoDB",
+          "Google Angular",
+          "Microsoft Azure software",
+          "Microsoft PowerShell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 16",
+        "skills": [
+          "Teradata Database",
+          "Go",
+          "Nmap",
+          "Microsoft Azure DevOps Services",
+          "Solidity",
+          "ESRI ArcGIS ArcPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 05",
+        "skills": [
+          "Apache Airflow",
+          "GitHub",
+          "ESRI ArcGIS software",
+          "NoSQL",
+          "Scala",
+          "IBM DB2"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 03",
+        "skills": [
+          "Apache Airflow",
+          "RockWare ArcMap",
+          "IBM Terraform",
+          "Perforce software",
+          "Kali Linux",
+          "Appium"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 08",
+        "skills": [
+          "TensorFlow",
+          "Slack",
+          "Drupal",
+          "RESTful API",
+          "XGBoost",
+          "PySpark"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1243.01",
+    "title": "Data Warehousing Specialists",
+    "required": [
+      "Linux",
+      "Microsoft Excel",
+      "Amazon Web Services AWS software",
+      "Informatica software",
+      "Scala",
+      "UNIX"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Linux",
+          "Microsoft Excel",
+          "Amazon Web Services AWS software",
+          "Informatica software",
+          "Scala",
+          "UNIX"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 06",
+        "skills": [
+          "Amazon Web Services AWS software",
+          "UNIX",
+          "Scala",
+          "Informatica software",
+          "Linux",
+          "Shell script"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 14",
+        "skills": [
+          "Amazon Web Services AWS software",
+          "UNIX",
+          "Scala",
+          "Informatica software",
+          "Linux",
+          "Vue.js"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 08",
+        "skills": [
+          "Microsoft Excel",
+          "Informatica software",
+          "Scala",
+          "Amazon Web Services AWS software",
+          "Apache Hadoop",
+          "C#"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Excel",
+          "Informatica software",
+          "Scala",
+          "Amazon Web Services AWS software",
+          "Autodesk AutoCAD",
+          "Prometheus"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 10",
+        "skills": [
+          "UNIX",
+          "Scala",
+          "Microsoft Excel",
+          "Informatica software",
+          "Oracle Java",
+          "SAS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 11",
+        "skills": [
+          "UNIX",
+          "Scala",
+          "Microsoft Excel",
+          "Informatica software",
+          "MEDITECH software",
+          "Zoom"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 16",
+        "skills": [
+          "Informatica software",
+          "Linux",
+          "Microsoft Excel",
+          "The MathWorks MATLAB",
+          "SAP software",
+          "Oracle PeopleSoft"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 13",
+        "skills": [
+          "Informatica software",
+          "Linux",
+          "Microsoft Excel",
+          "Adobe InDesign",
+          "Google Docs",
+          "Microsoft Playwright"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 12",
+        "skills": [
+          "UNIX",
+          "Informatica software",
+          "Scala",
+          "Microsoft SQL Server Reporting Services SSRS",
+          "IBM SPSS Statistics",
+          "Oracle Java"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 15",
+        "skills": [
+          "UNIX",
+          "Informatica software",
+          "Scala",
+          "CatBoost",
+          "Microsoft Team Foundation Server",
+          "Spring Boot"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 09",
+        "skills": [
+          "Informatica software",
+          "Amazon Web Services AWS software",
+          "Amazon Redshift",
+          "The MathWorks MATLAB",
+          "Microsoft SharePoint",
+          "Microsoft SQL Server Integration Services SSIS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 05",
+        "skills": [
+          "Informatica software",
+          "Amazon Web Services AWS software",
+          "Atlassian Bitbucket",
+          "Microsoft Power Automate",
+          "MEDITECH software",
+          "Appium"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 04",
+        "skills": [
+          "Scala",
+          "Amazon Web Services AWS software",
+          "C#",
+          "MongoDB",
+          "Apple macOS",
+          "PostgreSQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 18",
+        "skills": [
+          "Scala",
+          "Amazon Web Services AWS software",
+          "Spring Framework",
+          "WordPress",
+          "ServiceNow",
+          "Apache JMeter"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 03",
+        "skills": [
+          "UNIX",
+          "ESRI ArcGIS software",
+          "Amazon DynamoDB",
+          "Atlassian JIRA",
+          "Microsoft .NET Framework",
+          "Microsoft SQL Server Reporting Services SSRS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 17",
+        "skills": [
+          "UNIX",
+          "StataCorp Stata",
+          "Adobe XD",
+          "TypeScript",
+          "IBM DB2",
+          "Oracle Java 2 Platform Enterprise Edition J2EE"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 02",
+        "skills": [
+          "Apache Tomcat",
+          "Llama",
+          "Mozilla Firefox",
+          "Google Analytics",
+          "Epic Systems",
+          "Atlassian Bitbucket"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1244.00",
+    "title": "Network and Computer Systems Administrators",
+    "required": [
+      "Microsoft Access",
+      "Git",
+      "C",
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      "Splunk Enterprise",
+      "Amazon Elastic Compute Cloud EC2"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Microsoft Access",
+          "Git",
+          "C",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Splunk Enterprise",
+          "Amazon Elastic Compute Cloud EC2"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 03",
+        "skills": [
+          "Amazon Elastic Compute Cloud EC2",
+          "Splunk Enterprise",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Microsoft Access",
+          "Git",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 04",
+        "skills": [
+          "Amazon Elastic Compute Cloud EC2",
+          "Splunk Enterprise",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Microsoft Access",
+          "Git",
+          "Microsoft Power Automate"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 11",
+        "skills": [
+          "Splunk Enterprise",
+          "Microsoft Access",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Git",
+          "Oracle Java",
+          "Atlassian JIRA"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 05",
+        "skills": [
+          "Splunk Enterprise",
+          "Microsoft Access",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Git",
+          "Spring Boot",
+          "MITRE ATT&CK software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 06",
+        "skills": [
+          "Splunk Enterprise",
+          "Microsoft Access",
+          "C",
+          "Git",
+          "Microsoft Excel",
+          "Amazon Web Services AWS CloudFormation"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 12",
+        "skills": [
+          "Splunk Enterprise",
+          "Microsoft Access",
+          "C",
+          "Git",
+          "pandas",
+          "PySpark"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 16",
+        "skills": [
+          "Splunk Enterprise",
+          "C",
+          "Amazon Elastic Compute Cloud EC2",
+          "Apache Hadoop",
+          "Amazon Redshift",
+          "MongoDB"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 18",
+        "skills": [
+          "Splunk Enterprise",
+          "C",
+          "Amazon Elastic Compute Cloud EC2",
+          "Google Looker Analytics",
+          "Slack",
+          "Autodesk Navisworks"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 08",
+        "skills": [
+          "Amazon Elastic Compute Cloud EC2",
+          "C",
+          "Git",
+          "Chef",
+          "Bash",
+          "Amazon Redshift"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 09",
+        "skills": [
+          "Amazon Elastic Compute Cloud EC2",
+          "C",
+          "Git",
+          "Apache Airflow",
+          "RockWare ArcMap",
+          "TestNG"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 10",
+        "skills": [
+          "Microsoft Access",
+          "Amazon Elastic Compute Cloud EC2",
+          "Apache Hive",
+          "C#",
+          "Linux",
+          "Cisco Webex"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Access",
+          "Amazon Elastic Compute Cloud EC2",
+          "Slack",
+          "Tenable Nessus",
+          "IBM SPSS Statistics",
+          "Unity Technologies Unity"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 13",
+        "skills": [
+          "C",
+          "Git",
+          "Microsoft SQL Server Reporting Services SSRS",
+          "Microsoft Teams",
+          "Apache Tomcat",
+          "Oracle PeopleSoft"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 15",
+        "skills": [
+          "C",
+          "Git",
+          "Jenkins CI",
+          "Scikit-learn",
+          "Atlassian Bitbucket",
+          "Google Docs"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 02",
+        "skills": [
+          "Git",
+          "Adobe Acrobat",
+          "Shell script",
+          "Structured query language SQL",
+          "SAP software",
+          "SAS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 17",
+        "skills": [
+          "Git",
+          "GraphQL",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Autodesk AutoCAD",
+          "QGIS",
+          "Autodesk Maya"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 14",
+        "skills": [
+          "R",
+          "SAP ERP",
+          "Microsoft Playwright",
+          "ESRI ArcGIS Survey 123",
+          "React Native",
+          "Google Android"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1251.00",
+    "title": "Computer Programmers",
+    "required": [
+      "Microsoft SharePoint",
+      "Google Analytics",
+      "Linux",
+      "Adobe Illustrator",
+      "Microsoft PowerShell",
+      "R"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Microsoft SharePoint",
+          "Google Analytics",
+          "Linux",
+          "Adobe Illustrator",
+          "Microsoft PowerShell",
+          "R"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 18",
+        "skills": [
+          "R",
+          "Google Analytics",
+          "Microsoft SharePoint",
+          "Linux",
+          "Microsoft PowerShell",
+          "Go"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 06",
+        "skills": [
+          "R",
+          "Google Analytics",
+          "Microsoft SharePoint",
+          "Linux",
+          "Microsoft PowerShell",
+          "Unity Technologies Unity"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 04",
+        "skills": [
+          "Microsoft SharePoint",
+          "Google Analytics",
+          "Linux",
+          "R",
+          "Epic Systems",
+          "C++"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 17",
+        "skills": [
+          "Microsoft SharePoint",
+          "Google Analytics",
+          "Linux",
+          "R",
+          "Redis",
+          "Google Docs"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 10",
+        "skills": [
+          "R",
+          "Linux",
+          "Microsoft SharePoint",
+          "Google Analytics",
+          "Microsoft Active Server Pages ASP",
+          "Structured query language SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 15",
+        "skills": [
+          "R",
+          "Linux",
+          "Microsoft SharePoint",
+          "Google Analytics",
+          "Appium",
+          "Amazon Web Services AWS SageMaker"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 12",
+        "skills": [
+          "Microsoft PowerShell",
+          "Google Analytics",
+          "Linux",
+          "jQuery",
+          "C#",
+          "Shell script"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 16",
+        "skills": [
+          "Microsoft PowerShell",
+          "Google Analytics",
+          "Linux",
+          "Google Android",
+          "Adobe InDesign",
+          "Llama"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 09",
+        "skills": [
+          "Linux",
+          "Google Analytics",
+          "Microsoft SharePoint",
+          "C++",
+          "Microsoft .NET Framework",
+          "Hypertext markup language HTML"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 13",
+        "skills": [
+          "Linux",
+          "Google Analytics",
+          "Microsoft SharePoint",
+          "Microsoft Power Automate",
+          "Apple Safari",
+          "eMASS"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 07",
+        "skills": [
+          "Linux",
+          "Microsoft SharePoint",
+          "Microsoft Visual Basic for Applications VBA",
+          "Splunk Enterprise",
+          "Apache Cassandra",
+          "MySQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 14",
+        "skills": [
+          "Linux",
+          "Microsoft SharePoint",
+          "ServiceNow",
+          "Metasploit",
+          "SAS JMP",
+          "Google Sheets"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 08",
+        "skills": [
+          "Google Analytics",
+          "Microsoft PowerShell",
+          "Microsoft Access",
+          "Apache Hive",
+          "Chef",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 03",
+        "skills": [
+          "Google Analytics",
+          "Microsoft PowerShell",
+          "Keras",
+          "Figma",
+          "Hugging Face",
+          "RESTful API"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 11",
+        "skills": [
+          "Microsoft SharePoint",
+          "Splunk Enterprise",
+          "Amazon Elastic Compute Cloud EC2",
+          "Microsoft Active Server Pages ASP",
+          "Apache Spark",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft SharePoint",
+          "TypeScript",
+          "PySpark",
+          "eClinicalWorks EHR software",
+          "Adobe XD",
+          "Microsoft Internet Information Services (IIS)"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 05",
+        "skills": [
+          "Qualys Cloud Platform",
+          "Informatica software",
+          "NavisWorks Jetstream",
+          "Apple iOS",
+          "Appium",
+          "Adobe After Effects"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1252.00",
+    "title": "Software Developers",
+    "required": [
+      "Django",
+      "IBM SPSS Statistics",
+      "Apache Airflow",
+      "C++",
+      "Atlassian JIRA",
+      "Figma"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Django",
+          "IBM SPSS Statistics",
+          "Apache Airflow",
+          "C++",
+          "Atlassian JIRA",
+          "Figma"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 12",
+        "skills": [
+          "C++",
+          "IBM SPSS Statistics",
+          "Apache Airflow",
+          "Atlassian JIRA",
+          "Figma",
+          "Apache Hadoop"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 18",
+        "skills": [
+          "C++",
+          "IBM SPSS Statistics",
+          "Apache Airflow",
+          "Atlassian JIRA",
+          "Figma",
+          "MEDITECH software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 15",
+        "skills": [
+          "Figma",
+          "Atlassian JIRA",
+          "Apache Airflow",
+          "C++",
+          "IBM DB2",
+          "Apache Maven"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 06",
+        "skills": [
+          "Figma",
+          "Atlassian JIRA",
+          "Apache Airflow",
+          "C++",
+          "Single sign-on SSO",
+          "Unreal Technology Unreal Engine"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 11",
+        "skills": [
+          "C++",
+          "Atlassian JIRA",
+          "Figma",
+          "Apache Airflow",
+          "Atlassian Bitbucket",
+          "AJAX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 10",
+        "skills": [
+          "C++",
+          "Atlassian JIRA",
+          "Figma",
+          "Apache Airflow",
+          "QGIS",
+          "NavisWorks Jetstream"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 14",
+        "skills": [
+          "IBM SPSS Statistics",
+          "Apache Airflow",
+          "Atlassian JIRA",
+          "Extensible markup language XML",
+          "Elasticsearch",
+          "Ansible software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 17",
+        "skills": [
+          "IBM SPSS Statistics",
+          "Apache Airflow",
+          "Atlassian JIRA",
+          "Microsoft Internet Information Services (IIS)",
+          "Apple Safari",
+          "Mistral"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 05",
+        "skills": [
+          "Figma",
+          "C++",
+          "Django",
+          "Alteryx software",
+          "Google Docs",
+          "Oracle PL/SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 03",
+        "skills": [
+          "Figma",
+          "C++",
+          "Django",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "Autodesk AutoCAD",
+          "StataCorp Stata"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 07",
+        "skills": [
+          "Figma",
+          "Apache Airflow",
+          "GitLab",
+          "Adobe Acrobat",
+          "Microsoft Azure software",
+          "Trimble SketchUp Pro"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 13",
+        "skills": [
+          "Figma",
+          "Apache Airflow",
+          "pandas",
+          "Google Workspace software",
+          "Perforce software",
+          "Rust programming language"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 16",
+        "skills": [
+          "Django",
+          "Apache Airflow",
+          "PostgreSQL",
+          "Microsoft Active Server Pages ASP",
+          "Atlassian Confluence",
+          "Scala"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 02",
+        "skills": [
+          "Django",
+          "Apache Airflow",
+          "Autodesk Navisworks",
+          "Epic Systems",
+          "Dassault Systemes SolidWorks",
+          "FastAPI"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 09",
+        "skills": [
+          "Apache Airflow",
+          "Microsoft Windows Server",
+          "Shell script",
+          "jQuery",
+          "Ruby",
+          "Amazon Web Services AWS CloudFormation"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 08",
+        "skills": [
+          "Apache Airflow",
+          "Single sign-on SSO",
+          "Portswigger BurP Suite",
+          "Unreal Technology Unreal Engine",
+          "Bentley MicroStation",
+          "NumPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 04",
+        "skills": [
+          "RockWare ArcMap",
+          "Mistral",
+          "Autodesk Revit",
+          "DistilBERT",
+          "Perforce software",
+          "Apple Safari"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1253.00",
+    "title": "Software Quality Assurance Analysts and Testers",
+    "required": [
+      "Git",
+      "jQuery",
+      "AJAX",
+      "REST Assured",
+      "Salesforce software",
+      "Postman"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Git",
+          "jQuery",
+          "AJAX",
+          "REST Assured",
+          "Salesforce software",
+          "Postman"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 09",
+        "skills": [
+          "jQuery",
+          "Git",
+          "Salesforce software",
+          "Postman",
+          "AJAX",
+          "Cisco Webex"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 05",
+        "skills": [
+          "jQuery",
+          "Git",
+          "Salesforce software",
+          "Postman",
+          "AJAX",
+          "Keras"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 04",
+        "skills": [
+          "Salesforce software",
+          "jQuery",
+          "AJAX",
+          "Git",
+          "Google Analytics",
+          "Transact-SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 11",
+        "skills": [
+          "Salesforce software",
+          "jQuery",
+          "AJAX",
+          "Git",
+          "Yardi software",
+          "TensorFlow"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 13",
+        "skills": [
+          "Postman",
+          "jQuery",
+          "Salesforce software",
+          "Git",
+          "Microsoft Azure software",
+          "Amazon Redshift"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 18",
+        "skills": [
+          "Postman",
+          "jQuery",
+          "Salesforce software",
+          "Git",
+          "Prometheus",
+          "DistilBERT"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 12",
+        "skills": [
+          "AJAX",
+          "Git",
+          "REST Assured",
+          "R",
+          "Microsoft Azure DevOps Services",
+          "Microsoft ASP.NET"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 16",
+        "skills": [
+          "AJAX",
+          "Git",
+          "REST Assured",
+          "Figma",
+          "Autodesk Navisworks",
+          "NavisWorks Jetstream"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 10",
+        "skills": [
+          "jQuery",
+          "Postman",
+          "Salesforce software",
+          "Adobe Acrobat",
+          "Apache Cassandra",
+          "Spring Framework"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 08",
+        "skills": [
+          "jQuery",
+          "Postman",
+          "Salesforce software",
+          "eClinicalWorks EHR software",
+          "Snowflake",
+          "IBM Terraform"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 07",
+        "skills": [
+          "Salesforce software",
+          "Postman",
+          "Google Android",
+          "Epic Systems",
+          "Red Hat Enterprise Linux",
+          "Transact-SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 17",
+        "skills": [
+          "Salesforce software",
+          "Postman",
+          "React Native",
+          "Amazon Web Services AWS SageMaker",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "TypeScript"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 02",
+        "skills": [
+          "Postman",
+          "Git",
+          "ESRI ArcGIS software",
+          "Red Hat Enterprise Linux",
+          "Teradata Database",
+          "Microsoft ASP.NET"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 14",
+        "skills": [
+          "Postman",
+          "Git",
+          "Apache Airflow",
+          "Google Workspace software",
+          "Autodesk Navisworks",
+          "Microsoft Power Automate"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 15",
+        "skills": [
+          "Git",
+          "R",
+          "Google Analytics",
+          "Microsoft ASP.NET",
+          "Amazon Web Services AWS CloudFormation",
+          "Apache Kafka"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 06",
+        "skills": [
+          "Git",
+          "Vue.js",
+          "BERT",
+          "WordPress",
+          "MITRE ATT&CK software",
+          "Informatica software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 03",
+        "skills": [
+          "Oracle Cloud software",
+          "React Native",
+          "eClinicalWorks EHR software",
+          "Alteryx software",
+          "Oracle SQL Developer",
+          "Drupal"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1254.00",
+    "title": "Web Developers",
+    "required": [
+      "Swift",
+      "Microsoft SharePoint",
+      "MySQL",
+      "Google Android",
+      "Apache Maven",
+      "TypeScript"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Swift",
+          "Microsoft SharePoint",
+          "MySQL",
+          "Google Android",
+          "Apache Maven",
+          "TypeScript"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 15",
+        "skills": [
+          "Google Android",
+          "Microsoft SharePoint",
+          "MySQL",
+          "Swift",
+          "TypeScript",
+          "GraphQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 02",
+        "skills": [
+          "Google Android",
+          "Microsoft SharePoint",
+          "MySQL",
+          "Swift",
+          "TypeScript",
+          "DistilBERT"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 17",
+        "skills": [
+          "Apache Maven",
+          "TypeScript",
+          "Google Android",
+          "Swift",
+          "C++",
+          "Django"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 06",
+        "skills": [
+          "Apache Maven",
+          "TypeScript",
+          "Google Android",
+          "Swift",
+          "Microsoft Power Platform software",
+          "Microsoft Azure DevOps Services"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 18",
+        "skills": [
+          "Swift",
+          "Microsoft SharePoint",
+          "TypeScript",
+          "Apache Maven",
+          "JUnit",
+          "Apache Subversion SVN"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 10",
+        "skills": [
+          "Swift",
+          "Microsoft SharePoint",
+          "TypeScript",
+          "Apache Maven",
+          "Microsoft Internet Information Services (IIS)",
+          "Microsoft Power BI"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 12",
+        "skills": [
+          "MySQL",
+          "TypeScript",
+          "Google Android",
+          "PostgreSQL",
+          "Oracle PL/SQL",
+          "Hibernate ORM"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 14",
+        "skills": [
+          "MySQL",
+          "TypeScript",
+          "Google Android",
+          "Rust programming language",
+          "Appium",
+          "Mozilla Firefox"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 04",
+        "skills": [
+          "Google Android",
+          "Microsoft SharePoint",
+          "Apache Maven",
+          "Trimble SketchUp Pro",
+          "ESRI ArcGIS software",
+          "Amazon Redshift"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 03",
+        "skills": [
+          "Google Android",
+          "Microsoft SharePoint",
+          "Apache Maven",
+          "Perforce software",
+          "TestNG",
+          "Zoom"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 11",
+        "skills": [
+          "MySQL",
+          "TypeScript",
+          "AJAX",
+          "Microsoft SQL Server Reporting Services SSRS",
+          "Kubernetes",
+          "Redis"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 13",
+        "skills": [
+          "MySQL",
+          "TypeScript",
+          "IBM Terraform",
+          "Single sign-on SSO",
+          "Autodesk AutoCAD",
+          "eClinicalWorks EHR software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft SharePoint",
+          "TypeScript",
+          "AJAX",
+          "JavaScript Object Notation JSON",
+          "JavaScript",
+          "Microsoft SQL Server"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 05",
+        "skills": [
+          "Microsoft SharePoint",
+          "TypeScript",
+          "eMASS",
+          "SAP ERP",
+          "Zoom",
+          "Solidity"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 08",
+        "skills": [
+          "Google Android",
+          "Google Docs",
+          "C",
+          "Apache Spark",
+          "Microsoft Active Server Pages ASP",
+          "Puppet"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 16",
+        "skills": [
+          "Google Android",
+          "RockWare ArcMap",
+          "eClinicalWorks EHR software",
+          "Perforce software",
+          "Nmap",
+          "Drupal"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 09",
+        "skills": [
+          "Microsoft Azure Data Factory",
+          "Unreal Technology Unreal Engine",
+          "Portswigger BurP Suite",
+          "XGBoost",
+          "ServiceNow",
+          "LightGBM"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1255.00",
+    "title": "Web and Digital Interface Designers",
+    "required": [
+      "SAP software",
+      "Spring Framework",
+      "Go",
+      "Splunk Enterprise",
+      "Microsoft ASP.NET",
+      "Hypertext markup language HTML"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "SAP software",
+          "Spring Framework",
+          "Go",
+          "Splunk Enterprise",
+          "Microsoft ASP.NET",
+          "Hypertext markup language HTML"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 07",
+        "skills": [
+          "Go",
+          "Microsoft ASP.NET",
+          "SAP software",
+          "Hypertext markup language HTML",
+          "Spring Framework",
+          "UNIX Shell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 06",
+        "skills": [
+          "Go",
+          "Microsoft ASP.NET",
+          "SAP software",
+          "Hypertext markup language HTML",
+          "Spring Framework",
+          "TestNG"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 04",
+        "skills": [
+          "SAP software",
+          "Go",
+          "Microsoft ASP.NET",
+          "Spring Framework",
+          "Microsoft Visual Studio",
+          "Microsoft .NET Framework"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 15",
+        "skills": [
+          "SAP software",
+          "Go",
+          "Microsoft ASP.NET",
+          "Spring Framework",
+          "Jenkins CI",
+          "PySpark"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 12",
+        "skills": [
+          "Spring Framework",
+          "Hypertext markup language HTML",
+          "SAP software",
+          "Go",
+          "Atlassian Confluence",
+          "Amazon DynamoDB"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 14",
+        "skills": [
+          "Spring Framework",
+          "Hypertext markup language HTML",
+          "SAP software",
+          "Go",
+          "Grafana Labs Grafana Cloud",
+          "TestNG"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 02",
+        "skills": [
+          "Hypertext markup language HTML",
+          "Go",
+          "Microsoft ASP.NET",
+          "Oracle Database",
+          "Apache Spark",
+          "Django"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 03",
+        "skills": [
+          "Hypertext markup language HTML",
+          "Go",
+          "Microsoft ASP.NET",
+          "IBM Terraform",
+          "Snowflake",
+          "Apache Airflow"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 11",
+        "skills": [
+          "Go",
+          "Splunk Enterprise",
+          "Microsoft ASP.NET",
+          "Selenium",
+          "Microsoft Access",
+          "Cascading style sheets CSS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 16",
+        "skills": [
+          "Go",
+          "Splunk Enterprise",
+          "Microsoft ASP.NET",
+          "XGBoost",
+          "GitLab",
+          "Snowflake"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 17",
+        "skills": [
+          "Hypertext markup language HTML",
+          "Spring Framework",
+          "Google Android",
+          "Microsoft SharePoint",
+          "Cascading style sheets CSS",
+          "Git"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 10",
+        "skills": [
+          "Hypertext markup language HTML",
+          "Spring Framework",
+          "Microsoft Teams",
+          "Yardi software",
+          "Marketo Marketing Automation",
+          "Google Looker Analytics"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 13",
+        "skills": [
+          "Spring Framework",
+          "Microsoft ASP.NET",
+          "JavaScript",
+          "Amazon Web Services AWS software",
+          "Apache Maven",
+          "Cisco Webex"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 05",
+        "skills": [
+          "Spring Framework",
+          "Microsoft ASP.NET",
+          "XGBoost",
+          "StataCorp Stata",
+          "GitLab",
+          "WordPress"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 09",
+        "skills": [
+          "Splunk Enterprise",
+          "The MathWorks MATLAB",
+          "Google Angular",
+          "Microsoft PowerShell",
+          "Bash",
+          "React"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 18",
+        "skills": [
+          "Splunk Enterprise",
+          "Drupal",
+          "Microsoft Teams",
+          "Marketo Marketing Automation",
+          "GraphQL",
+          "Autodesk Maya"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 08",
+        "skills": [
+          "Apache Airflow",
+          "Oracle Cloud software",
+          "RockWare ArcMap",
+          "Zoom",
+          "ESRI ArcGIS software",
+          "Keras"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1255.01",
+    "title": "Video Game Designers",
+    "required": [
+      "C",
+      "Autodesk Maya",
+      "Adobe Illustrator",
+      "Oracle Java",
+      "Adobe Photoshop",
+      "Extensible markup language XML"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "C",
+          "Autodesk Maya",
+          "Adobe Illustrator",
+          "Oracle Java",
+          "Adobe Photoshop",
+          "Extensible markup language XML"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 02",
+        "skills": [
+          "Autodesk Maya",
+          "Oracle Java",
+          "Extensible markup language XML",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "MySQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 03",
+        "skills": [
+          "Autodesk Maya",
+          "Oracle Java",
+          "Extensible markup language XML",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Red Hat OpenShift"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 17",
+        "skills": [
+          "Adobe Illustrator",
+          "C",
+          "Autodesk Maya",
+          "Extensible markup language XML",
+          "Perl",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 13",
+        "skills": [
+          "Adobe Illustrator",
+          "C",
+          "Autodesk Maya",
+          "Extensible markup language XML",
+          "Optuna",
+          "Microsoft .NET Framework"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 07",
+        "skills": [
+          "Adobe Photoshop",
+          "Autodesk Maya",
+          "Oracle Java",
+          "Extensible markup language XML",
+          "Hypertext markup language HTML",
+          "Unreal Technology Unreal Engine"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 08",
+        "skills": [
+          "Adobe Photoshop",
+          "Autodesk Maya",
+          "Oracle Java",
+          "Extensible markup language XML",
+          "Microsoft Azure DevOps Services",
+          "Metasploit"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 12",
+        "skills": [
+          "Oracle Java",
+          "Autodesk Maya",
+          "C",
+          "Adobe After Effects",
+          "Perl",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 15",
+        "skills": [
+          "Oracle Java",
+          "Autodesk Maya",
+          "C",
+          "IBM Terraform",
+          "Apple iOS",
+          "Microsoft Azure Data Factory"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 10",
+        "skills": [
+          "Extensible markup language XML",
+          "C",
+          "Adobe Illustrator",
+          "Microsoft Visual Studio",
+          "Unity Technologies Unity",
+          "Atlassian JIRA"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 14",
+        "skills": [
+          "Extensible markup language XML",
+          "C",
+          "Adobe Illustrator",
+          "Microsoft Active Directory",
+          "Docker",
+          "Jenkins CI"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 04",
+        "skills": [
+          "Oracle Java",
+          "Adobe Illustrator",
+          "Git",
+          "Atlassian JIRA",
+          "JavaScript",
+          "Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 18",
+        "skills": [
+          "Oracle Java",
+          "Adobe Illustrator",
+          "Go",
+          "Google Workspace software",
+          "Microsoft Active Server Pages ASP",
+          "Cisco Webex"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 09",
+        "skills": [
+          "Oracle Java",
+          "Adobe Photoshop",
+          "Microsoft SQL Server",
+          "Unity Technologies Unity",
+          "C#",
+          "Adobe Creative Cloud software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 06",
+        "skills": [
+          "Oracle Java",
+          "Adobe Photoshop",
+          "Microsoft Teams",
+          "Apache Subversion SVN",
+          "Node.js",
+          "BERT"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 16",
+        "skills": [
+          "Adobe Illustrator",
+          "Linux",
+          "JavaScript",
+          "Adobe Creative Cloud software",
+          "Atlassian JIRA",
+          "MySQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 05",
+        "skills": [
+          "Adobe Illustrator",
+          "Apple Safari",
+          "Teradata Database",
+          "Amazon Redshift",
+          "Microsoft Team Foundation Server",
+          "Microsoft Active Directory"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 11",
+        "skills": [
+          "RockWare ArcMap",
+          "Google Looker Analytics",
+          "Oracle Database",
+          "Alteryx software",
+          "Microsoft ASP.NET",
+          "Apache Maven"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.01",
+    "title": "Web Administrators",
+    "required": [
+      "Linux",
+      "AJAX",
+      "Drupal",
+      "Shell script",
+      "Oracle Java",
+      "Microsoft SharePoint"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Linux",
+          "AJAX",
+          "Drupal",
+          "Shell script",
+          "Oracle Java",
+          "Microsoft SharePoint"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 02",
+        "skills": [
+          "Oracle Java",
+          "Drupal",
+          "Linux",
+          "Microsoft SharePoint",
+          "AJAX",
+          "Red Hat Enterprise Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 14",
+        "skills": [
+          "Oracle Java",
+          "Drupal",
+          "Linux",
+          "Microsoft SharePoint",
+          "AJAX",
+          "pandas"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 18",
+        "skills": [
+          "Microsoft SharePoint",
+          "Oracle Java",
+          "Drupal",
+          "Shell script",
+          "jQuery",
+          "Apache Tomcat"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft SharePoint",
+          "Oracle Java",
+          "Drupal",
+          "Shell script",
+          "Hugging Face",
+          "Kubernetes"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 16",
+        "skills": [
+          "Drupal",
+          "Microsoft SharePoint",
+          "Linux",
+          "Shell script",
+          "Adobe Photoshop",
+          "Mozilla Firefox"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 12",
+        "skills": [
+          "Drupal",
+          "Microsoft SharePoint",
+          "Linux",
+          "Shell script",
+          "Llama",
+          "Google Angular"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 04",
+        "skills": [
+          "Linux",
+          "AJAX",
+          "Shell script",
+          "Microsoft Excel",
+          "PHP",
+          "Extensible markup language XML"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 05",
+        "skills": [
+          "Linux",
+          "AJAX",
+          "Shell script",
+          "Elasticsearch",
+          "Microsoft ASP.NET",
+          "REST Assured"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 11",
+        "skills": [
+          "Drupal",
+          "Microsoft SharePoint",
+          "AJAX",
+          "Red Hat Enterprise Linux",
+          "Microsoft Azure software",
+          "Extensible markup language XML"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 17",
+        "skills": [
+          "Drupal",
+          "Microsoft SharePoint",
+          "AJAX",
+          "Adobe XD",
+          "QGIS",
+          "Apache Spark"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 06",
+        "skills": [
+          "Linux",
+          "Microsoft SharePoint",
+          "Adobe Photoshop",
+          "Python",
+          "Adobe Creative Cloud software",
+          "Apple Safari"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 03",
+        "skills": [
+          "Linux",
+          "Microsoft SharePoint",
+          "Ruby",
+          "REST Assured",
+          "Apple macOS",
+          "Unreal Technology Unreal Engine"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 07",
+        "skills": [
+          "Shell script",
+          "AJAX",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "Extensible markup language XML",
+          "Apple Safari",
+          "Apache Tomcat"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 13",
+        "skills": [
+          "Shell script",
+          "AJAX",
+          "Adobe XD",
+          "Tenable Nessus",
+          "Figma",
+          "Informatica software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 09",
+        "skills": [
+          "Oracle Java",
+          "jQuery",
+          "Microsoft SQL Server",
+          "Microsoft Azure software",
+          "Perl",
+          "Microsoft Active Server Pages ASP"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 08",
+        "skills": [
+          "Oracle Java",
+          "Microsoft Power Automate",
+          "Postman",
+          "StataCorp Stata",
+          "C",
+          "Oracle PL/SQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 10",
+        "skills": [
+          "Border Gateway Protocol BGP",
+          "Oracle PL/SQL",
+          "Apple iOS",
+          "SAS JMP",
+          "React Native",
+          "Google Looker Analytics"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.02",
+    "title": "Geographic Information Systems Technologists and Technicians",
+    "required": [
+      "R",
+      "JavaScript Object Notation JSON",
+      "ESRI ArcGIS ArcPy",
+      "Cascading style sheets CSS",
+      "Oracle Java",
+      "Apple iOS"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "R",
+          "JavaScript Object Notation JSON",
+          "ESRI ArcGIS ArcPy",
+          "Cascading style sheets CSS",
+          "Oracle Java",
+          "Apple iOS"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 03",
+        "skills": [
+          "Cascading style sheets CSS",
+          "R",
+          "Apple iOS",
+          "JavaScript Object Notation JSON",
+          "Oracle Java",
+          "React"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 10",
+        "skills": [
+          "Cascading style sheets CSS",
+          "R",
+          "Apple iOS",
+          "JavaScript Object Notation JSON",
+          "Oracle Java",
+          "Microsoft Teams"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 07",
+        "skills": [
+          "R",
+          "Cascading style sheets CSS",
+          "ESRI ArcGIS ArcPy",
+          "Oracle Java",
+          "Tableau",
+          "Adobe Photoshop"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 02",
+        "skills": [
+          "R",
+          "Cascading style sheets CSS",
+          "ESRI ArcGIS ArcPy",
+          "Oracle Java",
+          "GitLab",
+          "REST Assured"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 06",
+        "skills": [
+          "R",
+          "Oracle Java",
+          "JavaScript Object Notation JSON",
+          "Apple iOS",
+          "Adobe After Effects",
+          "Oracle PL/SQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 05",
+        "skills": [
+          "R",
+          "Oracle Java",
+          "JavaScript Object Notation JSON",
+          "Apple iOS",
+          "Amazon Redshift",
+          "Ruby"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 18",
+        "skills": [
+          "R",
+          "JavaScript Object Notation JSON",
+          "Apple iOS",
+          "ESRI ArcGIS software",
+          "TypeScript",
+          "Git"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 11",
+        "skills": [
+          "R",
+          "JavaScript Object Notation JSON",
+          "Apple iOS",
+          "Workday software",
+          "IBM WebSphere MQ",
+          "REST Assured"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 04",
+        "skills": [
+          "Apple iOS",
+          "Oracle Java",
+          "ESRI ArcGIS ArcPy",
+          "SAP software",
+          "Transact-SQL",
+          "C#"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 13",
+        "skills": [
+          "Apple iOS",
+          "Oracle Java",
+          "ESRI ArcGIS ArcPy",
+          "Apple Safari",
+          "Autodesk Revit",
+          "IBM WebSphere MQ"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 15",
+        "skills": [
+          "Apple iOS",
+          "Cascading style sheets CSS",
+          "Hypertext markup language HTML",
+          "Microsoft Visual Studio",
+          "Microsoft Visual Basic",
+          "Git"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 17",
+        "skills": [
+          "Apple iOS",
+          "Cascading style sheets CSS",
+          "Mozilla Firefox",
+          "Microsoft Power Platform software",
+          "GitLab",
+          "SAS JMP"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 14",
+        "skills": [
+          "Oracle Java",
+          "Apple iOS",
+          "Kubernetes",
+          "C++",
+          "Microsoft ASP.NET",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 08",
+        "skills": [
+          "Oracle Java",
+          "Apple iOS",
+          "FastAPI",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Apache Tomcat",
+          "Microsoft Power BI"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 12",
+        "skills": [
+          "JavaScript Object Notation JSON",
+          "Autodesk AutoCAD",
+          "Linux",
+          "Adobe Illustrator",
+          "React",
+          "Microsoft Visual Studio"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 09",
+        "skills": [
+          "JavaScript Object Notation JSON",
+          "RESTful API",
+          "Unity Technologies Unity",
+          "Spring Framework",
+          "Postman",
+          "Grafana Labs Grafana Cloud"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 16",
+        "skills": [
+          "Snowflake",
+          "Portswigger BurP Suite",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Apache Spark",
+          "Oracle Cloud software",
+          "Apache Kafka"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.03",
+    "title": "Document Management Specialists",
+    "required": [
+      "IBM DB2",
+      "Teradata Database",
+      "Adobe Photoshop",
+      "Microsoft Visual Basic",
+      "Dassault Systemes SolidWorks",
+      "Google Analytics"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "IBM DB2",
+          "Teradata Database",
+          "Adobe Photoshop",
+          "Microsoft Visual Basic",
+          "Dassault Systemes SolidWorks",
+          "Google Analytics"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 11",
+        "skills": [
+          "Adobe Photoshop",
+          "Teradata Database",
+          "Microsoft Visual Basic",
+          "IBM DB2",
+          "Dassault Systemes SolidWorks",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 16",
+        "skills": [
+          "Adobe Photoshop",
+          "Teradata Database",
+          "Microsoft Visual Basic",
+          "IBM DB2",
+          "Dassault Systemes SolidWorks",
+          "Kubernetes"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 04",
+        "skills": [
+          "Dassault Systemes SolidWorks",
+          "IBM DB2",
+          "Microsoft Visual Basic",
+          "Google Analytics",
+          "Microsoft SQL Server",
+          "Perl"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 15",
+        "skills": [
+          "Dassault Systemes SolidWorks",
+          "IBM DB2",
+          "Microsoft Visual Basic",
+          "Google Analytics",
+          "Portswigger BurP Suite",
+          "Amazon Web Services AWS CloudFormation"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 05",
+        "skills": [
+          "IBM DB2",
+          "Adobe Photoshop",
+          "Teradata Database",
+          "Google Analytics",
+          "Apache Tomcat",
+          "Adobe Acrobat"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 08",
+        "skills": [
+          "IBM DB2",
+          "Adobe Photoshop",
+          "Teradata Database",
+          "Google Analytics",
+          "MEDITECH software",
+          "NumPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 10",
+        "skills": [
+          "Google Analytics",
+          "Adobe Photoshop",
+          "Microsoft Visual Basic",
+          "Microsoft Excel",
+          "Perl",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 09",
+        "skills": [
+          "Google Analytics",
+          "Adobe Photoshop",
+          "Microsoft Visual Basic",
+          "React Native",
+          "Salesforce software",
+          "WordPress"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft Visual Basic",
+          "Teradata Database",
+          "IBM DB2",
+          "Apache Tomcat",
+          "Oracle Java",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Visual Basic",
+          "Teradata Database",
+          "IBM DB2",
+          "Tableau",
+          "LangChain",
+          "Amazon Web Services AWS software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 12",
+        "skills": [
+          "Dassault Systemes SolidWorks",
+          "Google Analytics",
+          "Extensible markup language XML",
+          "Hypertext markup language HTML",
+          "Apache Tomcat",
+          "Adobe InDesign"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 06",
+        "skills": [
+          "Dassault Systemes SolidWorks",
+          "Google Analytics",
+          "Bootstrap",
+          "Amazon Web Services AWS SageMaker",
+          "Yardi software",
+          "IBM Terraform"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 03",
+        "skills": [
+          "Teradata Database",
+          "IBM DB2",
+          "Microsoft SharePoint",
+          "Microsoft .NET Framework",
+          "Oracle SQL Developer",
+          "Microsoft SQL Server"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 17",
+        "skills": [
+          "Teradata Database",
+          "IBM DB2",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Microsoft Internet Information Services (IIS)",
+          "GitHub",
+          "TestNG"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 18",
+        "skills": [
+          "Teradata Database",
+          "Oracle Java",
+          "Perl",
+          "Microsoft SQL Server",
+          "Microsoft Access",
+          "Microsoft SharePoint"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 14",
+        "skills": [
+          "Teradata Database",
+          "Tableau",
+          "Ruby",
+          "Border Gateway Protocol BGP",
+          "Solidity",
+          "Apache Hadoop"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 13",
+        "skills": [
+          "Apache JMeter",
+          "PHP",
+          "Cascading style sheets CSS",
+          "Node.js",
+          "Drupal",
+          "Google Sheets"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.04",
+    "title": "Penetration Testers",
+    "required": [
+      "MITRE ATT&CK software",
+      "Google Android",
+      "Oracle Java 2 Platform Enterprise Edition J2EE",
+      "Structured query language SQL",
+      "Nmap",
+      "Perl"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "MITRE ATT&CK software",
+          "Google Android",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Structured query language SQL",
+          "Nmap",
+          "Perl"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 16",
+        "skills": [
+          "MITRE ATT&CK software",
+          "Google Android",
+          "Structured query language SQL",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Nmap",
+          "Shell script"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 05",
+        "skills": [
+          "MITRE ATT&CK software",
+          "Google Android",
+          "Structured query language SQL",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Nmap",
+          "Microsoft Internet Information Services (IIS)"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 03",
+        "skills": [
+          "Google Android",
+          "Structured query language SQL",
+          "MITRE ATT&CK software",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Microsoft Active Server Pages ASP",
+          "Apple iOS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 08",
+        "skills": [
+          "Google Android",
+          "Structured query language SQL",
+          "MITRE ATT&CK software",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Apache Cassandra",
+          "GraphQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 09",
+        "skills": [
+          "Perl",
+          "Structured query language SQL",
+          "MITRE ATT&CK software",
+          "Google Android",
+          "C++",
+          "Tenable Nessus"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 17",
+        "skills": [
+          "Perl",
+          "Structured query language SQL",
+          "MITRE ATT&CK software",
+          "Google Android",
+          "pandas",
+          "Oracle Cloud software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 06",
+        "skills": [
+          "Google Android",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Structured query language SQL",
+          "Tenable Nessus",
+          "Apple macOS",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 10",
+        "skills": [
+          "Google Android",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Structured query language SQL",
+          "Microsoft Access",
+          "GitLab",
+          "Marketo Marketing Automation"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 14",
+        "skills": [
+          "Nmap",
+          "Google Android",
+          "MITRE ATT&CK software",
+          "Microsoft Active Directory",
+          "Python",
+          "Microsoft PowerShell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 11",
+        "skills": [
+          "Nmap",
+          "Google Android",
+          "MITRE ATT&CK software",
+          "Keras",
+          "Dassault Systemes SolidWorks",
+          "eClinicalWorks EHR software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 12",
+        "skills": [
+          "Google Android",
+          "MITRE ATT&CK software",
+          "Shell script",
+          "Ansible software",
+          "ServiceNow",
+          "Microsoft Azure software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 18",
+        "skills": [
+          "Google Android",
+          "MITRE ATT&CK software",
+          "Slack",
+          "Chef",
+          "Dassault Systemes SolidWorks",
+          "Apache Cassandra"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 13",
+        "skills": [
+          "Google Android",
+          "Structured query language SQL",
+          "C#",
+          "Ansible software",
+          "Metasploit",
+          "GitHub"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 04",
+        "skills": [
+          "Google Android",
+          "Structured query language SQL",
+          "Node.js",
+          "Microsoft Windows",
+          "Oracle SQL Developer",
+          "Atlassian JIRA"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 15",
+        "skills": [
+          "Structured query language SQL",
+          "C++",
+          "Microsoft Active Directory",
+          "Bash",
+          "Qualys Cloud Platform",
+          "C"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 07",
+        "skills": [
+          "Structured query language SQL",
+          "LangChain",
+          "Epic Systems",
+          "Prometheus",
+          "PostgreSQL",
+          "SAP software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 02",
+        "skills": [
+          "Salesforce software",
+          "StataCorp Stata",
+          "Apache Hive",
+          "Atlassian JIRA",
+          "JavaScript Object Notation JSON",
+          "Cascading style sheets CSS"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.05",
+    "title": "Information Security Engineers",
+    "required": [
+      "Apple iOS",
+      "Single sign-on SSO",
+      "Jenkins CI",
+      "Ansible software",
+      "IBM DB2",
+      "Microsoft Active Directory"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Apple iOS",
+          "Single sign-on SSO",
+          "Jenkins CI",
+          "Ansible software",
+          "IBM DB2",
+          "Microsoft Active Directory"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft Active Directory",
+          "Ansible software",
+          "Jenkins CI",
+          "IBM DB2",
+          "Single sign-on SSO",
+          "Red Hat Enterprise Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 13",
+        "skills": [
+          "Microsoft Active Directory",
+          "Ansible software",
+          "Jenkins CI",
+          "IBM DB2",
+          "Single sign-on SSO",
+          "Oracle Primavera Enterprise Project Portfolio Management"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 16",
+        "skills": [
+          "IBM DB2",
+          "Microsoft Active Directory",
+          "Ansible software",
+          "Apple iOS",
+          "R",
+          "ServiceNow"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 17",
+        "skills": [
+          "IBM DB2",
+          "Microsoft Active Directory",
+          "Ansible software",
+          "Apple iOS",
+          "Google Looker Analytics",
+          "ESRI ArcGIS software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 08",
+        "skills": [
+          "Apple iOS",
+          "Ansible software",
+          "Single sign-on SSO",
+          "Jenkins CI",
+          "Docker",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 04",
+        "skills": [
+          "Apple iOS",
+          "Ansible software",
+          "Single sign-on SSO",
+          "Jenkins CI",
+          "Kali Linux",
+          "Autodesk Revit"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 18",
+        "skills": [
+          "Apple iOS",
+          "Microsoft Active Directory",
+          "Single sign-on SSO",
+          "NoSQL",
+          "React",
+          "Apple macOS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 09",
+        "skills": [
+          "Apple iOS",
+          "Microsoft Active Directory",
+          "Single sign-on SSO",
+          "TypeScript",
+          "Adobe Photoshop",
+          "Apache Subversion SVN"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 15",
+        "skills": [
+          "IBM DB2",
+          "Microsoft Active Directory",
+          "Jenkins CI",
+          "Linux",
+          "Python",
+          "Go"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 14",
+        "skills": [
+          "IBM DB2",
+          "Microsoft Active Directory",
+          "Jenkins CI",
+          "Hibernate ORM",
+          "WordPress",
+          "Drupal"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 10",
+        "skills": [
+          "Single sign-on SSO",
+          "IBM DB2",
+          "C++",
+          "Shell script",
+          "Linux",
+          "UNIX Shell"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 06",
+        "skills": [
+          "Single sign-on SSO",
+          "IBM DB2",
+          "Figma",
+          "LightGBM",
+          "Kali Linux",
+          "Apache Tomcat"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 05",
+        "skills": [
+          "Jenkins CI",
+          "Single sign-on SSO",
+          "Docker",
+          "Git",
+          "Microsoft Access",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 11",
+        "skills": [
+          "Jenkins CI",
+          "Single sign-on SSO",
+          "LangChain",
+          "SAP ERP",
+          "Nmap",
+          "Google Analytics"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Active Directory",
+          "UNIX",
+          "Border Gateway Protocol BGP",
+          "Bash",
+          "NoSQL",
+          "Microsoft Windows"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 03",
+        "skills": [
+          "Microsoft Active Directory",
+          "Teradata Database",
+          "Google Workspace software",
+          "Microsoft Power Platform software",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Mozilla Firefox"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 12",
+        "skills": [
+          "PostgreSQL",
+          "Salesforce software",
+          "Informatica software",
+          "Apache Spark",
+          "Microsoft Visual Basic",
+          "Oracle Java 2 Platform Enterprise Edition J2EE"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.06",
+    "title": "Digital Forensics Analysts",
+    "required": [
+      "Microsoft Azure software",
+      "Extensible markup language XML",
+      "Kubernetes",
+      "MITRE ATT&CK software",
+      "Microsoft Excel",
+      "ServiceNow"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Microsoft Azure software",
+          "Extensible markup language XML",
+          "Kubernetes",
+          "MITRE ATT&CK software",
+          "Microsoft Excel",
+          "ServiceNow"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 17",
+        "skills": [
+          "MITRE ATT&CK software",
+          "Extensible markup language XML",
+          "ServiceNow",
+          "Kubernetes",
+          "Microsoft Excel",
+          "Ruby"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 03",
+        "skills": [
+          "MITRE ATT&CK software",
+          "Extensible markup language XML",
+          "ServiceNow",
+          "Kubernetes",
+          "Microsoft Excel",
+          "Metasploit"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Azure software",
+          "ServiceNow",
+          "MITRE ATT&CK software",
+          "Extensible markup language XML",
+          "Apple iOS",
+          "R"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 11",
+        "skills": [
+          "Microsoft Azure software",
+          "ServiceNow",
+          "MITRE ATT&CK software",
+          "Extensible markup language XML",
+          "RESTful API",
+          "Alteryx software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 08",
+        "skills": [
+          "Kubernetes",
+          "Microsoft Excel",
+          "Extensible markup language XML",
+          "Microsoft Azure software",
+          "Amazon Web Services AWS software",
+          "Microsoft Active Directory"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 09",
+        "skills": [
+          "Kubernetes",
+          "Microsoft Excel",
+          "Extensible markup language XML",
+          "Microsoft Azure software",
+          "ESRI ArcGIS software",
+          "Microsoft Visual Studio"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 13",
+        "skills": [
+          "ServiceNow",
+          "Kubernetes",
+          "Microsoft Excel",
+          "Ansible software",
+          "C#",
+          "Microsoft Windows Server"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 04",
+        "skills": [
+          "ServiceNow",
+          "Kubernetes",
+          "Microsoft Excel",
+          "Oracle Database",
+          "Jenkins CI",
+          "RockWare ArcMap"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 12",
+        "skills": [
+          "Kubernetes",
+          "MITRE ATT&CK software",
+          "Extensible markup language XML",
+          "R",
+          "C++",
+          "Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 14",
+        "skills": [
+          "Kubernetes",
+          "MITRE ATT&CK software",
+          "Extensible markup language XML",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Microsoft .NET Framework",
+          "Prometheus"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 18",
+        "skills": [
+          "ServiceNow",
+          "Microsoft Azure software",
+          "Microsoft Access",
+          "Microsoft Windows Server",
+          "Slack",
+          "Border Gateway Protocol BGP"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 05",
+        "skills": [
+          "ServiceNow",
+          "Microsoft Azure software",
+          "Microsoft Teams",
+          "Marketo Marketing Automation",
+          "Microsoft ASP.NET",
+          "IBM WebSphere MQ"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 06",
+        "skills": [
+          "Extensible markup language XML",
+          "MITRE ATT&CK software",
+          "Microsoft Access",
+          "Hypertext markup language HTML",
+          "Ansible software",
+          "Microsoft Active Directory"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 16",
+        "skills": [
+          "Extensible markup language XML",
+          "MITRE ATT&CK software",
+          "Optuna",
+          "Adobe After Effects",
+          "FastAPI",
+          "LangChain"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Azure software",
+          "Ruby",
+          "Apple iOS",
+          "IBM Terraform",
+          "Apple macOS",
+          "Python"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft Azure software",
+          "PySpark",
+          "Alteryx software",
+          "Microsoft Teams",
+          "Amazon Elastic Compute Cloud EC2",
+          "eClinicalWorks EHR software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 10",
+        "skills": [
+          "RESTful API",
+          "Portswigger BurP Suite",
+          "Perforce software",
+          "Atlassian JIRA",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Microsoft .NET Framework"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.07",
+    "title": "Blockchain Engineers",
+    "required": [
+      "Ansible software",
+      "Amazon Web Services AWS software",
+      "TypeScript",
+      "Jenkins CI",
+      "RESTful API",
+      "Python"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Ansible software",
+          "Amazon Web Services AWS software",
+          "TypeScript",
+          "Jenkins CI",
+          "RESTful API",
+          "Python"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 14",
+        "skills": [
+          "TypeScript",
+          "Ansible software",
+          "Jenkins CI",
+          "Amazon Web Services AWS software",
+          "RESTful API",
+          "C++"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 03",
+        "skills": [
+          "TypeScript",
+          "Ansible software",
+          "Jenkins CI",
+          "Amazon Web Services AWS software",
+          "RESTful API",
+          "Hypertext markup language HTML"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 07",
+        "skills": [
+          "RESTful API",
+          "Amazon Web Services AWS software",
+          "TypeScript",
+          "Ansible software",
+          "Atlassian JIRA",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 09",
+        "skills": [
+          "RESTful API",
+          "Amazon Web Services AWS software",
+          "TypeScript",
+          "Ansible software",
+          "Chef",
+          "Microsoft Azure Data Factory"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 17",
+        "skills": [
+          "Python",
+          "RESTful API",
+          "Ansible software",
+          "Amazon Web Services AWS software",
+          "C++",
+          "Spring Framework"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 11",
+        "skills": [
+          "Python",
+          "RESTful API",
+          "Ansible software",
+          "Amazon Web Services AWS software",
+          "JavaScript Object Notation JSON",
+          "Microsoft Team Foundation Server"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 02",
+        "skills": [
+          "Python",
+          "Ansible software",
+          "Jenkins CI",
+          "Docker",
+          "Spring Framework",
+          "Solidity"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 12",
+        "skills": [
+          "Python",
+          "Ansible software",
+          "Jenkins CI",
+          "ESRI ArcGIS ArcPy",
+          "Microsoft PowerShell",
+          "Trimble SketchUp Pro"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 18",
+        "skills": [
+          "TypeScript",
+          "Amazon Web Services AWS software",
+          "Python",
+          "IBM Terraform",
+          "Spring Framework",
+          "Kubernetes"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 13",
+        "skills": [
+          "TypeScript",
+          "Amazon Web Services AWS software",
+          "Python",
+          "Bentley MicroStation",
+          "Selenium",
+          "Apache Maven"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 05",
+        "skills": [
+          "Ansible software",
+          "Amazon Web Services AWS software",
+          "Rust programming language",
+          "Docker",
+          "IBM Terraform",
+          "Git"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 10",
+        "skills": [
+          "Ansible software",
+          "Amazon Web Services AWS software",
+          "Red Hat Enterprise Linux",
+          "Microsoft SQL Server",
+          "Microsoft Internet Information Services (IIS) Manager",
+          "Adobe Creative Cloud software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 15",
+        "skills": [
+          "Ansible software",
+          "RESTful API",
+          "Spring Framework",
+          "Linux",
+          "C",
+          "React"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 06",
+        "skills": [
+          "Ansible software",
+          "RESTful API",
+          "MITRE ATT&CK software",
+          "Drupal",
+          "Apache Cassandra",
+          "Cisco Webex"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 08",
+        "skills": [
+          "Amazon Web Services AWS software",
+          "Apache Kafka",
+          "Solidity",
+          "Google Angular",
+          "JavaScript",
+          "Linux"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 16",
+        "skills": [
+          "Amazon Web Services AWS software",
+          "eClinicalWorks EHR software",
+          "Mistral",
+          "Apache JMeter",
+          "Apple iOS",
+          "Slack"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 04",
+        "skills": [
+          "Autodesk AutoCAD",
+          "Autodesk Navisworks",
+          "Adobe After Effects",
+          "Bentley MicroStation",
+          "eClinicalWorks EHR software",
+          "Google Looker Analytics"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.08",
+    "title": "Computer Systems Engineers/Architects",
+    "required": [
+      "Spring Framework",
+      "Amazon Redshift",
+      "C",
+      "Oracle Primavera Enterprise Project Portfolio Management",
+      "Scala",
+      "Swift"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Spring Framework",
+          "Amazon Redshift",
+          "C",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Scala",
+          "Swift"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 10",
+        "skills": [
+          "Swift",
+          "C",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Scala",
+          "Amazon Redshift",
+          "Ruby"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 16",
+        "skills": [
+          "Swift",
+          "C",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Scala",
+          "Amazon Redshift",
+          "Amazon Web Services AWS SageMaker"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 05",
+        "skills": [
+          "Amazon Redshift",
+          "C",
+          "Swift",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Microsoft Windows",
+          "Atlassian Bitbucket"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 12",
+        "skills": [
+          "Amazon Redshift",
+          "C",
+          "Swift",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "MITRE ATT&CK software",
+          "REST Assured"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 06",
+        "skills": [
+          "Spring Framework",
+          "Scala",
+          "Amazon Redshift",
+          "Swift",
+          "MySQL",
+          "Amazon Elastic Compute Cloud EC2"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 08",
+        "skills": [
+          "Spring Framework",
+          "Scala",
+          "Amazon Redshift",
+          "Swift",
+          "Metasploit",
+          "BERT"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 17",
+        "skills": [
+          "Amazon Redshift",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Scala",
+          "C#",
+          "Microsoft Power Platform software",
+          "UNIX"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 02",
+        "skills": [
+          "Amazon Redshift",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Scala",
+          "Microsoft Playwright",
+          "LightGBM",
+          "Adobe InDesign"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 09",
+        "skills": [
+          "Swift",
+          "C",
+          "Scala",
+          "MEDITECH software",
+          "Chef",
+          "ServiceNow"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 03",
+        "skills": [
+          "Swift",
+          "C",
+          "Scala",
+          "ESRI ArcGIS ArcPy",
+          "Qualys Cloud Platform",
+          "Adobe Illustrator"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 07",
+        "skills": [
+          "C",
+          "Spring Framework",
+          "ESRI ArcGIS software",
+          "Apache Tomcat",
+          "Amazon DynamoDB",
+          "Redis"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 18",
+        "skills": [
+          "C",
+          "Spring Framework",
+          "Mozilla Firefox",
+          "Google Android",
+          "Google Sheets",
+          "Workday software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 11",
+        "skills": [
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Amazon Redshift",
+          "Apache Maven",
+          "Ruby",
+          "Microsoft Azure software",
+          "IBM SPSS Statistics"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 15",
+        "skills": [
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Amazon Redshift",
+          "Mozilla Firefox",
+          "Kali Linux",
+          "Oracle SQL Developer",
+          "Google Android"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 14",
+        "skills": [
+          "C",
+          "Grafana Labs Grafana Cloud",
+          "Spring Boot",
+          "Apache Hive",
+          "MySQL",
+          "Apache Maven"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 13",
+        "skills": [
+          "C",
+          "Appium",
+          "Rust programming language",
+          "Mozilla Firefox",
+          "Portswigger BurP Suite",
+          "TensorFlow"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 04",
+        "skills": [
+          "Apple Safari",
+          "Unreal Technology Unreal Engine",
+          "Drupal",
+          "CatBoost",
+          "Mozilla Firefox",
+          "SAS JMP"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-1299.09",
+    "title": "Information Technology Project Managers",
+    "required": [
+      "AJAX",
+      "Microsoft SQL Server Integration Services SSIS",
+      "Amazon Elastic Compute Cloud EC2",
+      "Microsoft Access",
+      "Swift",
+      "Google Angular"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "AJAX",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Amazon Elastic Compute Cloud EC2",
+          "Microsoft Access",
+          "Swift",
+          "Google Angular"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 18",
+        "skills": [
+          "Swift",
+          "Microsoft Access",
+          "Amazon Elastic Compute Cloud EC2",
+          "Google Angular",
+          "AJAX",
+          "Shell script"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 08",
+        "skills": [
+          "Swift",
+          "Microsoft Access",
+          "Amazon Elastic Compute Cloud EC2",
+          "Google Angular",
+          "AJAX",
+          "Microsoft Active Directory"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 10",
+        "skills": [
+          "Microsoft SQL Server Integration Services SSIS",
+          "Microsoft Access",
+          "AJAX",
+          "Google Angular",
+          "Apache Cassandra",
+          "Perl"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 12",
+        "skills": [
+          "Microsoft SQL Server Integration Services SSIS",
+          "Microsoft Access",
+          "AJAX",
+          "Google Angular",
+          "Workday software",
+          "DistilBERT"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 11",
+        "skills": [
+          "Google Angular",
+          "AJAX",
+          "Microsoft Access",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Node.js",
+          "React"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 04",
+        "skills": [
+          "Google Angular",
+          "AJAX",
+          "Microsoft Access",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Alteryx software",
+          "Google Android"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 15",
+        "skills": [
+          "Swift",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Google Angular",
+          "SAP software",
+          "Apache Cassandra",
+          "Slack"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 03",
+        "skills": [
+          "Swift",
+          "Microsoft SQL Server Integration Services SSIS",
+          "Google Angular",
+          "Rust programming language",
+          "Grafana Labs Grafana Cloud",
+          "Metasploit"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 16",
+        "skills": [
+          "Microsoft SQL Server Integration Services SSIS",
+          "Google Angular",
+          "Amazon Elastic Compute Cloud EC2",
+          "jQuery",
+          "Microsoft Team Foundation Server",
+          "Apache Tomcat"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft SQL Server Integration Services SSIS",
+          "Google Angular",
+          "Amazon Elastic Compute Cloud EC2",
+          "Apache Airflow",
+          "Microsoft Active Directory",
+          "Microsoft Power BI"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 06",
+        "skills": [
+          "Amazon Elastic Compute Cloud EC2",
+          "Swift",
+          "React",
+          "NoSQL",
+          "IBM DB2",
+          "Apache Tomcat"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 17",
+        "skills": [
+          "Amazon Elastic Compute Cloud EC2",
+          "Swift",
+          "Scikit-learn",
+          "SAS JMP",
+          "Postman",
+          "Microsoft Azure Data Factory"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 13",
+        "skills": [
+          "Swift",
+          "Amazon Elastic Compute Cloud EC2",
+          "Git",
+          "Microsoft Teams",
+          "React",
+          "SAP ERP"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 05",
+        "skills": [
+          "Swift",
+          "Amazon Elastic Compute Cloud EC2",
+          "Microsoft Internet Information Services (IIS)",
+          "Oracle Cloud software",
+          "Atlassian Bitbucket",
+          "WordPress"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 09",
+        "skills": [
+          "AJAX",
+          "Hypertext markup language HTML",
+          "Microsoft Active Server Pages ASP",
+          "Adobe Acrobat",
+          "Oracle PeopleSoft",
+          "ServiceNow"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 07",
+        "skills": [
+          "AJAX",
+          "Unity Technologies Unity",
+          "WordPress",
+          "Google Android",
+          "TensorFlow",
+          "ESRI ArcGIS Survey 123"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 14",
+        "skills": [
+          "Portswigger BurP Suite",
+          "Amazon Web Services AWS CloudFormation",
+          "CatBoost",
+          "Kubernetes",
+          "DistilBERT",
+          "FastAPI"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-2011.00",
+    "title": "Actuaries",
+    "required": [
+      "C++",
+      "Microsoft SQL Server",
+      "R",
+      "Microsoft Visual Basic for Applications VBA",
+      "Tableau",
+      "Python"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "C++",
+          "Microsoft SQL Server",
+          "R",
+          "Microsoft Visual Basic for Applications VBA",
+          "Tableau",
+          "Python"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 04",
+        "skills": [
+          "R",
+          "Python",
+          "Tableau",
+          "Microsoft SQL Server",
+          "Microsoft Visual Basic for Applications VBA",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 18",
+        "skills": [
+          "R",
+          "Python",
+          "Tableau",
+          "Microsoft SQL Server",
+          "Microsoft Visual Basic for Applications VBA",
+          "MITRE ATT&CK software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft SQL Server",
+          "Microsoft Visual Basic for Applications VBA",
+          "R",
+          "C++",
+          "Microsoft Visual Basic",
+          "SAS"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 14",
+        "skills": [
+          "Microsoft SQL Server",
+          "Microsoft Visual Basic for Applications VBA",
+          "R",
+          "C++",
+          "GitHub",
+          "IBM WebSphere MQ"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 06",
+        "skills": [
+          "R",
+          "Tableau",
+          "Microsoft SQL Server",
+          "Microsoft Visual Basic for Applications VBA",
+          "Oracle Java",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 03",
+        "skills": [
+          "R",
+          "Tableau",
+          "Microsoft SQL Server",
+          "Microsoft Visual Basic for Applications VBA",
+          "ServiceNow",
+          "PySpark"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 17",
+        "skills": [
+          "C++",
+          "R",
+          "Microsoft Visual Basic for Applications VBA",
+          "SAS",
+          "Structured query language SQL",
+          "Oracle Database"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 13",
+        "skills": [
+          "C++",
+          "R",
+          "Microsoft Visual Basic for Applications VBA",
+          "Redis",
+          "Adobe Creative Cloud software",
+          "JUnit"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 11",
+        "skills": [
+          "R",
+          "Microsoft Visual Basic for Applications VBA",
+          "Microsoft SQL Server",
+          "Oracle Database",
+          "Microsoft Access",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 09",
+        "skills": [
+          "R",
+          "Microsoft Visual Basic for Applications VBA",
+          "Microsoft SQL Server",
+          "JavaScript Object Notation JSON",
+          "Splunk Enterprise",
+          "TestNG"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 05",
+        "skills": [
+          "Microsoft Visual Basic for Applications VBA",
+          "Python",
+          "Oracle Java",
+          "Microsoft Access",
+          "SAS",
+          "IBM SPSS Statistics"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Visual Basic for Applications VBA",
+          "Python",
+          "Bash",
+          "TestNG",
+          "Cisco Webex",
+          "Yardi software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 12",
+        "skills": [
+          "R",
+          "Tableau",
+          "Microsoft Visual Basic",
+          "SAS",
+          "Oracle Java",
+          "Microsoft Excel"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 08",
+        "skills": [
+          "R",
+          "Tableau",
+          "Apache Maven",
+          "Microsoft Visual Studio",
+          "Apple iOS",
+          "Facebook"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 02",
+        "skills": [
+          "C++",
+          "Oracle Java",
+          "Microsoft Access",
+          "SAS",
+          "Oracle Database",
+          "Microsoft Visual Basic"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 16",
+        "skills": [
+          "C++",
+          "Google Looker Analytics",
+          "Alteryx software",
+          "Oracle PL/SQL",
+          "IBM WebSphere MQ",
+          "ESRI ArcGIS ArcPy"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 10",
+        "skills": [
+          "ESRI ArcGIS Survey 123",
+          "Atlassian Confluence",
+          "Mistral",
+          "Apple Safari",
+          "FastAPI",
+          "Microsoft Windows"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-2021.00",
+    "title": "Mathematicians",
+    "required": [
+      "The MathWorks MATLAB",
+      "Linux",
+      "C",
+      "R",
+      "C++",
+      "Python"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Linux",
+          "C",
+          "R",
+          "C++",
+          "Python"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 07",
+        "skills": [
+          "C",
+          "C++",
+          "R",
+          "Linux",
+          "The MathWorks MATLAB",
+          "Microsoft Visual Basic"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 18",
+        "skills": [
+          "C",
+          "C++",
+          "R",
+          "Linux",
+          "The MathWorks MATLAB",
+          "Grafana Labs Grafana Cloud"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 08",
+        "skills": [
+          "The MathWorks MATLAB",
+          "C++",
+          "Python",
+          "R",
+          "Apple macOS",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 04",
+        "skills": [
+          "The MathWorks MATLAB",
+          "C++",
+          "Python",
+          "R",
+          "Amazon Elastic Compute Cloud EC2",
+          "Red Hat OpenShift"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 10",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Python",
+          "R",
+          "C++",
+          "Apple macOS",
+          "JavaScript"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 16",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Python",
+          "R",
+          "C++",
+          "Microsoft SharePoint",
+          "NoSQL"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 17",
+        "skills": [
+          "The MathWorks MATLAB",
+          "C++",
+          "Linux",
+          "Oracle Java",
+          "Adobe Photoshop",
+          "Perforce software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 09",
+        "skills": [
+          "The MathWorks MATLAB",
+          "C++",
+          "Linux",
+          "Rust programming language",
+          "Amazon Elastic Compute Cloud EC2",
+          "Adobe Illustrator"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 06",
+        "skills": [
+          "Python",
+          "R",
+          "C++",
+          "Microsoft Excel",
+          "Perl",
+          "Extensible markup language XML"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 02",
+        "skills": [
+          "Python",
+          "R",
+          "C++",
+          "Autodesk Navisworks",
+          "Microsoft Playwright",
+          "GitLab"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 14",
+        "skills": [
+          "C",
+          "C++",
+          "PHP",
+          "SAS",
+          "Atlassian JIRA",
+          "Oracle Java"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 13",
+        "skills": [
+          "C",
+          "C++",
+          "Amazon Web Services AWS SageMaker",
+          "Amazon DynamoDB",
+          "SAP software",
+          "Vue.js"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 03",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Linux",
+          "Perl",
+          "Salesforce software",
+          "IBM SPSS Statistics",
+          "Microsoft Visual Studio"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 15",
+        "skills": [
+          "The MathWorks MATLAB",
+          "Linux",
+          "Trimble SketchUp Pro",
+          "Transact-SQL",
+          "Drupal",
+          "Mistral"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 05",
+        "skills": [
+          "C++",
+          "Hypertext markup language HTML",
+          "JavaScript",
+          "PHP",
+          "Tableau",
+          "Oracle Java"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 12",
+        "skills": [
+          "C++",
+          "Oracle Java 2 Platform Enterprise Edition J2EE",
+          "Autodesk Revit",
+          "Adobe After Effects",
+          "Oracle Primavera Enterprise Project Portfolio Management",
+          "Amazon Web Services AWS SageMaker"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 11",
+        "skills": [
+          "RESTful API",
+          "Snowflake",
+          "IBM Terraform",
+          "Google Docs",
+          "HubSpot software",
+          "pandas"
+        ],
+        "tier": "control"
+      }
+    ]
+  },
+  {
+    "code": "15-2031.00",
+    "title": "Operations Research Analysts",
+    "required": [
+      "Microsoft Access",
+      "Apple macOS",
+      "Microsoft Visual Basic",
+      "Microsoft Excel",
+      "Oracle PeopleSoft",
+      "Marketo Marketing Automation"
+    ],
+    "profiles": [
+      {
+        "id": "0",
+        "name": "Example 01",
+        "skills": [
+          "Microsoft Access",
+          "Apple macOS",
+          "Microsoft Visual Basic",
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Marketo Marketing Automation"
+        ],
+        "tier": "exact"
+      },
+      {
+        "id": "1",
+        "name": "Example 04",
+        "skills": [
+          "Marketo Marketing Automation",
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Microsoft Access",
+          "Apple macOS",
+          "MySQL"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "2",
+        "name": "Example 14",
+        "skills": [
+          "Marketo Marketing Automation",
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Microsoft Access",
+          "Apple macOS",
+          "Redis"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "3",
+        "name": "Example 09",
+        "skills": [
+          "Apple macOS",
+          "Oracle PeopleSoft",
+          "Marketo Marketing Automation",
+          "Microsoft Access",
+          "Microsoft Power BI",
+          "Apache Hadoop"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "4",
+        "name": "Example 18",
+        "skills": [
+          "Apple macOS",
+          "Oracle PeopleSoft",
+          "Marketo Marketing Automation",
+          "Microsoft Access",
+          "Autodesk Revit",
+          "Zoom"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "5",
+        "name": "Example 11",
+        "skills": [
+          "Apple macOS",
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Microsoft Access",
+          "Google Docs",
+          "Python"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "6",
+        "name": "Example 06",
+        "skills": [
+          "Apple macOS",
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Microsoft Access",
+          "Ruby",
+          "Optuna"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "7",
+        "name": "Example 05",
+        "skills": [
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Marketo Marketing Automation",
+          "SAP software",
+          "Perl",
+          "Teradata Database"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "8",
+        "name": "Example 12",
+        "skills": [
+          "Microsoft Excel",
+          "Oracle PeopleSoft",
+          "Marketo Marketing Automation",
+          "Microsoft Windows",
+          "FastAPI",
+          "Dassault Systemes SolidWorks"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "9",
+        "name": "Example 17",
+        "skills": [
+          "Oracle PeopleSoft",
+          "Apple macOS",
+          "Marketo Marketing Automation",
+          "Microsoft SQL Server",
+          "SAP software",
+          "GitHub"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "10",
+        "name": "Example 13",
+        "skills": [
+          "Oracle PeopleSoft",
+          "Apple macOS",
+          "Marketo Marketing Automation",
+          "ServiceNow",
+          "Adobe XD",
+          "Vue.js"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "11",
+        "name": "Example 08",
+        "skills": [
+          "Microsoft Excel",
+          "Marketo Marketing Automation",
+          "Apache Hadoop",
+          "Python",
+          "Microsoft SharePoint",
+          "Tableau"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "12",
+        "name": "Example 02",
+        "skills": [
+          "Microsoft Excel",
+          "Marketo Marketing Automation",
+          "ESRI ArcGIS ArcPy",
+          "Google Android",
+          "Facebook",
+          "Apache Kafka"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "13",
+        "name": "Example 03",
+        "skills": [
+          "Microsoft Access",
+          "Marketo Marketing Automation",
+          "Python",
+          "Structured query language SQL",
+          "UNIX",
+          "Salesforce software"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "14",
+        "name": "Example 15",
+        "skills": [
+          "Microsoft Access",
+          "Marketo Marketing Automation",
+          "Microsoft Power Automate",
+          "Google Angular",
+          "Microsoft Azure Data Factory",
+          "Apache Subversion SVN"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "15",
+        "name": "Example 10",
+        "skills": [
+          "Microsoft Access",
+          "Swift",
+          "UNIX",
+          "Tableau",
+          "Google Docs",
+          "Scala"
+        ],
+        "tier": "same role"
+      },
+      {
+        "id": "16",
+        "name": "Example 07",
+        "skills": [
+          "Microsoft Access",
+          "RockWare ArcMap",
+          "Atlassian Bitbucket",
+          "JUnit",
+          "Apache JMeter",
+          "Google Workspace software"
+        ],
+        "tier": "other roles"
+      },
+      {
+        "id": "17",
+        "name": "Example 16",
+        "skills": [
+          "Informatica software",
+          "eMASS",
+          "Autodesk Revit",
+          "Appium",
+          "Apache JMeter",
+          "Microsoft Azure Data Factory"
+        ],
+        "tier": "control"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{"left":"Docker","right":"Kubernetes","kind":"complement","direction":"both","source":"curated example"}
+{"left":"Git","right":"GitHub","kind":"complement","direction":"both","source":"curated example"}
+{"left":"Python","right":"Django","kind":"prerequisite","direction":"forward","source":"curated example"}
+{"left":"FastAPI","right":"Python","kind":"prerequisite","direction":"reverse","source":"curated example"}
+{"left":"JavaScript","right":"React","kind":"prerequisite","direction":"forward","source":"curated example"}
+{"left":"PyTorch","right":"TensorFlow","kind":"substitute","direction":"both","source":"curated example"}
+{"left":"PostgreSQL","right":"MySQL","kind":"substitute","direction":"both","source":"curated example"}
+{"left":"Figma","right":"Apache Spark","kind":"unrelated","direction":"both","source":"curated example"}

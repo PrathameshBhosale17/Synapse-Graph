@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "synthetic": true,
+  "source": "Modified O*NET 30.3, see DATA.md",
+  "jobs": 30,
+  "profiles": 540,
+  "design": "direct overlap ladder",
+  "sha256": "d0c7a8796b37b88be17ba29dffd1517c89316480b4a733ec191b1847b277051d"
+}
