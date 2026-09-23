@@ -1,0 +1,3 @@
+Sam | Fictional data profile
+Built reporting pipelines with Python, SQL and Apache Spark.
+Prepared dashboards in Microsoft Power BI and validated extracts in Microsoft Excel.

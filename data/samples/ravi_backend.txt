@@ -1,0 +1,4 @@
+Ravi | Fictional backend profile
+Built Python services using FastAPI and PostgreSQL.
+Packaged the service in Docker and used Redis for caching.
+Tracked releases with Git and GitHub.

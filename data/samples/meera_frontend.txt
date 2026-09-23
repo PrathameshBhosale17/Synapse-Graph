@@ -1,0 +1,4 @@
+Meera | Fictional frontend profile
+Built a component library with React and JavaScript.
+Turned Figma prototypes into responsive pages with HTML and CSS.
+Maintained Git branches and reviewed changes on GitHub.
