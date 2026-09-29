@@ -10,6 +10,12 @@ Start with the [architecture guide](ARCHITECTURE.md), [scoring example](src/syna
 
 The [datasets](data/eval) and [evaluation results](src/synapse/eval/RESULTS.md) were generated for this implementation. The small example relationship cache is hand-labeled. No live hosted results are included.
 
+## Docker, AuraDB and benchmark reproduction
+
+- [Deploy locally with Docker](DEPLOYMENT.md) using SQLite or an explicitly configured Neo4j AuraDB instance. The [Docker check](https://github.com/PrathameshBhosale17/Synapse-Graph/actions/runs/52680077753) exercised seven MCP tools against a separate Neo4j Community container with a 512 MiB app limit.
+- [Reproduce the reference experiment](reports/REPLAY.md) on the upstream synthetic dataset. The seven-method comparison includes the active ranker and two historical graph snapshots. Only the historical sparse configuration reproduced 0.859 bridge ranking and 0.922 nDCG@10.
+- [Compare embedding thresholds](reports/density.json) on all 22,578 unordered skill pairs. These experiments leave the active catalog and scoring rules unchanged.
+
 ## Try the demo
 
 Use Python 3.11. In PowerShell, run these commands from the repository root.
@@ -65,4 +71,4 @@ The tests simulate hosted responses and use temporary SQLite databases. The benc
 
 Five methods run offline. Two more use optional GPT-labeled graph edges. With hosted settings enabled, `python -m synapse_graph.relationships --requests 1` sends up to 20 public skill pairs in one billable request. Repeat to resume or choose a larger request budget up to 39. Results are saved in `private/relationships.json`. Finish all 773 pairs before running the evaluation with that file present.
 
-The synthetic proxy checks behavior on constructed examples. It cannot establish real-world accuracy, fairness or equivalence to the original study. No reference performance figures are claimed here.
+The synthetic proxy checks behavior on constructed examples. It cannot establish real-world accuracy or fairness. The separate [reference replay](reports/REPLAY.md) uses different inputs and relevance grades, so its scores cannot be compared directly with these proxy scores.
