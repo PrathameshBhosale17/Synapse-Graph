@@ -12,6 +12,8 @@ The [datasets](data/eval) and [evaluation results](src/synapse/eval/RESULTS.md) 
 
 ## Docker, AuraDB and benchmark reproduction
 
+To run the desktop app against an existing AuraDB catalog, configure the private connection file using the [AuraDB setup guide](DEPLOYMENT.md#desktop-launcher). On Windows, launch [Start-Aura.cmd](scripts/Start-Aura.cmd) and open [port 8011](http://127.0.0.1:8011/). The local SQLite demo remains available separately on port 8010.
+
 - [Deploy locally with Docker](DEPLOYMENT.md) using SQLite or an explicitly configured Neo4j AuraDB instance. The [Docker check](https://github.com/PrathameshBhosale17/Synapse-Graph/actions/runs/52680077753) exercised seven MCP tools against a separate Neo4j Community container with a 512 MiB app limit.
 - [Reproduce the reference experiment](reports/REPLAY.md) on the upstream synthetic dataset. The seven-method comparison includes the active ranker and two historical graph snapshots. Only the historical sparse configuration reproduced 0.859 bridge ranking and 0.922 nDCG@10.
 - [Compare embedding thresholds](reports/density.json) on all 22,578 unordered skill pairs. These experiments leave the active catalog and scoring rules unchanged.

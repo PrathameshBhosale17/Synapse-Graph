@@ -11,9 +11,19 @@ docker compose ps
 
 Open the ranking page and select **Try an example**. The [health endpoint](http://127.0.0.1:8011/health) should report FileStore. MCP clients can use `http://127.0.0.1:8011/mcp`. Use `docker compose down` to stop. The named volume retains profiles and checkpoints. Hosted LLM calls are disabled.
 
-## Docker with AuraDB
+## Connect to AuraDB
 
-Use an authorized, empty AuraDB instance. Follow the [Neo4j driver connection guide](https://neo4j.com/docs/python-manual/current/connect/) to get the encrypted connection URI. Create an ignored `.env.aura` file in the project root using the fields from [the example](deploy/aura.env.example). Enter the URI beginning with `neo4j+s://`, the database username, password and database name. Never commit or paste credentials in chat. Keep local Neo4j environment variables out of the shell used for these steps.
+Follow the [Neo4j driver connection guide](https://neo4j.com/docs/python-manual/current/connect/) to get the encrypted connection URI. Create an ignored `.env.aura` file in the project root using the fields from [the example](deploy/aura.env.example). Enter the URI beginning with `neo4j+s://`, the database username, password and database name from your download. Never commit or paste credentials in chat. Keep local Neo4j environment variables out of the shell used for these steps.
+
+### Desktop launcher
+
+After installing the project as described in the [README](README.md), run `python -m synapse.graph.aura --seed` **only for a new, empty database**. Skip seeding when the catalog already exists.
+
+On Windows, double-click [Start-Aura.cmd](scripts/Start-Aura.cmd). With an activated virtual environment on any platform, run `python scripts/run_aura.py`. The launcher verifies the graph before serving [Synapse on port 8011](http://127.0.0.1:8011/). It uses the private connection file, keeps checkpoints in `private/aura` and disables hosted language model requests. Uploads save profile name stems, hashes and extracted skills in AuraDB. Existing SQLite profiles stay local.
+
+Use `--port 8012` with the Python command if port 8011 is busy. Stop the launcher with Ctrl+C. Choose either the desktop or Docker launcher on the default port.
+
+### Docker with AuraDB
 
 ```sh
 docker compose -f compose.yaml -f compose.aura.yaml build app
@@ -32,4 +42,6 @@ The [GitHub Actions run](https://github.com/PrathameshBhosale17/Synapse-Graph/ac
 
 The probe exercises 18 multi-chunk fictional profiles, role lookup, score explanations, 540 synthetic comparisons and seven MCP tools. A second pass after restarting the application checks that the profiles persist. This is a small functional workload, not a production concurrency guarantee. An interruption and checkpoint resume are covered separately by [the pipeline test](tests/test_pipeline.py).
 
-Repeat with `bash deploy/check.sh` on Linux with Docker Compose and cgroup v2. The disposable test never uses the Aura credentials. Aura-specific URI checks and seed protection have automated tests. A live AuraDB deployment has not been verified.
+Repeat with `bash deploy/check.sh` on Linux with Docker Compose and cgroup v2. The disposable test never uses the Aura credentials.
+
+The desktop server was also tested against a live AuraDB Free instance. Catalog verification checked 213 skills, 38 roles, 773 similarity links and 2,418 role requirements. The probe passed before and after an application restart with 18 fictional profiles and all seven MCP tools. The test profiles were removed afterward. The Docker memory measurement applies to the separate Neo4j Community test.
