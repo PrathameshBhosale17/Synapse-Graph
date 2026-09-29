@@ -84,7 +84,7 @@ def label_catalog(catalog, output, limit):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Label catalog pairs using the OpenAI API.")
+    parser = argparse.ArgumentParser(description="Label catalog pairs with local Llama 3 via Ollama.")
     parser.add_argument("--requests", type=int, required=True, help="Maximum new requests (1–39)")
     args = parser.parse_args()
     if not 1 <= args.requests <= 39:

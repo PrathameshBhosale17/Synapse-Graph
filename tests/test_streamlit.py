@@ -5,10 +5,11 @@ from streamlit.testing.v1 import AppTest
 
 def test_demo(tmp_path, monkeypatch):
     monkeypatch.setenv("SYNAPSE_STATE", str(tmp_path))
-    monkeypatch.setenv("SYNAPSE_CLOUD", "0")
+    monkeypatch.setattr("synapse_graph.assistant.enabled", lambda: False)
     monkeypatch.setenv("NEO4J_URI", "")
     app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "app.py"), default_timeout=45)
     app.run()
+    assert app.checkbox[0].disabled and "Llama 3" in app.checkbox[0].label
 
     def click(label):
         next(button for button in app.button if button.label == label).click().run()

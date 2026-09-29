@@ -80,7 +80,7 @@ def create(service):
 
     @mcp.custom_route("/health", methods=["GET"])
     async def health(request: Request):
-        return JSONResponse(dict(status="ready", cloud=enabled(), **graph_stats()))
+        return JSONResponse(dict(status="ready", cloud=False, ollama=await run_in_threadpool(enabled), **graph_stats()))
 
     @mcp.custom_route("/api/jds", methods=["GET"])
     async def catalog(request: Request):

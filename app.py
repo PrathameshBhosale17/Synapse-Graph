@@ -19,11 +19,11 @@ if st.sidebar.button("New batch") or "batch" not in state:
     state.batch = str(uuid4())
     state.required = []
     state.reply = ""
-cloud = st.sidebar.checkbox("Use GPT-5 mini", disabled=not enabled())
+available = enabled()
+cloud = st.sidebar.checkbox("Use Llama 3 (Ollama)", disabled=not available) and available
 st.sidebar.caption(
-    "When checked, new document text, job descriptions and questions with scores go to OpenAI. "
-    "Only submit material you have permission to share."
-    if enabled() else "Local keyword extraction and score summaries are active."
+    "Llama 3 checks skills in new uploads and role descriptions and answers questions on this computer."
+    if available else "Start Ollama with llama3 installed and refresh. Keyword matching still works."
 )
 st.sidebar.caption("New batches leave prior profiles in storage.")
 

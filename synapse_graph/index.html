@@ -57,7 +57,7 @@ footer{font-size:13px;color:#54657b}#evaluation p{margin:12px 0}#required{margin
 <h2><label for="job">2 &nbsp; Describe the role</label></h2>
 <textarea id="job" maxlength="20000" placeholder="For example, a platform engineer with Python, Docker and Kubernetes experience."></textarea>
 <button id="rank">Rank by skill match</button>
-<div id="cloudNote"><label><input type="checkbox" id="cloud" disabled> Use GPT-5 mini</label><p id="privacy">Local keyword matching and score summaries only.</p></div>
+<div id="cloudNote"><label><input type="checkbox" id="cloud" disabled> Use Llama 3 (Ollama)</label><p id="privacy">Start Ollama with llama3 installed and refresh to enable this option. Keyword matching still works.</p></div>
 </section>
 <section id="evaluation" hidden><h2><label for="jobs">Sample role</label></h2><select id="jobs"></select>
 <p>Each role has six requirements and 18 fictional profiles. Paired examples share the same direct matches. Their remaining tools come from the same occupation or from other roles.</p>
@@ -188,8 +188,8 @@ run('Connecting…', async () => {
   el('status').textContent = health.skills + ' skills · ' + health.roles + ' roles · ' + (health.storage === 'NeoStore' ? 'Neo4j' : 'SQLite');
   if (!evaluation) {
     await refresh();
-    if (health.cloud) {
-      el('privacy').textContent = 'When checked, uploaded document text, role text and questions with score details go to OpenAI. Use only with permission. Existing uploads stay unchanged.';
+    if (health.ollama) {
+      el('privacy').textContent = 'Llama 3 checks skills in new uploads and role descriptions and answers questions on this computer. Existing uploads stay unchanged.';
       el('cloud').disabled = false;
     }
     return;

@@ -9,7 +9,7 @@ from typing import TypedDict
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.graph import START, END, StateGraph
 
-from .assistant import cloud_skills
+from .assistant import MODEL, cloud_skills
 
 
 class Progress(TypedDict):
@@ -18,7 +18,8 @@ class Progress(TypedDict):
 
 
 def fingerprint(text, cloud):
-    return hashlib.sha256((str(cloud) + ":" + text).encode()).hexdigest()
+    mode = f"ollama:{MODEL}:v1" if cloud else "False"
+    return hashlib.sha256((mode + ":" + text).encode()).hexdigest()
 
 
 class Extractor:
@@ -35,7 +36,7 @@ class Extractor:
         if not words or len(text) > 80000:
             raise ValueError("Use between 1 and 80,000 characters.")
         if cloud and len(words) > 3600:
-            raise ValueError("Use local mode for documents longer than 3,600 words.")
+            raise ValueError("Turn off Llama 3 for documents longer than 3,600 words.")
         chunks = [" ".join(words[i:i+620]) for i in range(0, len(words), 600)]
         key = batch + ":" + fingerprint(text, cloud)
         config = {"configurable": {"thread_id": key}, "recursion_limit": len(chunks) + 5}

@@ -13,12 +13,12 @@ flowchart LR
   Service --> Reader[Document reader]
   Reader --> Pipeline[LangGraph checkpoints]
   Pipeline --> Vocabulary[Local catalog]
-  Pipeline -->|opt in| GPT[GPT-5 mini]
+  Pipeline -->|opt in| LLM[Local Llama 3 via Ollama]
   Service --> Profiles[SQLite or Neo4j]
   Service --> Ranking[NetworkX Dijkstra]
   Ranking --> Evidence[Score and paths]
   Evidence --> Chat[Questions about results]
-  Chat -->|opt in| GPT
+  Chat -->|opt in| LLM
 ```
 
 ### Input and storage
@@ -27,7 +27,7 @@ flowchart LR
 2. The [pipeline](synapse_graph/pipeline.py) splits text into overlapping chunks. Each completed chunk stores progress and recognized skill names in SQLite. Repeating a request with the same batch, text and extraction mode can reuse its checkpoint.
 3. The [profile store](synapse_graph/storage.py) deduplicates normalized text within a batch and extraction mode. The default store uses SQLite. With Neo4j configured, SGProfile nodes connect to SGSkill nodes. Catalog mismatch stops startup.
 4. Job descriptions use the same extraction rules. They do not create candidate profiles. The [scorer](src/synapse/KNOWLEDGE_GRAPH_AND_SCORING.md) compares each profile with the distinct requirements. The role finder repeats this against each nonempty occupation list.
-5. Chat can summarize numbered results locally or send numbered scores and a question to GPT-5 mini. Hosted document extraction sends the actual text. The optional relationship-labeling experiment sends public skill pairs separately.
+5. Chat summarizes numbered results by default. With Llama 3 enabled, local Ollama receives the question and numbered skill results for chat and text chunks with catalog matches for skill checks. The optional labeling experiment uses public skill pairs.
 
 ### Code map
 
@@ -38,7 +38,7 @@ flowchart LR
 | [src/synapse/ingest](src/synapse/ingest) | Bounded file readers, typed batch results and extraction |
 | [src/synapse/matching](src/synapse/matching) | Alias inspection, spelling suggestions and text comparison |
 | [src/synapse/mcp](src/synapse/mcp) | HTTP, SSE and stdio launch options and local browser shortcuts |
-| [src/synapse/agent](src/synapse/agent) | Session-scoped questions with hosted opt-in |
+| [src/synapse/agent](src/synapse/agent) | Session-scoped questions with optional Llama 3 |
 | [src/synapse/eval](src/synapse/eval) | Reproducible datasets, methods, ablation and results |
 | [data/samples](data/samples) | Fictional input files for testing |
 | [reports](reports) | Searchable catalog snapshot |

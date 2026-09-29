@@ -12,7 +12,7 @@ from synapse_graph.storage import FileStore
 
 @pytest.fixture
 def server(tmp_path, monkeypatch):
-    monkeypatch.delenv("SYNAPSE_CLOUD", raising=False)
+    monkeypatch.setattr("synapse_graph.server.enabled", lambda: True)
     service = Service(tmp_path, FileStore(tmp_path))
     try:
         yield create(service)
@@ -25,7 +25,9 @@ def test_http(server):
         batch = str(uuid4())
         assert 'id="files"' in c.get("/").text
         assert 'id="evaluation"' in c.get("/eval").text
-        assert not c.get("/health").json()["cloud"]
+        health = c.get("/health").json()
+        assert not health["cloud"] and health["ollama"]
+        assert "Use Llama 3 (Ollama)" in c.get("/").text
         assert c.get("/api/candidates").status_code == 400
         assert c.post("/api/jd_skills", json={}, headers={"Origin":"https://example.com"}).status_code == 403
         for name, data in [("ops.txt", b"Docker Python"), ("ui.md", b"Figma")]:
