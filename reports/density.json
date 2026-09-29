@@ -1,0 +1,27 @@
+{
+  "skills": 213,
+  "possible_pairs": 22578,
+  "threshold": 0.6,
+  "versions": {
+    "fastembed": "0.8.0",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6"
+  },
+  "sentence-transformers/all-MiniLM-L6-v2": {
+    "median_cosine": 0.23213,
+    "pairs": 217,
+    "density": 0.00961113
+  },
+  "BAAI/bge-small-en-v1.5": {
+    "median_cosine": 0.626685,
+    "pairs": 15451,
+    "density": 0.68433874
+  },
+  "active": {
+    "pairs": 773,
+    "density": 0.03423687,
+    "rebuilt_pairs": 773,
+    "common_pairs": 773,
+    "unchanged_weights": 773
+  }
+}
