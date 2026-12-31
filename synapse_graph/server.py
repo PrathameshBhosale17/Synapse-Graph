@@ -3,6 +3,7 @@
 import os
 from contextlib import closing
 from pathlib import Path
+from typing import Annotated
 from urllib.parse import urlsplit
 
 from dotenv import load_dotenv
@@ -18,11 +19,15 @@ from .documents import MAX_BYTES
 from .service import Service, check_batch
 
 
+Requirements = list[str] | dict[str, Annotated[float, Field(gt=0, le=2, strict=True)]]
+
+
 class Query(BaseModel):
     batch: str
     candidate: str = ""
     text: str = Field(default="", max_length=20000)
-    skills: list[str] = Field(default_factory=list, max_length=250)
+    skills: Requirements = Field(default_factory=list, max_length=250)
+    reference: bool = False
     question: str = Field(default="", max_length=700)
     cloud: bool = False
 
@@ -43,28 +48,28 @@ def create(service):
         return service.store.profiles(check_batch(batch))
 
     @mcp.tool()
-    def rank_candidates(batch: str, skills: list[str]) -> list[dict]:
-        """Rank the selected session against catalog skill names."""
-        return service.ranking(batch, skills)
+    def rank_candidates(batch: str, skills: Requirements, reference: bool = False) -> list[dict]:
+        """Rank a batch. Reference mode also accepts skill-to-weight mappings."""
+        return service.ranking(batch, skills, reference)
 
     @mcp.tool()
-    def explain_score(batch: str, skills: list[str], candidate: str) -> dict:
+    def explain_score(batch: str, skills: Requirements, candidate: str, reference: bool = False) -> dict:
         """Return per-skill evidence for a profile in this session."""
-        for row in service.ranking(batch, skills):
+        for row in service.ranking(batch, skills, reference):
             if row["id"] == candidate:
                 return row
         raise ValueError("Candidate not found in this batch.")
 
     @mcp.tool()
-    def skill_gaps(batch: str, skills: list[str], candidate: str) -> list[dict]:
+    def skill_gaps(batch: str, skills: Requirements, candidate: str, reference: bool = False) -> list[dict]:
         """List related and missing requirements, with shortest paths."""
-        return [item for item in explain_score(batch, skills, candidate)["details"]
+        return [item for item in explain_score(batch, skills, candidate, reference)["details"]
                 if item["status"] != "direct"]
 
     @mcp.tool()
-    def get_bridgeable_gaps(batch: str, skills: list[str], candidate: str) -> dict:
+    def get_bridgeable_gaps(batch: str, skills: Requirements, candidate: str, reference: bool = False) -> dict:
         """Separate potentially transferable skills from unsupported requirements."""
-        gaps = skill_gaps(batch, skills, candidate)
+        gaps = skill_gaps(batch, skills, candidate, reference)
         return {group: [g for g in gaps if g["status"] == status]
                 for group, status in [("bridgeable", "related"), ("missing", "missing")]}
 
@@ -80,7 +85,8 @@ def create(service):
 
     @mcp.custom_route("/health", methods=["GET"])
     async def health(request: Request):
-        return JSONResponse(dict(status="ready", cloud=False, ollama=await run_in_threadpool(enabled), **graph_stats()))
+        return JSONResponse(dict(status="ready", cloud=False, ollama=await run_in_threadpool(enabled),
+                                 reference=service.reference is not None, **graph_stats()))
 
     @mcp.custom_route("/api/jds", methods=["GET"])
     async def catalog(request: Request):
@@ -135,9 +141,9 @@ def create(service):
                 found = await run_in_threadpool(service.job, q.batch, q.text, q.cloud)
                 return JSONResponse({"skills": found})
             if action == "rank_pool":
-                return JSONResponse(await run_in_threadpool(service.ranking, q.batch, q.skills))
+                return JSONResponse(await run_in_threadpool(service.ranking, q.batch, q.skills, q.reference))
             if action == "chat":
-                answer = await run_in_threadpool(service.ask, q.batch, q.skills, q.question, q.cloud)
+                answer = await run_in_threadpool(service.ask, q.batch, q.skills, q.question, q.cloud, q.reference)
                 return JSONResponse({"answer": answer})
             return JSONResponse({"error": "Unknown action."}, 404)
         except ValidationError:

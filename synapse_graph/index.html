@@ -22,6 +22,7 @@ textarea{resize:vertical;min-height:118px;margin:10px 0 14px}#rank{width:100%}#f
 #files::file-selector-button{background:#dfe9f5;color:#254567;padding:8px;border:0;border-radius:6px;cursor:pointer}
 #pool{max-height:175px;overflow:auto;margin:10px 0 20px}#pool p{border-bottom:1px solid #ebeff5;padding:8px 0;overflow-wrap:anywhere}
 #pool strong{display:block;color:#233654}#cloudNote{margin-top:18px;font-size:14px}
+#referenceMode{margin-bottom:12px;font-size:14px}.chip select{display:inline-block;width:auto;padding:2px 4px;margin-left:6px}
 .roles{display:block;font-size:13px;margin:6px 0;padding:3px 8px;color:#076d61;background:#e1f5ef}
 #message{color:#994421;font-weight:500;white-space:pre-line;margin-top:12px;overflow-wrap:anywhere}
 #empty{text-align:center;padding:58px 5px}#empty svg{display:block;margin:0 auto 14px}
@@ -56,6 +57,10 @@ footer{font-size:13px;color:#54657b}#evaluation p{margin:12px 0}#required{margin
 <div id="pool"></div>
 <h2><label for="job">2 &nbsp; Describe the role</label></h2>
 <textarea id="job" maxlength="20000" placeholder="For example, a platform engineer with Python, Docker and Kubernetes experience."></textarea>
+<div id="referenceMode" hidden>
+<label><input type="checkbox" id="reference"> Reference benchmark scoring</label>
+<p id="weightNote" hidden>Adjust each skill’s weight in the results. Related skills can score higher than exact matches, so weighted scores can exceed 1.</p>
+</div>
 <button id="rank">Rank by skill match</button>
 <div id="cloudNote"><label><input type="checkbox" id="cloud" disabled> Use Llama 3 (Ollama)</label><p id="privacy">Start Ollama with llama3 installed and refresh to enable this option. Keyword matching still works.</p></div>
 </section>
@@ -111,17 +116,33 @@ function display(rows, required) {
   el('empty').hidden = rows.length > 0;
   el('chat').hidden = evaluation || !rows.length;
   el('count').textContent = rows.length ? rows.length + ' profiles' : '';
-  for (const skill of skills) add(el('required'),'span',skill,'chip');
+  const weighted = !Array.isArray(skills);
+  for (const skill of weighted ? Object.keys(skills) : skills) {
+    const chip = add(el('required'),'label',skill,'chip');
+    if (weighted) {
+      const select = add(chip,'select','');
+      select.setAttribute('aria-label',skill + ' weight');
+      for (const w of [0.5,1,1.5]) select.add(new Option(w+'×',w));
+      select.value = skills[skill];
+      select.onchange = () => run('Updating scores…',async () => {
+        const next = {...skills,[skill]:Number(select.value)};
+        try { await rankSkills(next); }
+        catch (e) { select.value = skills[skill]; throw e; }
+      });
+    }
+  }
   rows.forEach((row,i) => {
     const d = add(el('results'),'details','');
     const summary = add(d,'summary','#' + (i+1) + '  ' + row.name);
     if (row.tier) add(summary,'small',' · ' + row.tier);
-    add(summary,'b',(100*row.score).toFixed(1) + '%');
-    const bar = add(summary,'meter',''); bar.value = row.score; bar.setAttribute('aria-label','Skill coverage');
+    add(summary,'b',weighted ? row.score.toFixed(3) + ' weighted' : (100*row.score).toFixed(1) + '%');
+    if (!weighted) {
+      const bar = add(summary,'meter',''); bar.value = row.score; bar.setAttribute('aria-label','Skill coverage');
+    }
     for (const item of row.details) {
       const line = add(d,'div','','detail');
       add(line,'span',item.status,'chip ' + item.status);
-      add(line,'strong',item.skill + ' · ' + Math.round(100*item.credit) + '%');
+      add(line,'strong',item.skill + ' · ' + (weighted ? item.credit.toFixed(3) + ' pts' : Math.round(100*item.credit) + '%'));
       if (item.path.length > 1) add(line,'p',item.path.join(' → '));
     }
   });
@@ -156,13 +177,24 @@ async function upload(files) {
   el('files').value = ''; await refresh();
   if (errors.length) throw new Error(errors.join('\n'));
 }
+async function rankSkills(required) {
+  const reference = el('reference').checked;
+  const rows = await api('/api/rank_pool',{skills:required,reference});
+  display(rows,required);
+}
 async function rank() {
+  const previous = skills;
   display([],[]);
   if (!el('pool').childElementCount) throw new Error('Upload at least one résumé first.');
   const jd = await api('/api/jd_skills',{text:el('job').value,cloud:el('cloud').checked});
   if (!jd.skills.length) throw new Error('No catalog skills found. Include the tools needed for this role.');
-  display(await api('/api/rank_pool',{skills:jd.skills}),jd.skills);
+  await rankSkills(el('reference').checked
+    ? Object.fromEntries(jd.skills.map(s => [s,previous[s] ?? 1])) : jd.skills);
 }
+el('reference').onchange = () => {
+  el('weightNote').hidden = !el('reference').checked;
+  display([],[]);
+};
 el('reset').onclick = reset;
 el('job').oninput = () => display([],[]);
 el('files').onchange = e => run('Reading résumés…',() => upload([...e.target.files]));
@@ -178,7 +210,8 @@ el('ask').onsubmit = e => {
   e.preventDefault();
   run('Checking scores…',async () => {
     el('answer').textContent = '';
-    const reply = await api('/api/chat',{skills,question:el('question').value,cloud:el('cloud').checked});
+    const reply = await api('/api/chat',{skills,reference:el('reference').checked,
+      question:el('question').value,cloud:el('cloud').checked});
     el('answer').textContent = reply.answer;
   });
 };
@@ -187,6 +220,7 @@ run('Connecting…', async () => {
   const health = await api('/health');
   el('status').textContent = health.skills + ' skills · ' + health.roles + ' roles · ' + (health.storage === 'NeoStore' ? 'Neo4j' : 'SQLite');
   if (!evaluation) {
+    el('referenceMode').hidden = !health.reference;
     await refresh();
     if (health.ollama) {
       el('privacy').textContent = 'Llama 3 checks skills in new uploads and role descriptions and answers questions on this computer. Existing uploads stay unchanged.';

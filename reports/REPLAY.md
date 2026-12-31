@@ -32,7 +32,7 @@ The original split contains 15 training jobs with 272 profiles and 15 held-out j
 
 The historical sparse method scored 0.859259 against 0.453704 for BGE cosine. The paired difference before rounding was **+0.405556** with a 95% interval of [0.269, 0.541]. For nDCG@10 the difference was +0.014, with an interval spanning zero.
 
-**The live app does not achieve the historical scores.** Its current rules trail cosine on this fixture. The experimental weighted methods use a 0.70 cost cutoff, a separate two-hop limit, job-specific demand and twice the remaining similarity as uncapped credit. This can give a related skill more credit than a direct match. The dense graph's perfect pair preference alongside low nDCG illustrates why this is risky. Live rankings keep the original 0.30 cutoff and 0.90 cap.
+**Reference benchmark scoring** in the app uses the historical sparse graph and the same weighted scorer as this experiment. The standard ranker trails cosine on this fixture. The experimental weighted methods use a 0.70 cost cutoff, a separate two-hop limit, job-specific demand and twice the remaining similarity as uncapped credit. This can give a related skill more credit than a direct match. The dense graph's perfect pair preference alongside low nDCG illustrates why this is risky. Standard rankings keep the original 0.30 cutoff and 0.90 cap.
 
 Bridge ranking gives half credit for ties. nDCG@10 uses linear relevance grades 0–3 with expected gain across tied positions. BGE cosine compares comma-separated skill lists. TF-IDF treats each skill as a term. The [independent examples](../src/synapse/eval/METHODOLOGY.md) use different labels and gain, so their numbers are separate. Neither experiment measures real applicant outcomes.
 
@@ -46,5 +46,11 @@ git -C .cache/reference checkout --detach 8a5c0a58eceea7590ea83bd4d2743cedc952e2
 python -m synapse.eval.replay .cache/reference/data/eval/v2/dataset.json --reference-repo .cache/reference
 python -m pytest -q tests/test_replay.py
 ```
+
+To enable the same sparse model for uploaded profiles, run `python -m synapse.eval.history .cache/reference` from the project root. Restart the app, select **Reference benchmark scoring** and rank a batch. Adjust the weight beside each extracted requirement to rerank. Lists start with equal weights. The HTTP ranking and chat routes and MCP ranking tools accept `reference: true` and a `skills` mapping such as `{"Python": 1.5, "Kubernetes": 1.0}`. The standard role finder and catalog examples stay unchanged.
+
+To verify the HTTP ranker against all 540 labeled profiles, set `SYNAPSE_REFERENCE_DATASET` to `.cache/reference/data/eval/v2/dataset.json` and run `python -m pytest -q tests/test_reference.py`. This checks the per-job metrics with the dataset's supplied candidate skills and job weights. It does not benchmark PDF parsing or language model extraction.
+
+The importer writes only the sparse skill pairs and weights to `private/reference-sparse.json` (under `SYNAPSE_STATE` when configured). The server verifies its digest before use. The optional graph leaves the SQLite and Neo4j catalogs and saved profiles intact.
 
 The verification code checks SHA-256 digests before decoding the two historical graphs and substitutes inert records for all serialized classes. The research command reads only graph connections and numeric weights. No raw upstream data files are republished here. Use `python -m synapse.eval.density` for the standalone model comparison.

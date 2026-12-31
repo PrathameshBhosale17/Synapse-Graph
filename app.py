@@ -6,7 +6,7 @@ from uuid import uuid4
 import streamlit as st
 from dotenv import load_dotenv
 
-from synapse_graph.assistant import CloudError, enabled
+from synapse_graph.assistant import CloudError, enabled, score_label
 from synapse_graph.service import Service
 
 load_dotenv(".env")
@@ -42,6 +42,9 @@ def show_roles(service, profile):
 
 
 def render(service):
+    reference = service.reference is not None and st.sidebar.checkbox("Reference benchmark scoring")
+    if reference:
+        st.sidebar.caption("Related skills can outscore exact matches. Weighted scores can exceed 1.")
     panel, results = st.columns([2, 3], gap="large")
     with panel:
         st.subheader("Candidate profiles")
@@ -65,11 +68,11 @@ def render(service):
             with st.expander("Find related roles"):
                 show_roles(service, people[selected])
         job = st.text_area("Job description", max_chars=20000, key="job_" + state.batch)
-        if state.get("source") != (job, cloud):
+        if state.get("source") != (job, cloud, reference):
             state.required = []
             state.reply = ""
         if st.button("Rank profiles", disabled=not people or not job.strip(), type="primary"):
-            state.source = (job, cloud)
+            state.source = (job, cloud, reference)
             state.required = service.job(state.batch, job, cloud)
             if not state.required:
                 st.warning("No catalog skills found. Include the tools needed for this role.")
@@ -78,17 +81,27 @@ def render(service):
         if not state.required:
             st.info("Add a batch and describe the role to see skill matches.")
             return
-        rows = service.ranking(state.batch, state.required)
+        demand = state.required
+        if reference:
+            with st.expander("Requirement weights"):
+                demand = {skill: st.selectbox(skill, [0.5, 1., 1.5], index=1,
+                          key=f"weight-{state.batch}-{skill}") for skill in state.required}
+            if demand != state.get("weights"):
+                state.reply = ""
+                state.weights = demand
+        rows = service.ranking(state.batch, demand, reference)
         for i, row in enumerate(rows, 1):
-            with st.expander(f"#{i} · {row['score']:.1%} coverage"):
+            label = score_label(row) if reference else f"{row['score']:.1%} coverage"
+            with st.expander(f"#{i} · {label}"):
                 st.text(row["name"])
                 for item in row["details"]:
                     support = " → ".join(item["path"]) if item["status"] == "related" else item["skill"]
-                    st.text(f"{item['status']} · {item['credit']:.0%} · {support}")
+                    credit = f"{item['credit']:.3f} pts" if reference else f"{item['credit']:.0%}"
+                    st.text(f"{item['status']} · {credit} · {support}")
         with st.form("question"):
             question = st.text_input("Ask about ranks", placeholder="Explain #1 and #2", max_chars=700)
             if st.form_submit_button("Ask"):
-                state.reply = service.ask(state.batch, state.required, question, cloud)
+                state.reply = service.ask(state.batch, demand, question, cloud, reference)
         if state.reply:
             st.text(state.reply)
 

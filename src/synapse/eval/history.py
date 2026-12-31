@@ -47,3 +47,30 @@ def read_edges(repo, revision, digest, skills):
                 raise ValueError("Invalid edge in the reference graph.")
             edges.append((left, right, weight))
     return edges
+
+
+def install(reference):
+    """Export only checked numeric skill pairs. Serving never opens a pickle."""
+    import json
+    from synapse_graph.graph import load
+    from synapse_graph.reference import DIGEST, location
+
+    _, graph = load()
+    edges = read_edges(reference, *ARCHIVES["Historical sparse"], set(graph))
+    raw = json.dumps(sorted(edges), separators=(",", ":")).encode()
+    if hashlib.sha256(raw).hexdigest() != DIGEST:
+        raise ValueError("Unexpected sparse network.")
+    path = location()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_bytes(raw)
+    tmp.replace(path)
+    return path
+
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Enable reference scoring from the pinned Synapse archive.")
+    parser.add_argument("reference_repo")
+    print(install(parser.parse_args().reference_repo))

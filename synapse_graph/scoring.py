@@ -5,6 +5,8 @@ from typing import Iterable
 
 import networkx as nx
 
+from .reference import weighted_score
+
 
 @dataclass(frozen=True)
 class Rules:
@@ -57,10 +59,15 @@ def score(network: nx.Graph, required: Iterable[str], held: Iterable[str],
     return {"score": round(points / len(needs), 3), "details": rows}
 
 
-def rank(network, required, profiles):
-    needs = tuple(required)
+def rank(network, required, profiles, *, reference=False):
+    if reference:
+        needs = required if isinstance(required, dict) else dict.fromkeys(required, 1.)
+        evaluate = weighted_score
+    else:
+        needs = tuple(required)
+        evaluate = score
     if not needs:
         raise ValueError("Specify at least one known job skill.")
-    results = [dict(id=p["id"], name=p["name"], **score(network, needs, p["skills"]))
+    results = [dict(id=p["id"], name=p["name"], **evaluate(network, needs, p["skills"]))
                for p in profiles]
     return sorted(results, key=lambda r: (-r["score"], r["name"].casefold(), r["id"]))

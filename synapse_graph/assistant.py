@@ -73,16 +73,26 @@ def cloud_skills(text, vocab):
     return {name: quote for name, quote in matches.items() if quote not in excluded}
 
 
+def score_label(row):
+    if row.get("scoring") == "reference":
+        return f"{row['score']:.3f} weighted score"
+    return f"{row['score']:.1%}"
+
+
 def _facts(i, row):
     details = row["details"]
-    lines = [f"#{i} matched {row['score']:.1%}."]
+    lines = [f"#{i} matched {score_label(row)}."]
     for item in details:
         label = item["skill"]
         if item["status"] == "related":
             label += " via " + " → ".join(item["path"])
         lines.append(f"{item['status']}: {label} ({item['credit']:g} points).")
     points = sum(item["credit"] for item in details)
-    lines.append(f"Total: {points:g} of {len(details)} points.")
+    if "total_weight" in row:
+        lines.append(f"Divide {points:g} points by {row['total_weight']:g} total weight. "
+                     "This uncapped score can exceed 1. Do not express as a percentage.")
+    else:
+        lines.append(f"Total: {points:g} of {len(details)} points.")
     return " ".join(lines)
 
 
@@ -109,7 +119,7 @@ def explain(question, results, cloud=False):
     lines = []
     for i in dict.fromkeys(requested or [1]):
         p = results[i - 1]
-        parts = [f"#{i} {p['name']} ({p['score']:.1%})"]
+        parts = [f"#{i} {p['name']} ({score_label(p)})"]
         for status in ("direct", "related", "missing"):
             labels = [row["skill"] for row in p["details"] if row["status"] == status]
             if labels:

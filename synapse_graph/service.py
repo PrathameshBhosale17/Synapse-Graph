@@ -8,6 +8,7 @@ from .assistant import explain
 from .documents import Vocabulary, read
 from .graph import load
 from .pipeline import Extractor, fingerprint
+from .reference import load_reference
 from .scoring import rank, score
 from .storage import FileStore, NeoStore
 
@@ -26,6 +27,7 @@ class Service:
     def __init__(self, directory=None, store=None):
         path = Path(directory or os.getenv("SYNAPSE_STATE", "private"))
         self.data, self.network = load()
+        self.reference = load_reference(self.data["skills"])
         self.store = store or (NeoStore() if os.getenv("NEO4J_URI") else FileStore(path))
         if isinstance(self.store, NeoStore):
             self.network = self.store.network(self.data)
@@ -60,13 +62,18 @@ class Service:
                 matches.append(dict(code=code, title=role["name"], score=result["score"]))
         return sorted(matches, key=lambda item: (-item["score"], item["title"]))[:5]
 
-    def ranking(self, batch, required):
+    def ranking(self, batch, required, reference=False):
         if not required or not set(required) <= set(self.network):
             raise ValueError("Extract the job skills before ranking.")
-        return rank(self.network, required, self.store.profiles(check_batch(batch)))
+        if reference and self.reference is None:
+            raise ValueError("Reference graph unavailable. See the benchmark setup guide.")
+        if isinstance(required, dict) and not reference:
+            raise ValueError("Select reference scoring to use requirement weights.")
+        graph = self.reference if reference else self.network
+        return rank(graph, required, self.store.profiles(check_batch(batch)), reference=reference)
 
-    def ask(self, batch, required, question, cloud=False):
-        return explain(question, self.ranking(batch, required), cloud)
+    def ask(self, batch, required, question, cloud=False, reference=False):
+        return explain(question, self.ranking(batch, required, reference), cloud)
 
     def close(self):
         self.extractor.close()

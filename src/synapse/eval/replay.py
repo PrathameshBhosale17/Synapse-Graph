@@ -1,7 +1,6 @@
 """Evaluate seven fixed methods on the upstream synthetic v2 fixture, without training."""
 
 import argparse
-from functools import lru_cache
 from collections import Counter
 from hashlib import sha256
 from itertools import groupby
@@ -13,6 +12,7 @@ import networkx as nx
 import numpy as np
 
 from synapse_graph.graph import load
+from synapse_graph.reference import network as reference_network, weighted_score
 from synapse_graph.scoring import score
 from .density import measure, similarities, write
 from .history import ARCHIVES, read_edges
@@ -73,25 +73,9 @@ def term_cosine(documents):
 
 
 def historical_ranker(graph):
-    """Research-only scoring with weighted demand, no credit cap and a separate hop test."""
-    @lru_cache(maxsize=256)
-    def paths(skill):
-        costs = nx.single_source_dijkstra_path_length(graph, skill, cutoff=.70, weight="cost")
-        within_two = nx.single_source_shortest_path_length(graph, skill, cutoff=2)
-        return costs, within_two
-
+    """Use the same weighted scorer as reference mode for uploaded profiles."""
     def evaluate(demand, held):
-        direct, related = 0., 0.
-        for skill, weight in demand.items():
-            if skill in held:
-                direct += weight
-                continue
-            distances, nearby = paths(skill)
-            if any(name in nearby for name in held):
-                distance = min((distances.get(name, 1.) for name in held), default=1.)
-                if distance <= .70:
-                    related += weight * 2 * (1 - distance)
-        return round((direct + related) / sum(demand.values()), 3)
+        return weighted_score(graph, demand, held)["score"]
     return evaluate
 
 
@@ -118,9 +102,7 @@ def run(path, reference):
     archives = {}
     for label, (revision, digest) in ARCHIVES.items():
         edges = read_edges(reference, revision, digest, set(graph))
-        network = nx.Graph()
-        network.add_nodes_from(graph)
-        network.add_weighted_edges_from(((a,b,1-w) for a,b,w in edges), weight="cost")
+        network = reference_network(graph, edges)
         historical[label] = historical_ranker(network)
         archives[label] = dict(revision=revision, sha256=digest, links=len(edges),
                                density=round(nx.density(network), 8))
